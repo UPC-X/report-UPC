@@ -500,46 +500,218 @@ Las seis entrevistas de validación del corte As-Is se diseñaron y registraron 
 
 #### 8.3.4.1. Diseño de Entrevistas
 
-Las sesiones To-Be conservan el protocolo, los segmentos, el consentimiento de grabación y las tareas T01–T08 de la sección 6.3.1 y del guion (Anexo G). Solo se agregan las tareas de lo que el sprint To-Be cambió. Se usan staging o la variante QA de Android con datos sintéticos, nunca producción.
+El diseño de entrevistas conserva el enfoque de validación establecido en la sección [6.3.1](#631-diseño-de-entrevistas), considerando tareas prácticas, observación directa y preguntas abiertas sobre la experiencia de uso del Landing Page y las aplicaciones web y móvil de UPC-X.
 
-| ID | Tarea To-Be | Historia | Qué se observa |
+**Objetivos de la validación**
+
+- Evaluar la comprensión de la propuesta de valor de UPC-X.
+- Identificar dificultades en los principales flujos de compra y venta.
+- Analizar la percepción de confianza y reputación entre estudiantes.
+- Evaluar la comprensión de la coordinación, el pago y la confirmación de entregas.
+- Identificar oportunidades de mejora relacionadas con la privacidad y la comunicación interna.
+
+**Segmentos objetivo**
+
+| Segmento | Entrevistas de referencia | Enfoque |
+|---|---:|---|
+| Estudiantes vendedores | 3 | Publicación, administración de avisos, comunicación y cierre de ventas. |
+| Estudiantes compradores | 3 | Búsqueda, reputación, contacto y coordinación de compras. |
+
+**Tareas y flujos de validación**
+
+| ID | Tarea de validación | User Flow | Enfoque experimental |
 |---|---|---|---|
-| T09 | Desde el perfil, leer «Mejorar UPC-X con tu uso», decidir si participa y luego retirarse. | US51, US52 | Si la persona explica con sus palabras qué se registra y qué no (texto, fotos, correo, nombre y teléfono), que la clave es seudónima y no anónima, y que retirarse no le quita acceso. |
-| T10 | Abrir un aviso ajeno e iniciar el contacto con la condición asignada (A: «Contactar a…»; B: «Escribir a… en UPC-X» con la nota de que el número no se comparte). | US53 / EX02 | Dónde espera que siga la conversación y si busca salir a otro canal. Se registra la condición mostrada; ambas abren el mismo chat. |
-| T11 | Explicar, al terminar, qué datos cree que UPC-X guardó durante la sesión. | TS07 | Si alguna expectativa contradice el plan de 8.2.8; una contradicción se registra como hallazgo de privacidad (G01) antes de seguir. |
+| T01 | Explorar el Landing Page, cambiar de idioma y localizar ayuda. | UG-08 | Comprensión de la propuesta de valor. |
+| T02 | Enviar una consulta de soporte. | UG-08 | Facilidad de acceso al soporte. |
+| T03 | Acceder mediante correo institucional. | UG-01 | Confianza y verificación institucional. |
+| T04 | Buscar productos, aplicar filtros y revisar publicaciones y reputación. | UG-02, UG-05 | Q03 |
+| T05 | Comunicarse con la contraparte y coordinar un encuentro. | UG-04 | Q02, Q05 |
+| T06 | Revisar y comprender una constancia de pago. | UG-04 | Q01, Q04 |
+| T07 | Confirmar una entrega, realizar una reseña y consultar el historial. | UG-04, UG-06 | Q01, Q04 |
+| T08 | Gestionar las preferencias y datos del perfil. | UG-06 | Usabilidad y privacidad. |
 
-Cada participante ve una sola condición de EX02, la que asigna la API al dar su consentimiento, y la conserva en web y Android. Quien no participa ve la condición A. Por eso estas sesiones sirven para comprobar comprensión y privacidad (M05, G01), no para comparar A y B: esa comparación necesita la escala de 8.2.5.
+**Preguntas para estudiantes vendedores**
 
-| Segmento | Sesiones To-Be | Enfoque |
+1. ¿Qué tan sencillo te resultó publicar y administrar tus productos?
+2. ¿Cómo describirías la comunicación con los compradores?
+3. ¿Qué dificultades encontraste al coordinar una entrega?
+4. ¿La constancia de pago proporciona información suficiente?
+5. ¿Qué información de la contraparte te generaría mayor confianza?
+6. ¿Qué mejorarías de la plataforma?
+
+**Preguntas para estudiantes compradores**
+
+1. ¿Qué tan sencillo te resultó encontrar un producto?
+2. ¿La reputación del vendedor influye en tu decisión de compra?
+3. ¿Qué opinas de la comunicación dentro de UPC-X?
+4. ¿Qué dificultades encontraste al coordinar un encuentro?
+5. ¿Comprendes la finalidad del comprobante de pago y la confirmación de entrega?
+6. ¿Qué mejorarías de tu experiencia como comprador?
+
+Estas preguntas sintetizan los aspectos de interés para el análisis de las entrevistas anteriores y no constituyen un registro literal de preguntas realizadas.
+
+**Tareas adicionales para la validación To-Be**
+
+| ID | Tarea | Historia relacionada |
 |---|---|---|
-| Estudiantes compradores | 3 | T09, T10 y T11 después de T04. |
-| Estudiantes vendedores | 3 | T09 y T11 después de T05; T10 desde una cuenta compradora sintética. |
+| T09 | Consultar, aceptar o retirar el consentimiento de medición desde el perfil. | US51, US52 |
+| T10 | Iniciar una conversación mediante la condición asignada del experimento EX02. | US53 |
+| T11 | Explicar qué información registra la plataforma durante su utilización. | TS07 |
+
+Las tareas T09–T11 corresponden al protocolo de validación de las nuevas funcionalidades de la versión 0.13.0. Su ejecución con participantes queda pendiente.
+
+Las sesiones se complementan con las fichas de observación y el [guion de entrevistas](docs/validacion/guion-entrevistas.md). Los resultados se interpretan desde un enfoque cualitativo y exploratorio.
 
 #### 8.3.4.2. Registro de Entrevistas
 
-**Cierre de las entrevistas As-Is.** Las fichas completas, videos y capturas están en la sección 6.3.2.
+Para el proceso de validación de la propuesta To-Be de UPC-X, se recuperan las entrevistas realizadas a los estudiantes vendedores y compradores durante las etapas anteriores del proyecto.
 
-| Sesión | Segmento | Estado al cierre del sprint |
-|---|---|---|
-| E01 | Comprador | Registrada con resumen |
-| E02 | Comprador | Registrada con resumen |
-| E03 | Comprador | Video; faltan captura, datos del participante y resumen |
-| E04 | Vendedor | Registrada con resumen |
-| E05 | Vendedor | Registrada con resumen |
-| E06 | Vendedor | Registrada con resumen |
+La información recopilada permite relacionar las necesidades, dificultades y apreciaciones de los participantes con las mejoras implementadas durante los Sprints 4 y 5, especialmente en los procesos de comunicación interna, reputación, coordinación de encuentros, privacidad y cierre de intercambios.
 
-Hallazgos de las tres sesiones con resumen (E02, E04 y E05) y respuesta del producto. Son observaciones de personas concretas y no se generalizan al segmento.
+El análisis considera seis entrevistas de referencia, distribuidas entre los dos segmentos objetivo, incluyendo una entrevista complementaria de Needfinding.
 
-| Hallazgo | Sesión | Respuesta en el producto |
-|---|---|---|
-| Valoran que el número de WhatsApp no se comparta y que la contraparte sea un estudiante verificado. | E05, E02 | Es la premisa de US53: la condición B de EX02 lo dice junto al botón de contacto (0.13.0). Que se valore no demuestra que cambie el contacto; eso lo mide M01. |
-| Los selectores de fecha y hora fueron lo más difícil de coordinar. | E02 | Desde 0.12.0 un trato puede cerrarse solo con el precio; lugar y hora son opcionales. |
-| La sugerencia de punto de encuentro se confundió con enviar la ubicación. | E05 | Sigue abierto; se vuelve a observar con T05. |
-| La constancia de pago no aclaraba si el pago estaba confirmado. | E05 | Desde 0.12.0 el comprobante se envía como foto en el chat. Si eso aclara que no certifica el pago se vuelve a observar con T06. |
-| Piden ver la reputación de la contraparte antes de acordar. | E04, E05 | La reputación del vendedor se muestra en cada aviso. |
-| Los filtros desaparecen al bajar y el chat se ve pequeño. | E02 | Pendientes de corrección. |
+##### Segmento Objetivo 1: Estudiantes vendedores
 
-**Sesiones To-Be (T09–T11).** Todavía no hay sesiones registradas. Cada sesión se acreditará con su video, su ficha en `docs/validacion/entrevistas/` y la condición de EX02 que vio el participante. Hasta entonces, el consentimiento y la variante solo tienen como evidencia las pruebas automatizadas y la prueba en staging de 8.3.3.
+**Entrevista de referencia To-Be E04**
+
+![Entrevista E04: Estudiante vendedor](img/validacion-entrevistas/E04.png)
+
+| | |
+| :--- | :--- |
+| **Entrevistador:** | Molina Vásquez Manuel Alejandro |
+| **Entrevistado:** | Milenko Rubén Cayanchi Ávila |
+| **Edad:** | 20 años |
+| **Segmento:** | Estudiantes vendedores |
+| **Fecha:** | 11/11/2026 |
+| **Dispositivo y plataforma:** | Aplicación Web |
+| **Consentimiento de grabación:** | Aprobado |
+| **Inicio de la entrevista:** | 00:00 |
+| **Duración:** | 08:07 min |
+| **Enlace:** | [Entrevista E04](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQCdqU19aXguRZ78_rAX-lrWAYwGP_3JaJ-8oPkkC1dxV04?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=xurace) |
+
+| |
+| :--- |
+| **Resumen:** Milenko destacó la facilidad de publicación de productos y la utilidad de mantener la comunicación con los compradores dentro de UPC-X. Asimismo, valoró las sugerencias de puntos de encuentro en el campus y manifestó la importancia de disponer de información que fortalezca la confianza entre estudiantes. Sus observaciones respaldan las decisiones de diseño de la plataforma To-Be relacionadas con la visualización de la reputación del vendedor, la comunicación interna y la flexibilización de las condiciones de encuentro. También identificó la difusión dentro de la comunidad universitaria como un factor relevante para la adopción del producto. Estos hallazgos se relacionan principalmente con las historias US53, US54 y US55. |
+
+**Entrevista de referencia To-Be E05**
+
+![Entrevista E05: Estudiante vendedor](img/validacion-entrevistas/E05.png)
+
+| | |
+| :--- | :--- |
+| **Entrevistador:** | Huarcaya Matias Gilbert Alonso |
+| **Entrevistado:** | Fiorella Grisel Cordova Pinchi |
+| **Edad:** | 30 años |
+| **Segmento:** | Estudiantes vendedores |
+| **Fecha:** | 12/11/2026 |
+| **Dispositivo y plataforma:** | Aplicación móvil Android y Landing Page en laptop |
+| **Consentimiento de grabación:** | Aprobado |
+| **Inicio de la entrevista:** | 00:00 |
+| **Duración:** | 10:32 min |
+| **Enlace:** | [Entrevista E05](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQBNzb2DbmWAQqjR1_Jc_rTJATjnINQK5P06kAMXSqjWjpo?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=9syPpy) |
+
+| |
+| :--- |
+| **Resumen:** Fiorella valoró positivamente la facilidad para publicar, editar y administrar productos, así como la posibilidad de comunicarse con compradores sin compartir su número personal de WhatsApp. Durante la validación identificó dificultades para localizar las sugerencias de puntos de encuentro e interpretar el estado de las constancias de pago. Estas observaciones sustentan las mejoras To-Be relacionadas con la coordinación flexible de encuentros, la incorporación de fotografías de pago directamente en el chat y las advertencias sobre el intercambio de números telefónicos. Además, su interés por conocer la reputación del comprador representa una oportunidad de mejora para futuras iteraciones. Los hallazgos se relacionan con las historias US53, US55, US56 y US57. |
+
+**Entrevista de referencia To-Be E06**
+
+![Entrevista E06: Estudiante vendedor](img/validacion-entrevistas/E06.png)
+
+| | |
+| :--- | :--- |
+| **Entrevistador:** | Eduardo Jose Cossar Sanchez |
+| **Entrevistado:** | Valeria Mendoza |
+| **Edad:** | 21 años |
+| **Segmento:** | Estudiantes vendedores |
+| **Fecha:** | No registrada |
+| **Dispositivo y plataforma:** | No registrado |
+| **Consentimiento de grabación:** | Por confirmar |
+| **Inicio de la entrevista:** | 00:00 |
+| **Duración:** | 04:52 min |
+| **Enlace:** | [Entrevista E06](https://drive.google.com/file/d/1K48PsRhwTlocGwNUadBb-CI2jWxp8d94/view?usp=sharing) |
+
+| |
+| :--- |
+| **Resumen:** A partir de las necesidades expresadas por Valeria en la etapa de Needfinding y del alcance de su sesión de validación, se identifican como aspectos relevantes la publicación de productos con fotografías reales, la comunicación directa con compradores y la coordinación de entregas dentro de la universidad. Su preferencia por interactuar con estudiantes verificados y disponer de un sistema de calificaciones resulta consistente con las mejoras To-Be orientadas a fortalecer la reputación y centralizar la comunicación dentro de UPC-X. Estas necesidades se relacionan con las historias US53, US54, US55 y US57. Las apreciaciones específicas de su sesión de validación quedan pendientes de consolidación. |
+
+##### Segmento Objetivo 2: Estudiantes compradores
+
+**Entrevista de referencia To-Be E01**
+
+![Entrevista E01: Estudiante comprador](img/validacion-entrevistas/E01.png)
+
+| | |
+| :--- | :--- |
+| **Entrevistador:** | Eduardo Jose Cossar Sanchez |
+| **Entrevistado:** | Daniela Paredes |
+| **Edad:** | 20 años |
+| **Segmento:** | Estudiantes compradores |
+| **Fecha:** | No registrada |
+| **Dispositivo y plataforma:** | No registrado |
+| **Consentimiento de grabación:** | Por confirmar |
+| **Inicio de la entrevista:** | 00:00 |
+| **Duración:** | 04:55 min |
+| **Enlace:** | [Entrevista E01](https://drive.google.com/file/d/1J-BsSvitUQQjNBQR-dqU2QSOBBt6yZAS/view?usp=sharing) |
+
+| |
+| :--- |
+| **Resumen:** Las necesidades identificadas previamente en Daniela se concentran en encontrar productos con información clara, fotografías reales, precios visibles y referencias que permitan evaluar la confiabilidad del vendedor. Desde la perspectiva To-Be, estas necesidades respaldan la incorporación de información de reputación en las publicaciones y el fortalecimiento de la comunicación interna antes de concretar una compra. Asimismo, su preferencia por coordinar entregas dentro de la universidad resulta consistente con las mejoras aplicadas al flujo de acuerdos. Estos aspectos se relacionan con las historias US53, US54 y US55. Las apreciaciones específicas de su sesión de validación quedan pendientes de consolidación. |
+
+**Entrevista de referencia To-Be E02**
+
+![Entrevista E02: Estudiante comprador](img/validacion-entrevistas/E02.png)
+
+| | |
+| :--- | :--- |
+| **Entrevistador:** | Luis Manuel Espinoza Navarrete |
+| **Entrevistado:** | Nicolás Castro Solorza |
+| **Edad:** | 21 años |
+| **Segmento:** | Estudiantes compradores |
+| **Fecha:** | 13/11/2026 |
+| **Dispositivo y plataforma:** | Laptop - Aplicación Web |
+| **Consentimiento de grabación:** | Aprobado |
+| **Inicio de la entrevista:** | 00:00 |
+| **Duración:** | 09:26 min |
+| **Enlace:** | [Entrevista E02](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201821684_upc_edu_pe/IQCFyD7xC2PGTZMsm3kJrC9TAZVzpANR7mXdJKcEeG3kjnk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=eojsRI) |
+
+| |
+| :--- |
+| **Resumen:** Nicolás valoró la verificación institucional, la búsqueda mediante filtros y la disponibilidad de calificaciones y reseñas del vendedor como elementos relevantes para tomar decisiones de compra. Durante su interacción con UPC-X identificó dificultades en la selección de fecha y hora del encuentro, así como oportunidades de mejora en la visualización del chat y los filtros del catálogo. Comprendió que la constancia de pago constituye una declaración y no una certificación bancaria, y reconoció la necesidad de confirmar la entrega por ambas partes. Estas observaciones sustentan el rediseño To-Be de la coordinación de encuentros, la integración de las constancias en el chat y la visualización de la reputación del vendedor. Los hallazgos se relacionan con las historias US54, US55 y US56. |
+
+**Entrevista complementaria de referencia To-Be - Rodrigo**
+
+![Entrevista: Estudiante comprador](img/entrevistas/Entrevista%206.png)
+
+| | |
+| :--- | :--- |
+| **Entrevistador:** | Mathias Javier Murillo |
+| **Entrevistado:** | Rodrigo Andrés Paulo Rodriguez Perez |
+| **Edad:** | 22 años |
+| **Segmento:** | Estudiantes compradores |
+| **Sede:** | San Isidro |
+| **Tipo de entrevista:** | Needfinding - Capítulo II |
+| **Inicio de la entrevista:** | 00:00 |
+| **Duración:** | 02:59 min |
+| **Enlace:** | [Entrevista Rodrigo](https://upcedupe.sharepoint.com/:v:/s/UPC-X/IQByY4knlf_VRJl9MDOdG0rdAUIKMEhu4ivlyC8DcwbEKv0?e=7jvaXb&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+
+| |
+| :--- |
+| **Resumen:** Rodrigo manifestó la importancia de conocer la identidad y reputación del vendedor antes de realizar una compra, disponer de fotografías reales del producto y coordinar entregas en espacios convenientes dentro del campus universitario. Asimismo, destacó la utilidad de contar con comunicación interna, filtros por sede y verificación mediante correo institucional. Desde el enfoque To-Be, estas necesidades respaldan la visualización de la reputación en los avisos, la comunicación centralizada y la flexibilización de la coordinación entre estudiantes. Su preferencia por realizar el pago al recibir el producto también refuerza la necesidad de diferenciar la constancia de pago de la confirmación efectiva de la entrega. Sus aportes constituyen evidencia complementaria para las historias US53, US54, US55 y US56. |
+
+##### Resultados del análisis de entrevistas
+
+A partir de las entrevistas de referencia, se identificaron los siguientes aspectos relacionados con la evolución de UPC-X:
+
+| Aspecto evaluado | Hallazgo | Mejora To-Be | Historia |
+|---|---|---|---|
+| Comunicación interna | Preferencia por mantener la conversación dentro de la plataforma. | Mayor claridad en la opción de contacto interno. | US53 |
+| Confianza y reputación | Necesidad de conocer las calificaciones e historial del vendedor. | Visualización de la reputación en los avisos. | US54 |
+| Coordinación de encuentros | Dificultades para seleccionar fecha, hora y lugar. | Flexibilización de las condiciones de encuentro. | US55 |
+| Evidencia de pago | Necesidad de comprender el propósito y estado de las constancias. | Integración de fotografías de pago dentro del chat. | US56 |
+| Privacidad | Preferencia por no compartir números telefónicos personales. | Advertencias sobre el intercambio de números de celular. | US57 |
+
+Las observaciones recopiladas proporcionan evidencia cualitativa para orientar la evolución del producto y establecer las prioridades de experimentación. La comprobación del efecto de las mejoras sobre el comportamiento de los usuarios y la validación de las funcionalidades específicas de la versión 0.13.0 requieren la ejecución de las tareas To-Be y los experimentos definidos en el presente capítulo.
 
 ## 8.4. Experiment Aftermath & Analysis
 
@@ -644,6 +816,26 @@ La revisión de los datos ocurre en dos puntos: poco después de empezar, para c
 ## 8.6. To-Be Software Platform Pre-launch
 
 ### 8.6.1. About-the-Product Intro Video
+
+Como parte de la etapa de pre-lanzamiento de UPC-X, se presenta el video About-the-Product desarrollado por RichStudent, cuyo objetivo es comunicar la propuesta de valor de la plataforma a los estudiantes compradores y vendedores de la UPC.
+
+El video presenta la problemática asociada al uso de múltiples canales para realizar intercambios entre estudiantes y muestra las principales funcionalidades de UPC-X, incluyendo la verificación mediante correo institucional, búsqueda y publicación de productos, comunicación interna y coordinación de entregas dentro del campus.
+
+Asimismo, incorpora opiniones de los segmentos objetivo y destaca los beneficios de contar con una plataforma especializada en la comunidad universitaria.
+
+Para esta etapa se reutiliza el material audiovisual presentado en la sección [5.3](#53-video-about-the-product), debido a que comunica la propuesta de valor central de UPC-X.
+
+**Duración:** 1 minuto y 25 segundos.
+
+**Video About-the-Product:**
+
+![Video About-the-Product UPC-X](img/about-the-product.png)
+
+**Enlaces del video:**
+
+- [Video About-the-Product - OneDrive](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202312109_upc_edu_pe/IQCJqoT7kii1Qo79pYYGU7rWAdIPp8qdmVRVK_gchywOJtI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=eEVpa6)
+- [Video About-the-Product - YouTube](https://youtu.be/f2roV32o_ro)
+ 
 
 ### 8.6.2. Resumen usando Gees FrameWork
 
