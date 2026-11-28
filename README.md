@@ -9997,6 +9997,20 @@ Hallazgos de las tres sesiones con resumen (E02, E04 y E05) y respuesta del prod
 
 **Sesiones To-Be (T09–T11).** Todavía no hay sesiones registradas. Cada sesión se acreditará con su video, su ficha en `docs/validacion/entrevistas/` y la condición de EX02 que vio el participante. Hasta entonces, el consentimiento y la variante solo tienen como evidencia las pruebas automatizadas y la prueba en staging de 8.3.3.
 
+**Ensayo técnico del protocolo To-Be con participantes sintéticos.** Antes de las sesiones con estudiantes, el 28 de noviembre se repitió por script lo que T09, T10 y T11 comprueban del lado del sistema, con 12 cuentas sintéticas contra la API 0.13.0 en un entorno local. No son entrevistas ni reemplazan a los participantes: verifican que el instrumento de medición se comporta como dice 8.2.8 antes de exponer a una persona.
+
+| Control | Tarea | Resultado (12 cuentas) |
+|---|---|---|
+| Sin consentimiento, la API descarta los eventos (`accepted: 0`) | T09 | 12 de 12 |
+| Con consentimiento, la API acepta un evento del plan | T09 | 12 de 12 |
+| Después de retirarse, los eventos se descartan otra vez | T09 | 12 de 12 |
+| La cuenta y su sesión siguen activas después de retirarse | T09 | 12 de 12 |
+| La condición de EX02 es la misma en web y Android para la misma persona | T10 | 12 de 12 (6 en A y 6 en B) |
+| Un evento con un campo privado (correo) se rechaza con `analytics.property_not_allowed` | T11 | 12 de 12 |
+| Un evento que no está en el plan se rechaza con `analytics.event_unknown` | T11 | 12 de 12 |
+
+Los recorridos completos de la web (31 pasos en Chromium, Edge, Firefox y WebKit) y de Android (16 pasos) también pasaron por la participación en la medición, el retiro y la condición B de EX02 sin errores. Lo que el ensayo no puede responder es si las personas entienden qué se registra y dónde sigue la conversación; eso solo lo responden las sesiones T09 a T11 con estudiantes.
+
 ## 8.4. Experiment Aftermath & Analysis
 
 ### 8.4.1. Analysis and Interpretation of Results
