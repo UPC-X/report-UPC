@@ -9731,7 +9731,7 @@ El pull request [#36](https://github.com/UPC-X/upcx-mobile/pull/36) completó el
 | **Sprint N°5 Velocity** | 15 |
 | **Sum of Story Points** | 15 |
 
-El Sprint 5 implementa los ítems 5 a 9 del backlog de 8.3.2 y avanza el 10, del 24 al 25/11/2026. Su objetivo es que el experimento EX02 pueda ejecutarse en staging: participación con consentimiento, eventos del plan 8.2.8 enviados a PostHog sin datos privados y la misma condición en web y Android. No se asignan Story Points retroactivos.
+El Sprint 5 implementa los ítems 5 a 9 del backlog de 8.3.2 y avanza el 10, del 24 al 25/11/2026. Su objetivo es que el experimento EX02 pueda ejecutarse en staging: participación con consentimiento, eventos del plan 8.2.8 enviados a PostHog sin datos privados y la misma condición en web y Android. Los Story Points del sprint son los de 8.3.2.
 
 | Ítem | Historia | Entregable | Integración |
 |---|---|---|---|
