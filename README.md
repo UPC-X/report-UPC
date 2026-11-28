@@ -756,7 +756,7 @@ Estos marcos tuvieron consecuencias concretas en el diseño de UPC-X:
   institucional `@upc.edu.pe` y un código de un solo uso, en lugar de solicitar documentos
   de identidad (DNI) por chat. Se recoge el dato mínimo necesario para acreditar la
   pertenencia a la comunidad UPC, en línea con el principio de respeto a la privacidad del
-  *ACM Code of Ethics* (1.6) y con la Ley N.º 29733 de Protección de Datos Personales.
+  *ACM Code of Ethics* (1.6) y con la Ley N.º 29733 de Protección de Datos Personales (Congreso de la República del Perú, 2011).
 - **Interés público sobre métrica de adopción.** El aviso permanente de coordinar la
   entrega dentro del campus y de no adelantar montos elevados prioriza la seguridad del
   estudiante por encima del volumen de transacciones, atendiendo al principio 1.03 del
@@ -3919,6 +3919,8 @@ El Product Backlog se gestiona en Trello y está disponible públicamente en [ht
 | 50 | US05 | Cierre voluntario de sesión | Como estudiante comprador o vendedor autenticado, quiero cerrar mi sesión de forma manual, para resguardar la privacidad de mi perfil en el dispositivo. | 1 |
 ## 3.4. Impact Mapping
 
+El Impact Map sigue el método de Adzic (2012), que enlaza un objetivo de negocio con los actores, los cambios de comportamiento esperados y los entregables que los provocan.
+
 El objetivo de negocio planteado para el primer incremento consiste en alcanzar doscientos estudiantes UPC verificados y cincuenta transacciones concretadas durante el primer mes posterior al lanzamiento en las sedes de Monterrico y San Miguel. Los actores considerados son el estudiante vendedor, el estudiante comprador y el visitante que aún no se ha registrado.
 
 ![Impact Map: UPC-X](img/impact/impact-map.png)
@@ -3946,7 +3948,7 @@ UPC-X utiliza una identidad sobria y contemporánea. El granate es el color de a
 
 El tono es más serio que divertido, porque el estudiante coordina dinero y un encuentro; casual en el trato, porque habla con compañeros de su universidad; respetuoso con la otra parte, y sereno, sin mensajes de urgencia que presionen una compra.
 
-La base del sistema es Material Design 3: su escala tipográfica, los estados de los componentes, las áreas táctiles mínimas y el uso de hojas inferiores, diálogos y snackbars, con los colores y fuentes propios de UPC-X.
+La base del sistema es Material Design 3 (Material Design, s. f.): su escala tipográfica, los estados de los componentes, las áreas táctiles mínimas y el uso de hojas inferiores, diálogos y snackbars, con los colores y fuentes propios de UPC-X.
 
 #### Color
 
@@ -5081,6 +5083,8 @@ El video (4 min 02 s) recorre el prototipo de Desktop Web Browser en Figma: expl
 
 ## 4.8. Domain-Driven Software Architecture
 
+Los diagramas de esta sección siguen los niveles de contexto, contenedores y componentes del modelo C4 (Brown, s. f.).
+
 La arquitectura de UPC-X sigue el enfoque de un **monolito modular**: una única API Spring Boot, compartida por la aplicación móvil y la aplicación web, con PostgreSQL para los datos estructurados y un almacén de objetos para las imágenes. Los bounded contexts **Identity & Access**, **Marketplace**, **Communication**, **Transactions & Reputation**, **Media** y **Support** organizan las responsabilidades del dominio dentro de ese mismo despliegue; no constituyen microservicios independientes.
 
 Los diagramas siguen el modelo C4 en sus tres primeros niveles: contexto del sistema, contenedores y componentes de la API.
@@ -5516,7 +5520,7 @@ El control de versiones se realiza con Git y GitHub en la organización [UPC-X](
 
 El repositorio de Web Services contiene el proyecto Spring Boot junto con sus pruebas, el contrato OpenAPI y la colección de Bruno.
 
-El flujo de trabajo aplica GitFlow, según el modelo de ramas propuesto por Vincent Driessen:
+El flujo de trabajo aplica GitFlow, según el modelo de ramas propuesto por Driessen (2010):
 
 * **`main`**: versiones estables. En la landing, es la rama que publica GitHub Pages.
 * **`develop`**: integración de las funcionalidades terminadas antes de pasar a `main`.
@@ -5524,7 +5528,7 @@ El flujo de trabajo aplica GitFlow, según el modelo de ramas propuesto por Vinc
 * **`release/<version>`**: preparación de una versión antes de integrarla en `main` y `develop`, por ejemplo `release/1.0.0`.
 * **`hotfix/<descripcion-breve>`**: correcciones urgentes sobre `main`, que se integran también en `develop`.
 
-Las versiones siguen Semantic Versioning 2.0.0 (`MAJOR.MINOR.PATCH`): `MAJOR` aumenta con cambios incompatibles, `MINOR` con funcionalidades compatibles y `PATCH` con correcciones. Los mensajes de commit siguen Conventional Commits, con los tipos `feat`, `fix`, `docs`, `test`, `ci`, `refactor` y `chore` y un ámbito opcional; por ejemplo, `feat: configurar el correo de soporte del formulario de contacto` o `docs(chapter5): redactar el acuerdo SaaS`.
+Las versiones siguen Semantic Versioning 2.0.0 (`MAJOR.MINOR.PATCH`): `MAJOR` aumenta con cambios incompatibles, `MINOR` con funcionalidades compatibles y `PATCH` con correcciones. Los mensajes de commit siguen Conventional Commits (*Conventional Commits 1.0.0*, s. f.), con los tipos `feat`, `fix`, `docs`, `test`, `ci`, `refactor` y `chore` y un ámbito opcional; por ejemplo, `feat: configurar el correo de soporte del formulario de contacto` o `docs(chapter5): redactar el acuerdo SaaS`.
 
 En los repositorios de código, el workflow `CI` de GitHub Actions se ejecuta en cada push a `main` o `develop` y en cada pull request. Sus jobs `api-checks`, `web-checks` y `mobile-checks` compilan el proyecto y ejecutan sus pruebas antes de integrar un cambio.
 
@@ -5575,7 +5579,7 @@ En los repositorios de código, el workflow `CI` de GitHub Actions se ejecuta en
   * Minúsculas continuas para nombres de paquetes.
 
 #### Gherkin
-* **Uso:** Lenguaje específico de dominio (DSL) para Behavior-Driven Development (BDD).
+* **Uso:** Lenguaje específico de dominio (DSL) para Behavior-Driven Development (BDD), con la sintaxis definida por Cucumber (s. f.).
 * **Estructura:** Uso de saltos de línea para separar escenarios y las palabras clave `Given`, `When`, `Then` y `And` para estructurar cada criterio de aceptación.
 
 
@@ -5917,7 +5921,7 @@ Las pruebas (`./mvnw verify`, con 214 pruebas ejecutadas localmente el 26/10/202
 
 ### 5.2.7. RESTful API documentation
 
-La API se documenta con OpenAPI 3.0.3, versión **0.13.0**, con **64 operaciones** agrupadas en 10 recursos (tags). El contrato se publica en [https://api.upcx.tech/api/openapi.json](https://api.upcx.tech/api/openapi.json) y su vista interactiva de solo lectura en `/api/docs`. Todas las rutas parten de `https://api.upcx.tech/api`, que es la URL del servicio desplegado; en desarrollo local la base es `http://localhost:8080/api`.
+La API se documenta con OpenAPI 3.0.3 (OpenAPI Initiative, 2020), versión **0.13.0**, con **64 operaciones** agrupadas en 10 recursos (tags). El contrato se publica en [https://api.upcx.tech/api/openapi.json](https://api.upcx.tech/api/openapi.json) y su vista interactiva de solo lectura en `/api/docs`. Todas las rutas parten de `https://api.upcx.tech/api`, que es la URL del servicio desplegado; en desarrollo local la base es `http://localhost:8080/api`.
 
 #### Convenciones generales
 
@@ -8745,7 +8749,7 @@ Estas observaciones coinciden con dos hallazgos de la auditoría recibida de [6.
 
 ## 6.4. Auditoría de Experiencias de Usuario
 
-Esta sección reúne las dos auditorías de experiencia de usuario del curso: la que RichStudent realizó al producto SecuraNet (6.4.1) y la que el grupo SANUVI realizó a UPC-X (6.4.2). Ambas usan la escala de severidad de 1 a 4 y la misma estructura de auditoría, e identifican las heurísticas de Nielsen vulneradas.
+Esta sección reúne las dos auditorías de experiencia de usuario del curso: la que RichStudent realizó al producto SecuraNet (6.4.1) y la que el grupo SANUVI realizó a UPC-X (6.4.2). Ambas usan la escala de severidad de 1 a 4 y la misma estructura de auditoría, e identifican las heurísticas de Nielsen (2024) vulneradas.
 
 ### 6.4.1. Auditoría realizada
 
@@ -9399,7 +9403,7 @@ El mismo día el incremento llegó a staging, se distribuyó la QA (10) y, por d
 
 # Capítulo VIII: Experiment-Driven Development
 
-El capítulo parte del corte 0.8.0 de los capítulos VI y VII y de su registro de entrega (Anexo F). La planificación y el diseño de 8.1 y 8.2 se fijaron el 13/11/2026. Las entrevistas de validación de [6.3.2](#632-registro-de-entrevistas), hechas del 11 al 13 de noviembre sobre la versión 0.10.0 y antes del rediseño, dan evidencia exploratoria para Q01; el piloto con las fichas de EX01 no se ha ejecutado. Entre el 16 y el 17 de noviembre el equipo integró en `develop` un rediseño del trato y del chat que toca las preguntas Q02 a Q05, y el 24 de noviembre integró el consentimiento, la medición y la variante de EX02. Ningún experimento con variantes tiene todavía datos de participantes, así que H01 a H04 no se aceptan ni se rechazan.
+El capítulo aplica el ciclo de Experiment-Driven Product Development de Rissen (2019), que el curso organiza en planificación, diseño, ejecución, análisis y aprendizaje continuo. Parte del corte 0.8.0 de los capítulos VI y VII y de su registro de entrega (Anexo F). La planificación y el diseño de 8.1 y 8.2 se fijaron el 13/11/2026. Las entrevistas de validación de [6.3.2](#632-registro-de-entrevistas), hechas del 11 al 13 de noviembre sobre la versión 0.10.0 y antes del rediseño, dan evidencia exploratoria para Q01; el piloto con las fichas de EX01 no se ha ejecutado. Entre el 16 y el 17 de noviembre el equipo integró en `develop` un rediseño del trato y del chat que toca las preguntas Q02 a Q05, y el 24 de noviembre integró el consentimiento, la medición y la variante de EX02. Ningún experimento con variantes tiene todavía datos de participantes, así que H01 a H04 no se aceptan ni se rechazan.
 
 ## 8.1. Experiment Planning
 
@@ -10121,10 +10125,10 @@ La matriz mira el sistema desde cuatro lentes (global, económica, ambiental y s
 
 | Lente GEES | Indicador o criterio clave | Hallazgo y estado del sistema | Estándar de referencia |
 |---|---|---|---|
-| Global | Soberanía de los datos, interoperabilidad y dependencia de proveedores. | Los datos se alojan en Estados Unidos: PostgreSQL en Neon y la API en Render, ambos en Ohio, y PostHog en su región US. Las imágenes están en Cloudflare R2 y el correo sale por Resend. Para la API, la cookie web y el token móvil usan HTTPS. El contrato OpenAPI 0.13.0 y la colección Bruno documentan las 64 operaciones. La interfaz está en español e inglés. **Brecha:** la transferencia de datos fuera del Perú todavía no se informa en los términos con el detalle que exige la ley. | Ley N.º 29733 de Protección de Datos Personales (Perú); ISO/IEC 27001 e ISO/IEC 27701; OpenAPI 3. |
-| Economic | Costo de operación, eficiencia y sostenibilidad del piloto. | Todo el piloto funciona en planes gratuitos: Render Free, Neon, R2, Resend, Firebase App Distribution y PostHog. No hay pagos ni costo mensual fijo. El precio es el arranque en frío de Render Free; la app avisa mientras despierta el servidor y reintenta las lecturas. UPC-X no cobra comisión ni intermedia el pago entre estudiantes. Con 200 usuarios activos y 20 visitas al mes por usuario, el primer límite que se supera es el cómputo de Neon (100 CU-hora al mes): si la base pasa despierta de 7:00 a 23:00 consume unas 120 CU-hora, y el plan Launch costaría unos 13 USD al mes. Quitar el arranque en frío de Render suma 7 USD al mes. Resend, R2, PostHog y la salida de Render aguantan varias veces ese volumen (tabla de Mediciones de impacto). **Brecha:** el piloto todavía no tiene presupuesto para ese paso. | ISO/IEC 25010 (eficiencia de desempeño); costo total de propiedad (TCO). |
-| Environmental | Consumo de cómputo, transferencia de datos y huella digital. | Los servicios gratuitos se suspenden sin tráfico, así que no queda un servidor encendido sin uso. Las fotos se reducen y comprimen en el dispositivo antes de subirse. La ruta de acceso web tiene un presupuesto de 90 KiB comprimidos que el CI comprueba (hoy 60,4 KiB). La entrega en las sedes evita envíos a domicilio y la reutilización entre estudiantes alarga la vida útil de los objetos. Con Lighthouse y el modelo Sustainable Web Design v4, la página de inicio de sesión transfiere 155 KiB y emite unos 0,024 g de CO2e por visita; una sesión con fotos de avisos, unos 0,18 g. Para 200 usuarios con 20 visitas al mes son entre 1,1 y 8,6 kg de CO2e al año. **Brecha:** es una estimación por bytes transferidos con la intensidad eléctrica global, no la energía que reportan Render, Neon o Cloudflare. | ISO 14001; GHG Protocol (alcance 3, servicios en la nube); Sustainable Web Design. |
-| Social | Accesibilidad, protección de quien usa la plataforma y equidad. | Solo entran estudiantes con correo institucional. El chat no expone el número de teléfono, hay bloqueo y reporte, y el comprobante de pago es privado y solo lo ven las dos partes. La medición necesita consentimiento explícito (US51), se puede retirar sin perder la cuenta (US52) y no registra texto, fotos, correo, nombre ni teléfono. El color principal sobre blanco alcanza un contraste de 7,5:1 (AAA) y Lighthouse da 100 en accesibilidad a la web y 98 a la landing. **Brecha:** faltan la revisión con TalkBack, corregir en la web los hallazgos de la auditoría de SANUVI (6.4.2), el nombre accesible del enlace de marca y del botón de idioma, que no coincide con su texto visible, y el orden de encabezados del pie de la landing. | WCAG 2.2; ISO 26000; ODS 4 y 12 de la ONU. |
+| Global | Soberanía de los datos, interoperabilidad y dependencia de proveedores. | Los datos se alojan en Estados Unidos: PostgreSQL en Neon y la API en Render, ambos en Ohio, y PostHog en su región US. Las imágenes están en Cloudflare R2 y el correo sale por Resend. Para la API, la cookie web y el token móvil usan HTTPS. El contrato OpenAPI 0.13.0 y la colección Bruno documentan las 64 operaciones. La interfaz está en español e inglés. **Brecha:** la transferencia de datos fuera del Perú todavía no se informa en los términos con el detalle que exige la ley. | Ley N.º 29733 de Protección de Datos Personales (Congreso de la República del Perú, 2011); ISO/IEC 27001 (ISO e IEC, 2022) e ISO/IEC 27701 (ISO e IEC, 2025); OpenAPI 3 (OpenAPI Initiative, 2020). |
+| Economic | Costo de operación, eficiencia y sostenibilidad del piloto. | Todo el piloto funciona en planes gratuitos: Render Free, Neon, R2, Resend, Firebase App Distribution y PostHog. No hay pagos ni costo mensual fijo. El precio es el arranque en frío de Render Free; la app avisa mientras despierta el servidor y reintenta las lecturas. UPC-X no cobra comisión ni intermedia el pago entre estudiantes. Con 200 usuarios activos y 20 visitas al mes por usuario, el primer límite que se supera es el cómputo de Neon (100 CU-hora al mes): si la base pasa despierta de 7:00 a 23:00 consume unas 120 CU-hora, y el plan Launch costaría unos 13 USD al mes. Quitar el arranque en frío de Render suma 7 USD al mes. Resend, R2, PostHog y la salida de Render aguantan varias veces ese volumen (tabla de Mediciones de impacto). **Brecha:** el piloto todavía no tiene presupuesto para ese paso. | ISO/IEC 25010 (ISO e IEC, 2023), eficiencia de desempeño; costo total de propiedad (TCO). |
+| Environmental | Consumo de cómputo, transferencia de datos y huella digital. | Los servicios gratuitos se suspenden sin tráfico, así que no queda un servidor encendido sin uso. Las fotos se reducen y comprimen en el dispositivo antes de subirse. La ruta de acceso web tiene un presupuesto de 90 KiB comprimidos que el CI comprueba (hoy 60,4 KiB). La entrega en las sedes evita envíos a domicilio y la reutilización entre estudiantes alarga la vida útil de los objetos. Con Lighthouse y el modelo Sustainable Web Design v4, la página de inicio de sesión transfiere 155 KiB y emite unos 0,024 g de CO2e por visita; una sesión con fotos de avisos, unos 0,18 g. Para 200 usuarios con 20 visitas al mes son entre 1,1 y 8,6 kg de CO2e al año. **Brecha:** es una estimación por bytes transferidos con la intensidad eléctrica global, no la energía que reportan Render, Neon o Cloudflare. | ISO 14001 (ISO, 2015); GHG Protocol, alcance 3, servicios en la nube (WRI y WBCSD, 2011); Sustainable Web Design (Mightybytes y Wholegrain Digital, s. f.). |
+| Social | Accesibilidad, protección de quien usa la plataforma y equidad. | Solo entran estudiantes con correo institucional. El chat no expone el número de teléfono, hay bloqueo y reporte, y el comprobante de pago es privado y solo lo ven las dos partes. La medición necesita consentimiento explícito (US51), se puede retirar sin perder la cuenta (US52) y no registra texto, fotos, correo, nombre ni teléfono. El color principal sobre blanco alcanza un contraste de 7,5:1 (AAA) y Lighthouse da 100 en accesibilidad a la web y 98 a la landing. **Brecha:** faltan la revisión con TalkBack, corregir en la web los hallazgos de la auditoría de SANUVI (6.4.2), el nombre accesible del enlace de marca y del botón de idioma, que no coincide con su texto visible, y el orden de encabezados del pie de la landing. | WCAG 2.2 (W3C, 2024); ISO 26000 (ISO, 2010); ODS 4 y 12 de la ONU (UN DESA, s. f.). |
 
 
 #### Mediciones de impacto
@@ -10142,7 +10146,7 @@ Las cifras de la matriz salen de mediciones hechas el 28 de noviembre de 2026 so
 
 El SEO de 60 en la web se debe a que staging tiene `noindex` a propósito, y el 96 de Best Practices al 401 de `/api/auth/me` cuando no hay sesión. En accesibilidad, la landing pierde puntos por el orden de encabezados del pie, y en la web el enlace de marca y el botón de idioma tienen un nombre accesible distinto de su texto visible (WCAG 2.5.3). El color principal `#a6192e` tiene un contraste de 7,5:1 sobre blanco (AAA) y de 6,9:1 sobre el fondo de la página (AA).
 
-La huella se calculó con el modelo Sustainable Web Design v4 (CO2.js 0.16.9), con la intensidad eléctrica global de 494 g de CO2e por kWh, sin hosting verde y contando cada visita como primera visita.
+La huella se calculó con el modelo Sustainable Web Design v4 (Mightybytes y Wholegrain Digital, s. f.), mediante CO2.js 0.16.9, con la intensidad eléctrica global de 494 g de CO2e por kWh, sin hosting verde y contando cada visita como primera visita.
 
 | Página | Bytes transferidos | CO2e por visita |
 |---|---|---|
@@ -10153,7 +10157,7 @@ La huella se calculó con el modelo Sustainable Web Design v4 (CO2.js 0.16.9), c
 
 Para el objetivo de 200 usuarios activos se supone 20 visitas al mes por usuario, es decir 4 000 visitas al mes. Eso da entre 94 g y 719 g de CO2e al mes, de 1,1 a 8,6 kg al año. La sesión estimada suma 12 miniaturas de 40 KiB y 2 fotos completas de 250 KiB a la carga medida.
 
-Con ese mismo volumen se revisaron los límites gratuitos de cada proveedor en sus páginas de precios.
+Con ese mismo volumen se revisaron los límites gratuitos de cada proveedor en sus páginas de precios (Render, s. f.; Neon, s. f.; Cloudflare, s. f.; Resend, s. f.; PostHog, s. f.; Firebase, s. f.).
 
 | Servicio | Límite gratuito | Uso con 200 usuarios | Se supera con | Primer costo |
 |---|---|---|---|---|
@@ -10259,15 +10263,11 @@ Appetite. (s. f.). *Appetite: Tu marketplace universitario*. Recuperado el 13 de
 
 Association for Computing Machinery. (2018). *ACM code of ethics and professional conduct*. https://www.acm.org/code-of-ethics
 
-Atlassian. (s. f.). *Trello*. Recuperado el 28 de noviembre de 2026, de https://trello.com/
-
-Broadcom. (s. f.). *Spring Boot* [Documentación]. Spring. Recuperado el 28 de noviembre de 2026, de https://docs.spring.io/spring-boot/index.html
-
 Brown, S. (s. f.). *C4 model*. Recuperado el 28 de noviembre de 2026, de https://c4model.com/
 
 Centro para el Análisis de Políticas Públicas en Educación Superior. (s. f.). *Invertir en el talento*. https://www.cappes.org/invertireneltalento
 
-Cloudflare. (s. f.). *Cloudflare R2*. Cloudflare Docs. Recuperado el 28 de noviembre de 2026, de https://developers.cloudflare.com/r2/
+Cloudflare. (s. f.). *R2 pricing*. Cloudflare Docs. Recuperado el 28 de noviembre de 2026, de https://developers.cloudflare.com/r2/pricing/
 
 ComexPerú. (2025, 22 de agosto). *Avances en la estrategia de interoperabilidad del BCRP en los pagos digitales*. https://www.comexperu.org.pe/articulo/avances-en-la-estrategia-de-interoperabilidad-del-bcrp-en-los-pagos-digitales
 
@@ -10285,19 +10285,15 @@ El Comercio. (2026). *Estudiar, pero no poder continuar: la brecha económica qu
 
 E-UPSJB. (s. f.). *E-UPSJB: Marketplace universitario sin comisiones*. Recuperado el 13 de septiembre de 2026, de https://www.emprendesanjuanino.com/
 
+Firebase. (s. f.). *Firebase pricing*. Google. Recuperado el 28 de noviembre de 2026, de https://firebase.google.com/pricing
+
 Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
-
-Firebase. (s. f.). *Firebase App Distribution*. Google. Recuperado el 28 de noviembre de 2026, de https://firebase.google.com/docs/app-distribution
-
-Flutter. (s. f.). *Flutter documentation*. Google. Recuperado el 28 de noviembre de 2026, de https://docs.flutter.dev/
 
 Gestión. (2026). *Educación: más de 881,000 estudiantes de nivel superior en riesgo de continuar formación por falta de dinero*. https://gestion.pe/peru/educacion-mas-de-881000-estudiantes-de-nivel-superior-en-riesgo-de-continuar-formacion-por-falta-de-dinero-noticia/
 
 Google. (s. f.). *Tell Google about localized versions of your page*. Google Search Central. https://developers.google.com/search/docs/advanced/crawling/localized-versions
 
 Gothelf, J., y Seiden, J. (2021). *Lean UX: Designing great products with agile teams* (3.ª ed.). O’Reilly Media.
-
-Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual. (s. f.). *Reclama Virtual*. https://enlinea.indecopi.gob.pe/reclamavirtual/
 
 International Organization for Standardization. (2010). *Guidance on social responsibility* (ISO 26000:2010). https://www.iso.org/standard/42546.html
 
@@ -10309,8 +10305,6 @@ International Organization for Standardization e International Electrotechnical 
 
 International Organization for Standardization e International Electrotechnical Commission. (2025). *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance* (ISO/IEC 27701:2025). https://www.iso.org/standard/85819.html
 
-JUnit Team. (s. f.). *JUnit user guide*. Recuperado el 28 de noviembre de 2026, de https://docs.junit.org/current/user-guide/
-
 La República. (2025a, 9 de marzo). *Reclama Virtual: conoce la plataforma de Indecopi para realizar reclamos en caso de tener problemas con una compra por internet*. https://larepublica.pe/economia/2025/03/09/reclama-virtual-conoce-la-plataforma-de-indecopi-para-realizar-reclamos-en-caso-de-tener-problemas-con-una-compra-por-internet-atmp-476010
 
 La República. (2025b, 3 de agosto). *Suplantan identidad de estudiante peruano para estafar en Marketplace y roban más de S/20.000*. https://larepublica.pe/sociedad/2025/08/03/suplantan-identidad-de-estudiante-peruano-para-estafar-en-marketplace-y-roban-mas-de-s20000-me-han-demandado-evat-ntpe-104940
@@ -10319,51 +10313,37 @@ La República. (2025c, 9 de enero). *Sunedu: la universidad con más demanda en 
 
 Material Design. (s. f.). *Material Design 3*. Google. Recuperado el 28 de noviembre de 2026, de https://m3.material.io/
 
-Microsoft. (s. f.). *Installation* [Documentación de Playwright]. Recuperado el 28 de noviembre de 2026, de https://playwright.dev/docs/intro
-
 Mightybytes y Wholegrain Digital. (s. f.). *Sustainable Web Design*. Recuperado el 28 de noviembre de 2026, de https://sustainablewebdesign.org/
 
-Neon. (s. f.). *Neon Postgres* [Documentación]. Recuperado el 28 de noviembre de 2026, de https://neon.com/docs/introduction
+Neon. (s. f.). *Pricing*. Recuperado el 28 de noviembre de 2026, de https://neon.com/pricing
 
 Nielsen, J. (2024, 30 de enero). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 
 OpenAPI Initiative. (2020, 20 de febrero). *OpenAPI Specification v3.0.3*. https://spec.openapis.org/oas/v3.0.3.html
 
-PostHog. (s. f.). *PostHog docs*. Recuperado el 28 de noviembre de 2026, de https://posthog.com/docs
-
-Preston-Werner, T. (s. f.). *Semantic Versioning 2.0.0*. Recuperado el 28 de noviembre de 2026, de https://semver.org/spec/v2.0.0.html
+PostHog. (s. f.). *Product analytics pricing*. Recuperado el 28 de noviembre de 2026, de https://posthog.com/docs/product-analytics/pricing
 
 Progressa Lean. (s. f.). *5W+2H: Técnica de análisis de problemas*. https://www.progressalean.com/5w2h-tecnica-de-analisis-de-problemas/
 
-Render. (s. f.). *Render docs*. Recuperado el 28 de noviembre de 2026, de https://render.com/docs
+Render. (s. f.). *Deploy for free*. Render Docs. Recuperado el 28 de noviembre de 2026, de https://render.com/docs/free
 
-Resend. (s. f.). *Introduction* [Documentación]. Recuperado el 28 de noviembre de 2026, de https://resend.com/docs/introduction
+Resend. (s. f.). *Pricing*. Recuperado el 28 de noviembre de 2026, de https://resend.com/pricing
 
 RichStudent. (2026). *UPC-X* [Prototipo Figma]. https://modem-palm-13537798.figma.site/
 
 Rissen, P. (2019). *Experiment-driven product development: How to use a data-informed approach to learn, iterate, and succeed faster*. Apress. https://doi.org/10.1007/978-1-4842-5528-5
 
-Superintendencia Nacional de Educación Superior Universitaria. (2017, 6 de octubre). *Sunedu otorga licenciamiento a la Universidad Peruana de Ciencias Aplicadas*. https://www.sunedu.gob.pe/sunedu-otorga-licenciamiento-universidad-peruana-de-ciencias-aplicadas-upc/
-
 UniPedidos. (s. f.). *UniPedidos: Tu marketplace universitario PUCP*. Recuperado el 13 de septiembre de 2026, de https://www.unipedidos.app/
 
 United Nations Department of Economic and Social Affairs. (s. f.). *The 17 goals*. Recuperado el 28 de noviembre de 2026, de https://sdgs.un.org/goals
 
-Universidad Peruana de Ciencias Aplicadas. (2026). *1ASI0732 Diseño de Experimentos de Ingeniería de Software: Final project statement* (Periodo 202620, NRC 9082) [Documento de enunciado del curso].
-
 Universidad Peruana de Ciencias Aplicadas. (s. f.). *Campus*. Recuperado el 13 de septiembre de 2026, de https://www.upc.edu.pe/nosotros/campus/
-
-Vitest. (s. f.). *Getting started*. VoidZero. Recuperado el 28 de noviembre de 2026, de https://vitest.dev/guide/
-
-Vue.js. (s. f.). *Introduction*. Recuperado el 28 de noviembre de 2026, de https://vuejs.org/guide/introduction.html
 
 W3C. (2023). *Understanding success criterion 1.4.3: Contrast (minimum)*. Web Content Accessibility Guidelines 2.2. https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum
 
 W3C. (2024, 12 de diciembre). *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
 
 World Resources Institute y World Business Council for Sustainable Development. (2011). *Greenhouse Gas Protocol: Corporate value chain (Scope 3) accounting and reporting standard*. https://ghgprotocol.org/corporate-value-chain-scope-3-standard
-
----
 
 <div class="page"></div>
 
