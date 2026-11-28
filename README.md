@@ -10015,6 +10015,19 @@ Hallazgos de las tres sesiones con resumen (E02, E04 y E05) y respuesta del prod
 
 Los recorridos completos de la web (31 pasos en Chromium, Edge, Firefox y WebKit) y de Android (16 pasos) también pasaron por la participación en la medición, el retiro y la condición B de EX02 sin errores. Lo que el ensayo no puede responder es si las personas entienden qué se registra y dónde sigue la conversación; eso solo lo responden las sesiones T09 a T11 con estudiantes.
 
+**Lo que las entrevistas de validación ya responden de T10 y T11.** Las seis entrevistas de 6.3.2 se hicieron sobre la versión 0.10.0, antes de que existieran la sección de medición y la variante B, así que ninguna observó T09 ni la condición de EX02. Sí preguntaron dónde prefiere cada persona seguir la conversación y qué datos le preocupa exponer, que es lo que T10 y T11 buscan entender. La tabla recoge solo lo que cada participante dijo.
+
+| Sesión | Segmento | T09: participar y retirarse | T10: dónde espera seguir la conversación | T11: qué datos le preocupa exponer |
+|---|---|---|---|---|
+| E05 | Vendedora | No observado | «Yo preferiría que toda comunicación se haga mediante la aplicación». Antes vendía por WhatsApp y no quiere que su número llegue a estudiantes de otras clases y carreras. | Su número personal de WhatsApp: prefiere «una comunicación filtrada» dentro de la aplicación. Valoró que el número no se comparta y que quien compra sea un estudiante verificado. |
+| E06 | Vendedora | No observado | Prefiere publicar, conversar y coordinar en una misma plataforma, porque en los grupos de WhatsApp e Instagram «las publicaciones se pierden entre tantos mensajes». | No lo mencionó. |
+| E02 | Comprador | No observado | Usó el chat interno para coordinar; al preguntarle qué haría que siguiera en UPC-X después de la venta, pidió avisos de productos nuevos sin exceso y respuestas rápidas. | Que la otra persona sea realmente un estudiante; el registro con correo institucional le pareció razonable por eso. |
+| E04 | Vendedor | No observado | Antes vendía por WhatsApp y por recomendación; valoró el chat interno de UPC-X. | No lo mencionó. |
+| E01 | Compradora | No observado | Si algo no está claro, preguntaría directamente al vendedor. | No lo mencionó. |
+| E03 | Comprador | No observado | El video no tiene audio. | El video no tiene audio. |
+
+Para T10, la evidencia apunta en la dirección de la premisa de EX02: las dos vendedoras que hablaron del canal prefieren que la conversación siga dentro de UPC-X, y una de ellas por proteger su número. Son dos personas y una versión anterior a la variante, así que no aceptan H01; solo justifican medir EX02 con la condición B. T09 y la comprensión de qué registra la medición siguen sin evidencia de usuarios.
+
 ## 8.4. Experiment Aftermath & Analysis
 
 ### 8.4.1. Analysis and Interpretation of Results
