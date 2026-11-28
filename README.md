@@ -10119,6 +10119,19 @@ La revisión de los datos ocurre en dos puntos: poco después de empezar, para c
 
 ### 8.6.1. About-the-Product Intro Video
 
+El video presenta UPC-X a quienes visitan la landing y a quienes usan las aplicaciones. Muestra el problema de comprar y vender entre estudiantes en grupos de mensajería, la propuesta de un solo lugar para la comunidad UPC con ingreso por correo institucional, y escenas del producto 0.13.0: la landing, la búsqueda con la reputación del vendedor, el chat, el trato, la entrega confirmada por ambas partes en la web y en Android, y la participación voluntaria en la medición. Incluye la opinión de una estudiante compradora y de una estudiante vendedora recogida en las entrevistas de validación. Las escenas usan datos de prueba y la música de fondo es original del equipo.
+
+| Dato | Valor |
+|---|---|
+| Duración | 1:59 |
+| Archivo | upc-pre-202620-1asi0732-9082-richstudent-about-the-product-sprint-5.mp4 |
+| Microsoft Stream | — |
+| YouTube | — |
+
+<p align="center">
+  <img src="img/img-evidence/video-about-the-product-tb2.png" alt="Escena del video About-the-Product de UPC-X" width="100%">
+</p>
+
 ### 8.6.2. Resumen usando Gees FrameWork
 
 La matriz mira el sistema desde cuatro lentes (global, económica, ambiental y social) y describe UPC-X tal como está desplegado en el corte 0.13.0; lo que todavía no se cumple figura como brecha y no como logro.
@@ -10242,6 +10255,19 @@ Informar en los términos y en la política de privacidad dónde se alojan los d
 <div class="page"></div>
 
 ## Video App Validation
+
+El video recorre la aplicación Android de UPC-X en su variante QA, versión 0.13.0, en un dispositivo de prueba conectado a la API 0.13.0 con cuentas de prueba. Muestra los 16 pasos de la validación: registro con correo institucional, verificación con el código del correo, búsqueda, detalle del aviso, chat con el aviso al escribir un número de celular, nota de voz, propuesta de trato solo con el precio, aceptación de la vendedora, foto de la constancia de pago, entrega confirmada por ambas partes, reseña, participación y retiro de la medición, cambio de idioma y la condición B del contacto de EX02. Los 16 pasos se completaron sin errores, y el mismo recorrido en la web pasó los 31 pasos en Chromium, Edge, Firefox y WebKit. La distribución a testers de la variante QA se hace con Firebase App Distribution, como se describe en el Capítulo VII.
+
+| Dato | Valor |
+|---|---|
+| Duración | 2:58 |
+| Archivo | upc-pre-202620-1asi0732-9082-richstudent-app-validation-tb2.mp4 |
+| Microsoft Stream | — |
+| YouTube | — |
+
+<p align="center">
+  <img src="img/img-evidence/video-app-validation-tb2.png" alt="Inicio del video App Validation y paso de la aplicación Android" width="70%">
+</p>
 
 ## Video About-the-Team
 
