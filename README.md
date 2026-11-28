@@ -111,6 +111,8 @@
 | 1.51 | 25/11/2026 | Luis Manuel Espinoza Navarrete | Capítulo VIII: medición con PostHog implementada y desplegada en staging; 8.2.2, 8.2.4, 8.2.8, 8.3 y 8.3.2 actualizados; 8.3.3.1–8.3.3.5 con evidencia; 8.3.4 reescrito como validación To-Be sin repetir 6.3; 8.6.2 con la matriz GEES que pide el enunciado. |
 | 1.52 | 25/11/2026 | Luis Manuel Espinoza Navarrete | Capítulo VIII: PostHog descarta la IP de los eventos (8.2.8); prueba del trato completo en staging y dashboard de TS09 con M01–M04 (8.3.3.3 y 8.3.3.5). |
 | 1.53 | 27/11/2026 | Gilbert Alonso Huarcaya Matias | Cierre del TB2: Capítulo VIII integrado sobre `develop` (rediseño en 8.3.1 a 8.3.3, 8.3.3.6, 8.4.1, 8.4.2, 8.5.1 y matriz de evaluación ética y de impacto); Sprint 2 y Sprint 3 en 5.2.1 con su lista de Trello; ejemplos de solicitud y respuesta de las 64 operaciones en 5.2.7; estado de los 17 hallazgos de SANUVI en 6.4.2; resúmenes de E01 y E06; anexos E a L en lugar de enlaces a archivos del repositorio; Collaboration Insights, Student Outcome y conclusiones del TB2. |
+| 1.54 | 28/11/2026 | Manuel Alejandro Molina Vásquez | Historias To-Be y Product Backlog To-Be (8.3.1 y 8.3.2), y Student Outcome del TB2 con la revisión exploratoria en staging. |
+| 1.55 | 28/11/2026 | Gilbert Alonso Huarcaya Matias | Product Backlog To-Be con Story Points, orden por valor y captura de Trello (8.3.2); planificación y backlog con tareas de los Sprint 4 y 5 (8.3.3.1); listas de Trello actualizadas en 5.2.1 y 8.3.3.1. |
 
 
 <div class="page"></div>
@@ -262,7 +264,7 @@ En el TB2 el informe se trabajó sobre el capítulo VIII y sobre las entrevistas
       </tr>
       <tr>
          <td>Manuel Alejandro Molina Vásquez</td>
-         <td>Entrevista de validación E04. Estructura de 8.3.3 y de 8.4 a 8.6, y primera versión de 8.3.4 con los objetivos, los segmentos y el procedimiento de las entrevistas To-Be.</td>
+         <td>Entrevista de validación E04. Estructura de 8.3.3 y de 8.4 a 8.6, primera versión de 8.3.4 con los objetivos, los segmentos y el procedimiento de las entrevistas To-Be, revisión exploratoria de las funciones To-Be en staging y actualización de 8.3.1 y 8.3.2.</td>
       </tr>
       <tr>
          <td>Mathias Javier Murillo</td>
@@ -9574,29 +9576,72 @@ Las US54 a US57 son cambios To-Be ya integrados; US53 y TS09 siguen asociados a 
 
 ### 8.3.2. To-Be Product Backlog
 
-El backlog prioriza primero la comprensión y los controles necesarios para medir, y deja explícitas las dependencias que impiden convertir entrega técnica en resultado experimental. El estado corresponde al corte del 28 de noviembre de 2026 y distingue implementación, habilitación y validación con participantes.
+El backlog ordena las historias por el valor que aportan al intercambio entre estudiantes: primero el trato y la conversación, después la medición que permite evaluarlos, y deja explícitas las dependencias que impiden convertir entrega técnica en resultado experimental. El estado corresponde al corte del 28 de noviembre de 2026 y distingue implementación, habilitación y validación con participantes.
+
+| # Orden | User Story Id | Título | Descripción | Story Points |
+|---:|---|---|---|---:|
+| 1 | US54 | Reputación del vendedor en cada aviso | Como comprador, quiero ver la calificación y las ventas del vendedor en cada aviso, para decidir antes de abrir el detalle. | 3 |
+| 2 | US55 | Trato acordado solo con el precio | Como estudiante, quiero cerrar un trato acordando solo el precio, para no completar datos que todavía no conozco. | 5 |
+| 3 | US56 | Fotos, notas de voz y pago acreditado en el chat | Como estudiante, quiero enviar fotos, notas de voz y respuestas en el chat, para coordinar todo en la misma conversación. | 8 |
+| 4 | US57 | Aviso al escribir un número de celular | Como estudiante, quiero que el chat me avise al escribir un celular, para saber qué pierdo fuera de UPC-X. | 2 |
+| 5 | US53 | Variante B del contacto interno | Como comprador, quiero reconocer cómo iniciar la coordinación en UPC-X, para entender dónde continúa la conversación. | 2 |
+| 6 | US51 | Participar en la medición con consentimiento | Como estudiante, quiero conocer qué se mide y decidir si participo, para controlar mis datos. | 3 |
+| 7 | US52 | Dejar de participar sin perder la cuenta | Como participante, quiero retirar mi participación, para detener la medición sin perder mi cuenta. | 2 |
+| 8 | TS07 | Eventos validados contra el plan de medición | Como equipo, queremos un esquema mínimo de eventos, para medir sin registrar contenido privado. | 5 |
+| 9 | TS08 | Asignación estable de la variante | Como equipo, queremos una asignación estable por participante, para evitar cruces entre condiciones. | 3 |
+| 10 | TS09 | Cohortes y métricas | Como equipo, queremos obtener M01 a M06, G01 y G02 por cohorte, para decidir con denominadores auditables. | 5 |
+
+El estado, la dependencia y la evidencia de cada ítem se siguen en la tabla siguiente.
 
 | Orden | Ítem priorizado | Tarjeta | Dependencia | Entregable verificable | Estado actual |
 |---|---|---|---|---|---|
-| 1 | US51/US52 — consentimiento y retirada | Todas | Protocolo del piloto y acuerdo de custodia/plazo | Decisión persistente, explicación comprensible y bloqueo del nuevo registro al retirarse | Implementado en 0.13.0 (staging) |
-| 2 | TS07 — esquema mínimo de eventos | Todas | US51/US52 | Eventos versionados, campos privados rechazados, consentimiento obligatorio y deduplicación | Implementado y probado en staging |
-| 3 | TS08 — asignación y exclusión | EX02–EX05 | TS07 | Misma condición web/Android por participante y sin exposición simultánea a experimentos incompatibles | Implementado para EX02; exclusión global pendiente de un segundo experimento |
-| 4 | Ejecutar piloto de comprensión con instrumentos de 6.3 | Q01/EX01 | Reclutamiento, consentimiento y acceso a staging | Fichas completadas, hallazgos observados y limitaciones registradas | Entrevistas As-Is existentes; piloto To-Be sin ejecutar |
-| 5 | TS09 — cohortes y métricas | EX02–EX05 | TS07/TS08 y piloto habilitado | Denominadores por participante, ventanas completas, pérdidas/duplicados y resultado no calculable si corresponde | Dashboard disponible con datos sintéticos; sin cohorte de participantes |
-| 6 | US53 — variante del contacto interno | Q02/EX02 | TS07–TS09 y ausencia de confusión crítica en Q01 | Control A y variante B equivalentes en destino y permisos; comparación A/B con M01 y ventanas completas | Condición B integrada; evaluación pendiente |
-| 7 | US54 — reputación del vendedor en cada aviso | Q03/EX03 | Contrato de API y datos reales o sintéticos; línea base antes de medir | Calificación, reseñas y ventas visibles en los catálogos previstos | Implementado en 0.13.0 (staging) |
-| 8 | US55 — trato con solo el precio | Q05/EX05 | API, web y móvil | Lugar/hora opcionales, acuerdo de siete días y fecha histórica sin encuentro | Implementado en 0.13.0 (staging) |
-| 9 | US56 — fotos, notas de voz y pago acreditado | Q04/EX04 | API, web y móvil | Medios privados, `clientId` idempotente y comprobante conectado al cierre | Implementado en 0.13.0 (staging) |
-| 10 | US57 — aviso ante un número de celular | Q02/EX02 | US53 y reglas equivalentes en ambos clientes | Aviso no bloqueante y sin botón de número de cobro | Implementado en 0.13.0 (staging) |
+| 1 | US54 — reputación del vendedor en cada aviso | Q03/EX03 | Contrato de API y datos reales o sintéticos; línea base antes de medir | Calificación, reseñas y ventas visibles en los catálogos previstos | Implementado en 0.13.0 (staging) |
+| 2 | US55 — trato con solo el precio | Q05/EX05 | API, web y móvil | Lugar/hora opcionales, acuerdo de siete días y fecha histórica sin encuentro | Implementado en 0.13.0 (staging) |
+| 3 | US56 — fotos, notas de voz y pago acreditado | Q04/EX04 | API, web y móvil | Medios privados, `clientId` idempotente y comprobante conectado al cierre | Implementado en 0.13.0 (staging) |
+| 4 | US57 — aviso ante un número de celular | Q02/EX02 | US53 y reglas equivalentes en ambos clientes | Aviso no bloqueante y sin botón de número de cobro | Implementado en 0.13.0 (staging) |
+| 5 | US53 — variante del contacto interno | Q02/EX02 | TS07–TS09 y ausencia de confusión crítica en Q01 | Control A y variante B equivalentes en destino y permisos; comparación A/B con M01 y ventanas completas | Condición B integrada; evaluación pendiente |
+| 6 | US51/US52 — consentimiento y retirada | Todas | Protocolo del piloto y acuerdo de custodia/plazo | Decisión persistente, explicación comprensible y bloqueo del nuevo registro al retirarse | Implementado en 0.13.0 (staging) |
+| 7 | TS07 — esquema mínimo de eventos | Todas | US51/US52 | Eventos versionados, campos privados rechazados, consentimiento obligatorio y deduplicación | Implementado y probado en staging |
+| 8 | TS08 — asignación y exclusión | EX02–EX05 | TS07 | Misma condición web/Android por participante y sin exposición simultánea a experimentos incompatibles | Implementado para EX02; exclusión global pendiente de un segundo experimento |
+| 9 | TS09 — cohortes y métricas | EX02–EX05 | TS07/TS08 y piloto habilitado | Denominadores por participante, ventanas completas, pérdidas/duplicados y resultado no calculable si corresponde | Dashboard disponible con datos sintéticos; sin cohorte de participantes |
+| 10 | Ejecutar piloto de comprensión con instrumentos de 6.3 | Q01/EX01 | Reclutamiento, consentimiento y acceso a staging | Fichas completadas, hallazgos observados y limitaciones registradas | Entrevistas As-Is existentes; piloto To-Be sin ejecutar |
 | 11 | Refinar variantes futuras de reputación, constancia y encuentro | Q03–Q05/EX03–EX05 | Hallazgos, línea base, escala viable y revisión de privacidad | Nuevas historias específicas solo después de aprender qué comportamiento necesita cambiar | Diseños reemplazados por US54–US56; no iniciar A/B hasta contar evidencia |
 
-Las historias no tienen Story Points asignados y no se añaden estimaciones retrospectivas. Los cambios siguen el flujo feature → `develop` por PR y CI, candidato integrado y staging; una modificación en este capítulo no despliega instrumentación ni promueve variantes a producción. La versión 0.13.0, que reúne los dos sprints To-Be, se promovió a `main` y se desplegó en staging el 25 de noviembre. La aceptación de una variante queda condicionada a participantes, denominadores completos y una decisión registrada en 8.4.
+Los Story Points se asignaron al cierre del ciclo con la escala 1, 2, 3, 5 y 8 del Product Backlog. Los cambios siguen el flujo feature → `develop` por PR y CI, candidato integrado y staging; una modificación en este capítulo no despliega instrumentación ni promueve variantes a producción. La versión 0.13.0, que reúne los dos sprints To-Be, se promovió a `main` y se desplegó en staging el 25 de noviembre. La aceptación de una variante queda condicionada a participantes, denominadores completos y una decisión registrada en 8.4.
+
+El backlog se gestiona en el tablero público del equipo: [https://trello.com/b/BRl5BkKh](https://trello.com/b/BRl5BkKh). La lista Product Backlog guarda lo pendiente, In Progress la historia en curso y cada sprint sus historias terminadas.
+
+<p align="center">
+  <b>Product Backlog To-Be en el tablero del equipo</b>
+</p>
+
+<p align="center">
+  <img src="img/img-evidence/cap8-trello-product-backlog-to-be.png" alt="Listas Product Backlog, In Progress, Sprint 4 y Sprint 5 del tablero UPC-X en Trello" width="100%">
+</p>
 
 ### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
 El incremento To-Be pasó por el mismo pipeline del capítulo VII: cada cambio entra a `develop` por pull request, la CI ejecuta las pruebas y la verificación del contrato, y solo después se promueve a `main` y a producción. El 16 y el 17 de noviembre se integraron en `develop` catorce pull requests de la API, la aplicación web y la aplicación móvil, y el 24 de noviembre otros tres con la medición. El 25 de noviembre la versión 0.13.0 se promovió a `main` en los tres repositorios ([#59](https://github.com/UPC-X/upcx-api/pull/59) de la API, [#45](https://github.com/UPC-X/upcx-web/pull/45) y [#49](https://github.com/UPC-X/upcx-web/pull/49) de la web y [#43](https://github.com/UPC-X/upcx-mobile/pull/43) de la app), y el flujo de promoción del candidato verificado la desplegó en staging, que responde con el contrato 0.13.0. El último despliegue de la API a producción es el de la versión 0.10.0, del 4 de noviembre.
 
 #### 8.3.3.1. To-Be Sprint Backlogs
+
+##### Sprint 4
+
+###### Sprint Planning Background 4
+
+| Campo | Detalle |
+| :--- | :--- |
+| **Sprint #** | Sprint 4 |
+| **Date** | 2026-11-16 al 2026-11-17 |
+| **Time** | — |
+| **Location** | — |
+| **Prepared By** | — |
+| **Attendees** | — |
+| **Sprint N°4 Review Summary** | El Sprint 3 cerró el ciclo de la transacción y la seguridad de la cuenta en la versión 0.8.0. El 04/11 llegó a producción la versión 0.10.0 y del 11 al 13/11 se hicieron las entrevistas de validación de 6.3.2. |
+| **Sprint N°4 Retrospective Summary** | Las entrevistas mostraron dudas al pactar el encuentro y el pago, y pidieron ver la reputación de la contraparte antes de decidir. |
+| **Sprint Goal** | **Our focus is on keeping the whole deal inside the conversation. We believe it lets students agree on price, payment and meeting without leaving UPC-X. This will be confirmed when the next validation sessions complete a deal from the chat.** |
+| **Sprint N°4 Velocity** | 18 |
+| **Sum of Story Points** | 18 |
 
 El Sprint 4, el primero To-Be, se integró en `develop` el 16 y el 17 de noviembre. Lleva a la conversación del aviso todo lo que antes estaba en pantallas aparte: el precio, el pago, el encuentro y el cierre. También muestra la reputación del vendedor desde el catálogo. Cada historia se relaciona con la pregunta del backlog de 8.1.4 que toca.
 
@@ -9609,7 +9654,41 @@ El Sprint 4, el primero To-Be, se integró en `develop` el 16 y el 17 de noviemb
 
 El pull request [#36](https://github.com/UPC-X/upcx-mobile/pull/36) completó el sprint con ajustes de identidad visual y la cámara al publicar.
 
-El Sprint 5 implementa los ítems 2 a 6 del backlog de 8.3.2, del 24 al 25/11/2026. Su objetivo es que el experimento EX02 pueda ejecutarse en staging: participación con consentimiento, eventos del plan 8.2.8 enviados a PostHog sin datos privados y la misma condición en web y Android. No se asignan Story Points retroactivos.
+###### Sprint Backlog 4
+
+| User Story Id | User Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
+| US54 | Reputación del vendedor en cada aviso | T81 | Reputación en la API | Devolver calificación, reseñas y ventas del vendedor en cada aviso (upcx-api #56). | 5 | Luis Espinoza | Done |
+| US54 | Reputación del vendedor en cada aviso | T82 | Reputación en Android | Mostrar la reputación al explorar el catálogo (upcx-mobile #39). | 4 | Luis Espinoza | Done |
+| US55 | Trato acordado solo con el precio | T83 | Trato sin lugar ni hora en la API | Hacer opcionales el lugar y la hora en el contrato 0.12.0 (upcx-api #57). | 6 | Luis Espinoza | Done |
+| US55 | Trato acordado solo con el precio | T84 | Trato en la web | Cerrar el trato con solo el precio desde la conversación (upcx-web #40). | 6 | Luis Espinoza | Done |
+| US55 | Trato acordado solo con el precio | T85 | Trato en Android | Cerrar el trato con solo el precio y ajustar la fecha sin encuentro (upcx-mobile #37, #40 y #41). | 8 | Luis Espinoza | Done |
+| US55 | Trato acordado solo con el precio | T86 | Pruebas end to end | Ajustar las pruebas reales al trato sin encuentro (upcx-web #41 y #42). | 4 | Luis Espinoza | Done |
+| US56 | Fotos, notas de voz y pago acreditado en el chat | T87 | Fotos y respuestas en la API | Guardar fotos privadas y respuestas citadas en el contrato 0.11.0 (upcx-api #55). | 8 | Luis Espinoza | Done |
+| US56 | Fotos, notas de voz y pago acreditado en el chat | T88 | Chat de la web | Mostrar fotos, respuestas y notas de voz (upcx-web #39 y #40). | 8 | Luis Espinoza | Done |
+| US56 | Fotos, notas de voz y pago acreditado en el chat | T89 | Chat de Android | Enviar fotos, respuestas y notas de voz con el compositor nuevo (upcx-mobile #38 y #40). | 8 | Luis Espinoza | Done |
+| US57 | Aviso al escribir un número de celular | T90 | Aviso en la web | Avisar al escribir un celular y dejar de compartir el número de cobro (upcx-web #43). | 4 | Luis Espinoza | Done |
+| US57 | Aviso al escribir un número de celular | T91 | Aviso en Android | Aplicar la misma regla en la conversación (upcx-mobile #37). | 4 | Luis Espinoza | Done |
+
+##### Sprint 5
+
+###### Sprint Planning Background 5
+
+| Campo | Detalle |
+| :--- | :--- |
+| **Sprint #** | Sprint 5 |
+| **Date** | 2026-11-24 al 2026-11-25 |
+| **Time** | — |
+| **Location** | — |
+| **Prepared By** | — |
+| **Attendees** | — |
+| **Sprint N°5 Review Summary** | El Sprint 4 integró en `develop` la reputación en cada aviso, el trato con solo el precio, las fotos y notas de voz del chat y el aviso ante un celular (US54 a US57). |
+| **Sprint N°5 Retrospective Summary** | El trato sin lugar ni hora obligó a ajustar las pruebas end to end de la web y la fecha del historial en Android. |
+| **Sprint Goal** | **Our focus is on running EX02 with consent in staging. We believe it lets the team measure the contact variant without recording private content. This will be confirmed when events from consenting participants arrive with their assigned condition.** |
+| **Sprint N°5 Velocity** | 15 |
+| **Sum of Story Points** | 15 |
+
+El Sprint 5 implementa los ítems 5 a 9 del backlog de 8.3.2 y avanza el 10, del 24 al 25/11/2026. Su objetivo es que el experimento EX02 pueda ejecutarse en staging: participación con consentimiento, eventos del plan 8.2.8 enviados a PostHog sin datos privados y la misma condición en web y Android. No se asignan Story Points retroactivos.
 
 | Ítem | Historia | Entregable | Integración |
 |---|---|---|---|
@@ -9620,6 +9699,22 @@ El Sprint 5 implementa los ítems 2 a 6 del backlog de 8.3.2, del 24 al 25/11/20
 | Landing | TS07 | Visitas y clics en llamados a la acción sin cookies. | Landing [#5](https://github.com/UPC-X/Landing-Page/pull/5) |
 | Métricas | TS09 | Dashboard en PostHog con M01–M04, M06, exposición, G02 y landing (8.3.3.5). | Configuración de PostHog |
 | Entrega | — | Contrato 0.13.0 en `main` y candidata integrada desplegada en staging; producción sigue en 0.10.0. | API [#59](https://github.com/UPC-X/upcx-api/pull/59), web [#45](https://github.com/UPC-X/upcx-web/pull/45), móvil [#43](https://github.com/UPC-X/upcx-mobile/pull/43) |
+
+###### Sprint Backlog 5
+
+| User Story Id | User Story Title | Task Id | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :---: | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
+| US51 | Participar en la medición con consentimiento | T92 | Consentimiento en la API | Registrar la decisión con la migración V23 y `GET/PUT /api/me/analytics` (upcx-api #58). | 6 | Luis Espinoza | Done |
+| US51 | Participar en la medición con consentimiento | T93 | Pantalla en la web | Explicar qué se mide y permitir participar desde el perfil (upcx-web #44). | 4 | Luis Espinoza | Done |
+| US51 | Participar en la medición con consentimiento | T94 | Pantalla en Android | Agregar la participación en el perfil de la app (upcx-mobile #42). | 4 | Luis Espinoza | Done |
+| US52 | Dejar de participar sin perder la cuenta | T95 | Retirada | Borrar la clave seudónima y detener el registro al retirarse (upcx-api #58, upcx-web #44, upcx-mobile #42). | 5 | Luis Espinoza | Done |
+| TS07 | Eventos validados contra el plan de medición | T96 | Esquema de eventos | Validar eventos y campos permitidos y enviarlos a PostHog (upcx-api #58). | 8 | Luis Espinoza | Done |
+| TS07 | Eventos validados contra el plan de medición | T97 | Eventos desde los clientes | Enviar los eventos desde web y Android (upcx-web #44, upcx-mobile #42). | 6 | Luis Espinoza | Done |
+| TS07 | Eventos validados contra el plan de medición | T98 | Analítica de la landing | Medir visitas y llamados a la acción sin cookies (Landing-Page #5). | 3 | Luis Espinoza | Done |
+| TS08 | Asignación estable de la variante | T99 | Asignación de la variante | Calcular la condición con SHA-256 sobre la clave seudónima (upcx-api #58). | 4 | Luis Espinoza | Done |
+| US53 | Variante B del contacto interno | T100 | Variante B | Mostrar el contacto de la condición B en web y Android (upcx-web #44, upcx-mobile #42). | 4 | Luis Espinoza | Done |
+| US51 | Participar en la medición con consentimiento | T101 | Promoción a main | Publicar 0.13.0 y corregir los textos de la medición en el build de producción (upcx-api #59, upcx-web #45 a #49, upcx-mobile #43). | 6 | Luis Espinoza | Done |
+| TS09 | Cohortes y métricas | T102 | Dashboard de métricas | Armar el tablero de M01 a M04, M06 y G02 en PostHog; el cálculo por cohorte queda abierto. | 4 | Luis Espinoza | In-Process |
 
 Cada cambio siguió el flujo feature → `develop` por PR con CI en verde, y luego `develop` → `main`. La candidata integró los tres SHA de `main` y el despliegue a staging se hizo con `deploy.yml`.
 
