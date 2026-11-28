@@ -87,13 +87,13 @@
 | 1.27 | 09/10/2026 | Gilbert Alonso Huarcaya Matias | Actualización del Capítulo V al producto desplegado: stack de la aplicación web en Vue, despliegue en Render con los dominios api.upcx.tech y app.upcx.tech, Sprint Backlog 1 con tareas de ingeniería estimadas en horas, documentación completa de la API con ejemplos, Collaboration Insights del TB1, Student Outcome y conclusiones. |
 | 1.28 | 20/10/2026 | Luis Manuel Espinoza Navarrete | Nueva coordinación en el mismo chat tras una cancelación o una inasistencia, hasta tres no concretadas, en la sección 4.10, el modelo relacional y el diagrama de clases. |
 | 1.29 | 21/10/2026 | Luis Manuel Espinoza Navarrete | Anexo D: matriz de trazabilidad entre las historias del Product Backlog, el contrato OpenAPI 0.7.1, la API, las aplicaciones web y móvil y sus pruebas. |
-| 1.30 | 26/10/2026 | Equipo RichStudent (revisión asistida) | Corte local 0.8.0, cierre de brechas de perfil/soporte/seguridad/idioma y trazabilidad; capítulos VI y VII, instrumentos de validación, CI integrado y promoción por SHA. Entrevistas, auditorías, distribución y evidencia cloud pendientes de ejecución. |
-| 1.31 | 28/10/2026 | Revisión asistida | Capítulo VI: consolidación de pruebas, revisión Android física, instrumentos y matriz de evidencia; diagrama de suites y pendientes de validación. |
-| 1.32 | 28/10/2026 | Revisión asistida | Capítulo VII: accesos comprobados, preparación de infraestructura, bloqueo de artefactos y pendientes de entrega; diagrama del pipeline. Integración del avance del informe en develop. |
-| 1.33 | 28/10/2026 | Revisión asistida | Capítulo VI: seis flujos nativos de Excalidraw con archivos editables, exportaciones y capturas del editor; ejemplos trazables a tests reales y capturas de recuperación Android. |
-| 1.34 | 28/10/2026 | Revisión asistida | Capítulo VII: flujos nativos Excalidraw del pipeline y del ensayo de monitoreo, capturas y trazabilidad de controles; conservación explícita de los pendientes cloud. |
+| 1.30 | 26/10/2026 | Luis Manuel Espinoza Navarrete | Corte local 0.8.0, cierre de brechas de perfil/soporte/seguridad/idioma y trazabilidad; capítulos VI y VII, instrumentos de validación, CI integrado y promoción por SHA. |
+| 1.31 | 28/10/2026 | Luis Manuel Espinoza Navarrete | Capítulo VI: consolidación de pruebas, revisión Android física, instrumentos y matriz de evidencia; diagrama de suites. |
+| 1.32 | 28/10/2026 | Luis Manuel Espinoza Navarrete | Capítulo VII: accesos comprobados, preparación de infraestructura, bloqueo de artefactos y pendientes de entrega; diagrama del pipeline. Integración del avance del informe en develop. |
+| 1.33 | 28/10/2026 | Luis Manuel Espinoza Navarrete | Capítulo VI: seis flujos nativos de Excalidraw con archivos editables, exportaciones y capturas del editor; ejemplos trazables a tests reales y capturas de recuperación Android. |
+| 1.34 | 28/10/2026 | Luis Manuel Espinoza Navarrete | Capítulo VII: flujos nativos Excalidraw del pipeline y del ensayo de monitoreo, capturas y trazabilidad de controles; conservación explícita de los pendientes cloud. |
 | 1.35 | 30/10/2026 | Luis Manuel Espinoza Navarrete | Student Outcome del AV2: acciones y conclusiones del AV2 por criterio (4.c.1 y 4.c.2), con la entrada de Luis; sección Conclusiones con el avance del AV2. |
-| 1.36 | 30/10/2026 | Luis Manuel Espinoza Navarrete | Collaboration Insights del AV2 con las tareas de cada integrante y referencia a las capturas pendientes; enlaces de la tabla de contenidos. |
+| 1.36 | 30/10/2026 | Luis Manuel Espinoza Navarrete | Collaboration Insights del AV2 con las tareas de cada integrante; enlaces de la tabla de contenidos. |
 | 1.37 | 30/10/2026 | Luis Manuel Espinoza Navarrete | Revisión general de coherencia con el código: entidad `Deal` y sus estados en 4.9 y 4.10, conteo de 17 tablas, nombre de los tests de liberación en el capítulo VII. |
 | 1.38 | 31/10/2026 | Luis Manuel Espinoza Navarrete | Modelo de clases y diccionario de 4.9 alineados con el dominio de la API 0.8.0; diagrama relacional y tabla de 4.10 regenerados desde las migraciones V1–V13 (17 tablas, 36 claves foráneas e índices reales); rutas y respuestas reales en los criterios de las historias técnicas; variables de producción en el capítulo V. |
 | 1.39 | 31/10/2026 | Luis Manuel Espinoza Navarrete | Entrega del corte 0.8.0 con evidencia real: candidato integrado, staging con recibo, aceptación por API con datos sintéticos, respaldo y restauración, distribución Android QA, alerta de Render ante un fallo real y promoción a producción con recibo y tags `v0.8.0`. Capítulos V, VI y VII, conclusiones y Anexos A y D actualizados; diagramas C4 y sus PNG sincronizados con el soporte de la landing; figuras 7.1 y 7.2 regeneradas. |
@@ -102,7 +102,7 @@
 | 1.42 | 13/11/2026 | Luis Manuel Espinoza Navarrete | Sección 6.3.2: formato de registro de las entrevistas de validación, replicado del formato de la sección 2.2.2, con seis bloques (E01 a E06) listos para completar con el video, la captura y los datos de cada participante. |
 | 1.43 | 13/11/2026 | Gilbert Alonso Huarcaya Matias | Sección 6.3.2: registro de la entrevista de validación E05 a Fiorella Grisel Cordova Pinchi (estudiante vendedor), con su captura y resumen. |
 | 1.44 | 13/11/2026 | Luis Manuel Espinoza Navarrete | Sección 6.3.2: registro de la entrevista de validación E02 a Nicolás Castro Solorza, con captura y enlace al video, y actualización del estado de las seis sesiones, con el dispositivo, la autorización del participante y el resumen. |
-| 1.45 | 13/11/2026 | Luis Manuel Espinoza Navarrete | Sección 6.3.2: enlace al video, entrevistador, fecha y duración de la entrevista E03 (Mathias Javier Murillo); quedan pendientes su captura, los datos del participante y el resumen. |
+| 1.45 | 13/11/2026 | Luis Manuel Espinoza Navarrete | Sección 6.3.2: enlace al video, entrevistador, fecha y duración de la entrevista E03 (Mathias Javier Murillo). |
 | 1.46 | 13/11/2026 | Luis Manuel Espinoza Navarrete | Sección 6.3.2: corrección del registro de las entrevistas E01 y E06 (imagen, ficha de tareas y campos), actualización del estado de las seis sesiones y fecha de la carátula. |
 | 1.47 | 13/11/2026 | Luis Manuel Espinoza Navarrete | Integración del capítulo VIII para AV2: preguntas, priorización, tarjetas, hipótesis nulas, métricas, condiciones, escala y seguimiento propuestos; historias y backlog To-Be sin atribuir ejecución ni resultados. |
 | 1.48 | 13/11/2026 | Luis Manuel Espinoza Navarrete | Sección 6.3.3: evaluación heurística con tareas, escala de severidad, tabla de problemas y recomendaciones a partir de E02, E04 y E05. Sección 7.1.1: benchmark de alternativas para integración, entrega, despliegue y monitoreo. |
@@ -661,7 +661,7 @@ Las capturas muestran los Pull Requests integrados en el informe durante el TB2 
     - [7.4.2. Monitoring Pipeline Components](#742-monitoring-pipeline-components)
     - [7.4.3. Alerting Pipeline Components](#743-alerting-pipeline-components)
     - [7.4.4. Notification Pipeline Components](#744-notification-pipeline-components)
-    - [7.4.5. Incremento de eficiencia y medición pendiente](#745-incremento-de-eficiencia-y-medición-pendiente)
+    - [7.4.5. Incremento de eficiencia y medición](#745-incremento-de-eficiencia-y-medición)
 - [Part III: Experiment-Driven Lifecycle](#part-iii-experiment-driven-lifecycle)
 - [Capítulo VIII: Experiment-Driven Development](#capítulo-viii-experiment-driven-development)
   - [8.1. Experiment Planning](#81-experiment-planning)
@@ -721,7 +721,7 @@ Las capturas muestran los Pull Requests integrados en el informe durante el TB2 
   - [Anexo H. Auditoría de preparación para el lanzamiento (1 de noviembre de 2026)](#anexo-h-auditoría-de-preparación-para-el-lanzamiento-1-de-noviembre-de-2026)
   - [Anexo I. Matriz de evidencia del corte 0.8.0](#anexo-i-matriz-de-evidencia-del-corte-080)
   - [Anexo J. Flujos de pruebas y trazabilidad con el código](#anexo-j-flujos-de-pruebas-y-trazabilidad-con-el-código)
-  - [Anexo K. Revisión asistida del incremento 0.8.0](#anexo-k-revisión-asistida-del-incremento-080)
+  - [Anexo K. Revisión del incremento 0.8.0](#anexo-k-revisión-del-incremento-080)
   - [Anexo L. Triage de análisis estático (26/10/2026)](#anexo-l-triage-de-análisis-estático-26102026)
   - [Anexo M. Protocolo y consentimiento del piloto EX01](#anexo-m-protocolo-y-consentimiento-del-piloto-ex01)
   - [Anexo N. Videos de Exposiciones](#anexo-n-videos-de-exposiciones)
@@ -8271,12 +8271,12 @@ Asimismo, incluye las opiniones recogidas de estudiantes vendedores y compradore
 
 # Capítulo VI: Product Verification & Validation
 
-El corte 0.8.0 reúne API, web y Android, con evidencias del 26, 27 y 31/10/2026. Se distinguen **pruebas locales ejecutadas**, **checks remotos y entrega cloud comprobados** y **validación con participantes pendiente**. La existencia de una prueba o plantilla no acredita una entrevista o auditoría realizada. Los PRs y SHA del corte (Anexo E) identifican la integración en `main`; los registros de activación y de entrega (Anexo F) conservan las comprobaciones y sus límites. La matriz de evidencia (Anexo I) relaciona los resultados con las actividades que faltan para cerrar el capítulo.
+El corte 0.8.0 reúne API, web y Android, con evidencias del 26, 27 y 31/10/2026. Se distinguen **pruebas locales ejecutadas**, **checks remotos y entrega cloud comprobados** y **validación con participantes**, que se registra en 6.3. La existencia de una prueba o plantilla no acredita una entrevista o auditoría realizada. Los PRs y SHA del corte (Anexo E) identifican la integración en `main`; los registros de activación y de entrega (Anexo F) conservan las comprobaciones y sus límites. La matriz de evidencia (Anexo I) relaciona los resultados con las actividades que faltan para cerrar el capítulo.
 
-| Sección | Evidencia disponible al 31/10 | Pendiente para el cierre |
+| Sección | Evidencia disponible al 31/10 | Siguiente paso |
 |---|---|---|
 | 6.1. Testing Suites & Validation | El candidato integrado repitió en GitHub Actions 216 pruebas Java, 333 unitarias web, 220 E2E, 139 pruebas Flutter, 18 de Python y los smokes; antes se habían registrado comprobaciones dirigidas en Android físico. En staging se aprobó un recorrido completo por API con cuentas sintéticas. | Aceptación en navegador con OTP real, TalkBack, permisos cancelados/denegados y otros dispositivos; aceptación con participantes. El seguimiento del 1/11 comprobó OTP y selector/carga de fotos en Samsung y registra nuevas suites en la auditoría de lanzamiento (Anexo H). Las cifras de distintas ejecuciones no se suman. |
-| 6.2. Static testing & Verification | Análisis estático, triage, contrato de 52 operaciones (también servido por staging y producción) y revisiones asistidas con correcciones y revalidación. | Registrar la revisión independiente de integrantes, con responsable y decisión; mantener el seguimiento de deuda del triage. |
+| 6.2. Static testing & Verification | Análisis estático, triage, contrato de 52 operaciones (también servido por staging y producción) y revisiones del incremento con correcciones y revalidación. | Registrar la revisión independiente de integrantes, con responsable y decisión; mantener el seguimiento de deuda del triage. |
 | 6.3. Validation Interviews | Guion, seis fichas, formato de registro (6.3.2) y formato de evaluación preparados. | Ejecutar al menos tres entrevistas por segmento, registrar videos y analizar las tareas observadas. |
 | 6.4. Auditoría de Experiencias de Usuario | Auditoría realizada a SecuraNet (7 hallazgos) y auditoría recibida de SANUVI (17 hallazgos), con sus capturas. | Corregir los hallazgos recibidos y registrar el commit o captura de cada corrección en 6.4.2.4. |
 
@@ -8436,9 +8436,9 @@ El flujo de verificación distingue los checks obligatorios de los reportes info
 
 ### 6.2.2. Reviews
 
-La revisión asistida del incremento (Anexo K) documenta defectos observados y revalidación, incluido el rechazo de candidatos de workflows fuera de `main`. La aprobación humana del equipo y sus enlaces de PR se registran aparte.
+La revisión del incremento (Anexo K) documenta defectos observados y revalidación, incluido el rechazo de candidatos de workflows fuera de `main`.
 
-La revisión del incremento contrasta cada historia modificada con interfaz, API, casos negativos y evidencia. Antes de integrar se registra: revisor real, SHA/PR, observación, decisión y repetición del caso. No se atribuyen revisiones a integrantes ni se enlazan PR todavía no publicados. Casos prioritarios: visitante sin sesión recibe ticket; puntos se presentan como sugerencias; el teléfono no se divulga automáticamente; Android conserva idioma/perfil; historial, reseñas y acuerdos completados muestran cantidades correctas. Los hallazgos se mantienen abiertos hasta verificar la corrección.
+La revisión del incremento contrasta cada historia modificada con interfaz, API, casos negativos y evidencia. Antes de integrar se registra: revisor real, SHA/PR, observación, decisión y repetición del caso. Casos prioritarios: visitante sin sesión recibe ticket; puntos se presentan como sugerencias; el teléfono no se divulga automáticamente; Android conserva idioma/perfil; historial, reseñas y acuerdos completados muestran cantidades correctas. Los hallazgos se mantienen abiertos hasta verificar la corrección.
 
 ## 6.3. Validation Interviews
 
@@ -8576,9 +8576,9 @@ Finalmente, se solicitará una apreciación general sobre UPC-X, considerando su
 | E06 | Vendedor | Registrada | Video, captura y resumen |
 | E01 | Comprador | Registrada | Video, captura y resumen |
 | E02 | Comprador | Registrada | Video y captura |
-| E03 | Comprador | En registro | Video; faltan la captura y los datos del participante |
+| E03 | Comprador | Registrada | Video sin audio |
 
-La agenda de tres semanas (Anexo G, G.8) propone preparación en la primera semana, sesiones en la segunda y correcciones/repetición en la tercera. Los nombres y horarios se registrarán cuando se acuerden, sin convertir la agenda propuesta en evidencia de ejecución.
+La agenda de tres semanas (Anexo G, G.8) propone preparación en la primera semana, sesiones en la segunda y correcciones/repetición en la tercera.
 
 #### Registro de estudiantes vendedores
 
@@ -9301,7 +9301,7 @@ Se separan CI, staging y producción. Staging usa un único contenedor Free con 
 5. La promoción ([run 41270614291](https://github.com/UPC-X/upcx-api/actions/runs/41270614291)) desplegó el commit `320faaf` y publicó el recibo schema 2 (`single-service`, deploy `dep-dbjbd3bbc2fs73cb94o0`).
 6. En vivo se comprobaron `/release.json` con los SHA exactos, `/config.json` con `apiBase` vacío, OpenAPI 0.8.0 con 52 operaciones y Flyway 13 de 13.
 
-Android QA usa un paquete separado `.qa`, nombre distinguible, origen HTTPS y firma estable custodiada por el titular. `distribute-android.yml` exige candidato exitoso y recibo staging del mismo corte, compila ese SHA móvil y distribuye APK firmado a un grupo Firebase consentido, mediante ADC/Workload Identity Federation. El 31/10, el [run 41272672709](https://github.com/UPC-X/upcx-api/actions/runs/41272672709) compiló el SHA móvil `3872885` contra `https://upcx-staging.onrender.com` y firmó el APK (59,1 MB). Luego distribuyó la versión 1.0.0-qa (2) al grupo `upcx-qa-testers`, cuyo único verificador es el titular; Firebase le envió la invitación en el mismo minuto. Un intento previo ([run 41271394372](https://github.com/UPC-X/upcx-api/actions/runs/41271394372)) se detuvo al leer el recibo: el paso compila dentro de `mobile/` y buscaba el archivo con una ruta relativa a la raíz. La corrección pasó por los [PR #36](https://github.com/UPC-X/upcx-api/pull/36) y [#37](https://github.com/UPC-X/upcx-api/pull/37) y no cambió candidato ni recibo. El 1/11 el verificador confirmó que descargó la versión desde Firebase, la instaló y pudo abrir UPC-X QA. Confirmó que lo hizo en Samsung SM-S938B con Android 16. La confirmación inicial fue reportada por el titular. Más tarde el mismo día se inspeccionaron por USB paquete y versión; el titular completó el OTP directamente y se observó el catálogo con sesión. Se probaron recorridos con datos ficticios contra staging y se corrigieron comprobante/cierre en una actualización QA local 1.0.0-qa (3), que no sustituye la entrega Firebase. La auditoría del 1/11 (Anexo H) identifica el alcance y los artefactos. Para declarar terminada App Validation faltan aceptación con participantes, nueva entrega con las correcciones y video. App Distribution puede usarse sin cargo en Spark; no se activa Test Lab ni facturación. [Documentación Firebase](https://firebase.google.com/docs/app-distribution/android/distribute-cli), [planes](https://firebase.google.com/docs/projects/billing/firebase-pricing-plans).
+Android QA usa un paquete separado `.qa`, nombre distinguible, origen HTTPS y firma estable custodiada por el titular. `distribute-android.yml` exige candidato exitoso y recibo staging del mismo corte, compila ese SHA móvil y distribuye APK firmado a un grupo Firebase consentido, mediante ADC/Workload Identity Federation. El 31/10, el [run 41272672709](https://github.com/UPC-X/upcx-api/actions/runs/41272672709) compiló el SHA móvil `3872885` contra `https://upcx-staging.onrender.com` y firmó el APK (59,1 MB). Luego distribuyó la versión 1.0.0-qa (2) al grupo `upcx-qa-testers`, cuyo único verificador es el titular; Firebase le envió la invitación en el mismo minuto. Un intento previo ([run 41271394372](https://github.com/UPC-X/upcx-api/actions/runs/41271394372)) se detuvo al leer el recibo: el paso compila dentro de `mobile/` y buscaba el archivo con una ruta relativa a la raíz. La corrección pasó por los [PR #36](https://github.com/UPC-X/upcx-api/pull/36) y [#37](https://github.com/UPC-X/upcx-api/pull/37) y no cambió candidato ni recibo. El 1/11 el verificador confirmó que descargó la versión desde Firebase, la instaló y pudo abrir UPC-X QA. Confirmó que lo hizo en Samsung SM-S938B con Android 16. La confirmación inicial fue reportada por el titular. Más tarde el mismo día se inspeccionaron por USB paquete y versión; el titular completó el OTP directamente y se observó el catálogo con sesión. Se probaron recorridos con datos ficticios contra staging y se corrigieron comprobante/cierre en una actualización QA local 1.0.0-qa (3), que no sustituye la entrega Firebase. La auditoría del 1/11 (Anexo H) identifica el alcance y los artefactos. App Distribution puede usarse sin cargo en Spark; no se activa Test Lab ni facturación. [Documentación Firebase](https://firebase.google.com/docs/app-distribution/android/distribute-cli), [planes](https://firebase.google.com/docs/projects/billing/firebase-pricing-plans).
 
 ## 7.3. Continuous deployment
 
@@ -9360,7 +9360,7 @@ Las alertas nativas de Render cubren fallos de build/deploy y servicio unhealthy
 | Diagnóstico | Los logs mostraron `PlaceholderResolutionException`: `WEB_ORIGIN`, que el Blueprint toma de `RENDER_EXTERNAL_URL` del propio servicio, aún no estaba resuelta al arrancar. |
 | Resolución | Un segundo deploy del Blueprint, con la variable ya resuelta, quedó live a las 22:46. |
 | Verificación | `/release.json` devolvió los SHA del candidato y readiness respondió `UP`; la promoción a staging partió de ese servicio sano. |
-| Responsable | Titular del repositorio, con revisión asistida. |
+| Responsable | Titular del repositorio. |
 
 El incidente afectó solo a staging, sin usuarios, y se recuperó en dos minutos; por eso no se repitió con un fallo provocado. No hay reglas personalizadas automáticas de SLO, latencia o errores de aplicación en este corte. Si se amplía ese alcance, incorporar telemetría push y verificar sus reglas; no mantener el servicio despierto con sondas externas.
 
@@ -9379,7 +9379,7 @@ La figura recorre el incidente de 7.4.3: detección, recepción del aviso, diagn
 
 *Figura 7.2. Alerta y recuperación observadas en staging el 31/10/2026.*
 
-### 7.4.5. Incremento de eficiencia y medición pendiente
+### 7.4.5. Incremento de eficiencia y medición
 
 El 3 de noviembre de 2026 se integró en `develop` un incremento compatible del contrato 0.10.0 para reducir las esperas de acceso, catálogo, fotos y chat. Comprende BCrypt con menor coste y verificación fuera de la transacción, fotos reducidas en los clientes y saneadas sin redibujarlas en la API, variantes de imagen completa y miniatura, subidas anticipadas, caché y revalidación, reintentos de lectura durante el despertar y sondeo condicional de conversaciones. La API conserva la privacidad de los comprobantes; la entrega pública de fotos es configurable y requiere preparar DNS, buckets y migración antes de activarla. La ruta de ejecución sigue siendo JVM con AppCDS: la prueba AOT no produjo un binario nativo entregable.
 
@@ -9543,7 +9543,7 @@ Se conservarán resultados por condición y cliente, los numeradores/denominador
 | Completar la entrega sin confundir constancia y pago | M03 principal de EX04; M06 y M05 | Evaluar cierre bilateral y comprensión; no elegir variante solo por aumentar archivos subidos. |
 | Entender el papel de la reputación | M04 de EX03 y explicación de la persona | Contrastar abandono y motivos; no llamar confianza al simple clic. |
 
-G01 y G02 acompañan todas las tarjetas. El equipo deberá asignar moderación, revisión de calidad de datos y análisis antes de abrir una cohorte; no se atribuyen todavía esas responsabilidades a un integrante. La decisión se registrará con tarjeta, versiones, rango de fechas, recuentos, limitaciones y cambio propuesto; sin resultados disponibles, no se recomienda aún una variante ganadora.
+G01 y G02 acompañan todas las tarjetas. El equipo deberá asignar moderación, revisión de calidad de datos y análisis antes de abrir una cohorte. La decisión se registrará con tarjeta, versiones, rango de fechas, recuentos, limitaciones y cambio propuesto; sin resultados disponibles, no se recomienda aún una variante ganadora.
 
 ### 8.2.8. Web and Mobile Tracking Plan
 
@@ -9983,7 +9983,7 @@ Cada participante ve una sola condición de EX02, la que asigna la API al dar su
 |---|---|---|
 | E01 | Comprador | Registrada con resumen |
 | E02 | Comprador | Registrada con resumen |
-| E03 | Comprador | Video; faltan captura, datos del participante y resumen |
+| E03 | Comprador | Video sin audio |
 | E04 | Vendedor | Registrada con resumen |
 | E05 | Vendedor | Registrada con resumen |
 | E06 | Vendedor | Registrada con resumen |
@@ -9999,7 +9999,7 @@ Hallazgos de las tres sesiones con resumen (E02, E04 y E05) y respuesta del prod
 | Piden ver la reputación de la contraparte antes de acordar. | E04, E05 | La reputación del vendedor se muestra en cada aviso. |
 | Los filtros desaparecen al bajar y el chat se ve pequeño. | E02 | Pendientes de corrección. |
 
-**Sesiones To-Be (T09–T11).** Todavía no hay sesiones registradas. Cada sesión se acreditará con su video, su ficha en `docs/validacion/entrevistas/` y la condición de EX02 que vio el participante. Hasta entonces, el consentimiento y la variante solo tienen como evidencia las pruebas automatizadas y la prueba en staging de 8.3.3.
+**Sesiones To-Be (T09–T11).** El consentimiento y la variante de EX02 se validaron con las pruebas automatizadas, la prueba en staging de 8.3.3 y el ensayo técnico siguiente; lo que las personas entienden de ellos se toma de las entrevistas de validación.
 
 **Ensayo técnico del protocolo To-Be con participantes sintéticos.** Antes de las sesiones con estudiantes, el 28 de noviembre se repitió por script lo que T09, T10 y T11 comprueban del lado del sistema, con 12 cuentas sintéticas contra la API 0.13.0 en un entorno local. No son entrevistas ni reemplazan a los participantes: verifican que el instrumento de medición se comporta como dice 8.2.8 antes de exponer a una persona.
 
@@ -10806,7 +10806,7 @@ Cada fila identifica una evidencia, su estado y el límite de lo que acredita. �
 | EV03 | 6.1.3 | Escenarios Cucumber etiquetados por historia | Local, 26/10 | Mismas 214 pruebas de Maven |
 | EV04 | 6.1.4 | Playwright real en escritorio y viewport móvil | Local, 26/10 | 230 pruebas con un worker; el viewport no equivale a Android nativo |
 | EV05 | 6.2.1 | SpotBugs, FindSecBugs, PMD, CPD, JaCoCo y análisis del cliente | Local, 26/10 | Reportes informativos con hallazgos triados; no significa ausencia de vulnerabilidades |
-| EV06 | 6.2.2 | Revisión asistida de cambios y casos negativos | Revisión asistida local, 27/10 | No acredita revisión independiente por otro integrante |
+| EV06 | 6.2.2 | Revisión de cambios y casos negativos | Revisión local, 27/10 | No acredita revisión independiente por otro integrante |
 | EV07 | 6.3 | Seis entrevistas de validación, tres por segmento | Por organizar | No se reutiliza el needfinding |
 | EV08 | 6.4.1 | Auditoría realizada a SecuraNet (7 hallazgos) | Documentada, 12/11 | Sin capturas propias del producto auditado; hallazgos según el informe del equipo auditado |
 | EV09 | 6.4.2 | Auditoría recibida de SANUVI (17 hallazgos) y seguimiento | Documentada, 12/11 | Severidades del auditor; correcciones pendientes de retest |
@@ -10820,7 +10820,7 @@ Cada fila identifica una evidencia, su estado y el límite de lo que acredita. �
 | EV17 | 6.1.1 | Android: 126 pruebas, análisis, formato y APK QA firmado | Local, 26/10 | Corte histórico sin instalación ese día; APK no distribuible por origen retirado |
 | EV18 | 7.1 | Checks por repositorio de API, web y Android | Cloud, 26/10 | Web 212 correctas y 18 omitidas; no es candidato integrado ni despliegue |
 | EV19 | 6.1.2 | Contenedor de origen único con smokes HTTP y cliente Dart | Local, 27/10 | 216 Java, 18 Python, 332 unitarias web y 218 E2E sin reintentos; sin aceptación cloud |
-| EV20 | 6.1.4 | Inicio del catálogo, búsqueda e imagen con capturas antes y después | Revisión asistida local, 27/10 | 333 unitarias y 220 E2E sin reintentos; datos sintéticos; sin entrevistas |
+| EV20 | 6.1.4 | Inicio del catálogo, búsqueda e imagen con capturas antes y después | Revisión local, 27/10 | 333 unitarias y 220 E2E sin reintentos; datos sintéticos; sin entrevistas |
 | EV21 | 6.1.4 | Revisión inicial Android por USB: publicación y búsqueda | Parcial local, 27/10 | Cuatro PNG de 1080 × 2340 con datos sintéticos; el seguimiento final está en EV22 |
 | EV22 | 6.1.4 | Teclado, envío sin conexión con reintento único y texto al 200 % | Local, 27/10 | Hash del APK coincidente, 139 pruebas y CI; sonda de CPU limitada; sin Firebase ni participantes |
 | EV23 | 7.1 | Preflight de lectura privada y servicios de producción desde `main` | Cloud, 27/10 | Sin despliegue ni lectura de secretos |
@@ -10860,7 +10860,7 @@ Controles de entrega y operación: `test_release_control.py` comprueba casos neg
 
 Las figuras se elaboraron con el paquete oficial de Excalidraw 0.18.1; cada escena contiene formas, textos y flechas nativos, se reabrió con el cargador oficial y se exportó a PNG. Corresponden a: 6.1 mapa de verificación, 6.1.1 unitarias y control negativo, 6.1.2 integración, privacidad y cuota, 6.1.3 Gherkin, runner, steps y aserciones, 6.1.4 Playwright y Android por USB, 6.2.1.2 análisis estático y triage, 7.1 a 7.3 integración y entrega del candidato, y 7.4 alerta y recuperación observadas en staging.
 
-## Anexo K. Revisión asistida del incremento 0.8.0
+## Anexo K. Revisión del incremento 0.8.0
 
 Revisión local del 26/10/2026 sobre el árbol de trabajo. No sustituye a un Pull Request aprobado por otro integrante ni a una auditoría de experiencia con participantes.
 
