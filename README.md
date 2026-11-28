@@ -112,7 +112,7 @@
 | 1.52 | 25/11/2026 | Luis Manuel Espinoza Navarrete | Capítulo VIII: PostHog descarta la IP de los eventos (8.2.8); prueba del trato completo en staging y dashboard de TS09 con M01–M04 (8.3.3.3 y 8.3.3.5). |
 | 1.53 | 27/11/2026 | Gilbert Alonso Huarcaya Matias | Cierre del TB2: Capítulo VIII integrado sobre `develop` (rediseño en 8.3.1 a 8.3.3, 8.3.3.6, 8.4.1, 8.4.2, 8.5.1 y matriz de evaluación ética y de impacto); Sprint 2 y Sprint 3 en 5.2.1 con su lista de Trello; ejemplos de solicitud y respuesta de las 64 operaciones en 5.2.7; estado de los 17 hallazgos de SANUVI en 6.4.2; resúmenes de E01 y E06; anexos E a L en lugar de enlaces a archivos del repositorio; Collaboration Insights, Student Outcome y conclusiones del TB2. |
 | 1.54 | 28/11/2026 | Manuel Alejandro Molina Vásquez | Historias To-Be y Product Backlog To-Be (8.3.1 y 8.3.2), y Student Outcome del TB2 con la revisión exploratoria en staging. |
-| 1.55 | 28/11/2026 | Gilbert Alonso Huarcaya Matias | Product Backlog To-Be con Story Points, orden por valor y captura de Trello (8.3.2); planificación y backlog con tareas de los Sprint 4 y 5 (8.3.3.1); listas de Trello actualizadas en 5.2.1 y 8.3.3.1. |
+| 1.55 | 28/11/2026 | Gilbert Alonso Huarcaya Matias | Product Backlog To-Be con Story Points, orden por valor y captura de Trello (8.3.2); planificación y backlog con tareas de los Sprint 4 y 5 (8.3.3.1); listas de Trello actualizadas en 5.2.1 y 8.3.3.1; protocolo y consentimiento del piloto EX01 en el Anexo M. |
 
 
 <div class="page"></div>
@@ -723,6 +723,7 @@ Las capturas muestran los Pull Requests integrados en el informe durante el TB2 
   - [Anexo J. Flujos de pruebas y trazabilidad con el código](#anexo-j-flujos-de-pruebas-y-trazabilidad-con-el-código)
   - [Anexo K. Revisión asistida del incremento 0.8.0](#anexo-k-revisión-asistida-del-incremento-080)
   - [Anexo L. Triage de análisis estático (26/10/2026)](#anexo-l-triage-de-análisis-estático-26102026)
+  - [Anexo M. Protocolo y consentimiento del piloto EX01](#anexo-m-protocolo-y-consentimiento-del-piloto-ex01)
 
 <div class="page"></div>
 
@@ -917,7 +918,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <br><br>
         <b>AV2:</b> Elegí un staging gratuito en un solo servicio, con web y API en el mismo origen, porque el piloto no debe generar un costo mensual. Diagnostiqué el almacenamiento de GitHub Actions, que acumulaba 372 GiB-hora, antes de reducir la retención de reportes, y registré los costos reales en el informe. Con el runbook de entrega, cualquier integrante puede repetir el proceso y saber qué recursos usa cada paso.
         <br><br>
-        <b>TB2:</b> En el TB2 mi entrevista E03 fue con un estudiante comprador, para que las decisiones del rediseño no se tomaran solo con la mirada de quienes venden. Registré el video con su fecha y duración y no publiqué datos del participante sin su permiso.
+        <b>TB2:</b> En el TB2 mi aporte a la validación fue la entrevista E03 a un estudiante comprador, el 13 de noviembre. El video quedó enlazado en 6.3.2 con su fecha y duración, pero sin resumen, así que el análisis de 8.4.1 no usa esa sesión. De este modo el informe no presenta como opinión de los compradores algo que no se pudo documentar.
       </td>
     </tr>
   </tbody>
@@ -9962,7 +9963,7 @@ Solo EX01 tiene evidencia, y es exploratoria. EX02 tiene su variante y su medici
 
 #### Suficiencia de la evidencia
 
-De las seis sesiones, cinco tienen un resumen con lo que la persona hizo y dijo: E01 y E02, compradores, y E04, E05 y E06, vendedores. E03 tiene solo un video de 1:45 min, sin los datos del participante. El examen de M05 usa E02, E04 y E05, cuyas sesiones recorrieron el pago y la entrega; E01 y E06 no recorrieron el comprobante de pago ni el cierre de la entrega; aportan dudas sobre la búsqueda, la publicación y cuándo se considera aceptado un acuerdo. Como Q01 es exploratoria, esa evidencia alcanza para encontrar problemas de comprensión, no para estimar cuántos estudiantes los tendrían.
+De las seis sesiones, cinco tienen un resumen con lo que la persona hizo y dijo: E01 y E02, compradores, y E04, E05 y E06, vendedores. E03 tiene solo un video de 1:45 min, sin los datos del participante. El examen de M05 usa E02, E04 y E05, cuyas sesiones recorrieron el pago y la entrega; E01 y E06 no recorrieron el comprobante de pago ni el cierre de la entrega; aportan dudas sobre la búsqueda, la publicación y cuándo se considera aceptado un acuerdo. Como Q01 es exploratoria, esa evidencia alcanza para encontrar problemas de comprensión, no para estimar cuántos estudiantes los tendrían. El protocolo y el consentimiento para ejecutar el piloto con fichas están en el [Anexo M](#anexo-m-protocolo-y-consentimiento-del-piloto-ex01).
 
 #### Examen de la evidencia
 
@@ -10712,3 +10713,57 @@ Fuentes: los reportes `spotbugsXml.xml`, `pmd.xml` y `cpd.xml` del `verify` loca
 **Decisión de salida.** La revisión no identificó una ruta reproducible de severidad crítica o alta; no equivale a una prueba de penetración ni a «sin vulnerabilidades». El criterio de salida es cero hallazgos críticos o altos confirmados y sin tratamiento, determinado por impacto, alcance y reproducción. Una alerta nueva se revisa antes de promover; si demuestra acceso no autorizado, exposición privada o corrupción de datos, bloquea la promoción hasta corregirla y repetir el caso. No se añadieron supresiones masivas ni se desactivó FindSecBugs o PMD, y el pipeline Java sigue publicando el análisis como informativo.
 
 **Reescaneo posterior.** Con `GuestSupportRateLimiter` declarada `final`, sus tres pruebas de integración volvieron a pasar y SpotBugs terminó con **49 hallazgos, ninguno en esa clase**, frente a los 51 iniciales. PMD mantiene cinco hallazgos preexistentes y CPD cero. EST05 queda resuelto.
+
+## Anexo M. Protocolo y consentimiento del piloto EX01
+
+### M.1. Protocolo del piloto
+
+Pregunta: ¿qué entienden compradores y vendedores al revisar una constancia y confirmar una entrega en web y Android QA? Es exploratoria: no tiene hipótesis nula y no acepta ni rechaza H01 a H04.
+
+#### Antes de la sesión
+
+1. Staging y APK QA funcionando; anotar SHA de API, web y móvil, y build de Firebase.
+2. Contraparte sintética y acuerdo con constancia sintética preparados. Nada en producción y ningún pago real.
+3. Consentimiento firmado, con el formulario de este anexo: participar, grabar y medir son tres decisiones separadas.
+4. Segmento confirmado (comprador o vendedor) y criterio real de selección anotado.
+
+#### Durante la sesión (30 min)
+
+1. Tarea T06 del guion de 6.3: revisar la constancia, declarar recepción o discrepancia.
+2. Sin ayudar, pedir que explique qué pasó y qué acredita UPC-X.
+3. Tarea T07: confirmar la entrega y dejar reseña.
+4. Cuatro preguntas de comprensión, una por criterio de M05, tal como las defina el diseño de entrevistas de 8.3.4.1.
+5. Preguntas de cierre del guion.
+6. Pausar la grabación al mostrar correo, OTP o datos bancarios.
+
+#### Qué se anota
+
+Una fila por persona, con estos valores permitidos:
+
+- `resultado_t06`, `resultado_t07`: `sin_ayuda`, `con_ayuda`, `no_completada`, `no_ejecutada`.
+- `c1_privada`, `c2_sin_certificacion`, `c3_recepcion_no_es_pago`, `c4_cierre_bilateral`: `correcto`, `incorrecto`, `no_preguntado`.
+- `g01`: `0` o el número de incidentes de privacidad. `g02`: `0` o el número de bloqueos técnicos.
+- `cita`: frase breve de la persona, sin nombres, correos ni datos bancarios.
+
+#### Cómo se calcula M05
+
+Por criterio: personas con `correcto` / personas que ejecutaron la tarea (`resultado` distinto de `no_ejecutada`). Se informan los recuentos por criterio y segmento. No se suman criterios entre sí. Si el denominador es cero, el resultado es no calculable.
+
+#### Cuándo se detiene la sesión
+
+G01, un bloqueo que impida la tarea o una solicitud de retirada. Se anota el motivo permitido y se corrige antes de seguir.
+
+### M.2. Formulario de consentimiento
+
+Se te invita a probar UPC-X en un entorno de pruebas, sin pagos reales ni datos reales de terceros. Participar es voluntario y puedes retirarte en cualquier momento sin perder el acceso a la aplicación.
+
+Marca cada decisión por separado:
+
+- ☐ Acepto participar en la sesión.
+- ☐ Acepto que se grabe la pantalla y el audio. La grabación se pausa al mostrar correo, código de acceso o datos bancarios.
+- ☐ Acepto que se registren eventos de uso (qué acciones hago, no lo que escribo). No se guardan mensajes, búsquedas, imágenes ni datos bancarios.
+- ☐ Acepto que se use una frase mía, sin mi nombre, en el informe del curso.
+
+Los datos analíticos del piloto se borran a los 30 días de cerrar su análisis. Puedes pedir el retiro de tus datos escribiendo al equipo. El video y la ficha se usan solo para el curso. No se promete anonimato si el curso exige publicar datos identificables.
+
+Nombre y fecha:
