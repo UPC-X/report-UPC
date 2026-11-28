@@ -724,6 +724,7 @@ Las capturas muestran los Pull Requests integrados en el informe durante el TB2 
   - [Anexo K. Revisión asistida del incremento 0.8.0](#anexo-k-revisión-asistida-del-incremento-080)
   - [Anexo L. Triage de análisis estático (26/10/2026)](#anexo-l-triage-de-análisis-estático-26102026)
   - [Anexo M. Protocolo y consentimiento del piloto EX01](#anexo-m-protocolo-y-consentimiento-del-piloto-ex01)
+  - [Anexo N. Videos de Exposiciones](#anexo-n-videos-de-exposiciones)
 
 <div class="page"></div>
 
@@ -10912,3 +10913,16 @@ Marca cada decisión por separado:
 Los datos analíticos del piloto se borran a los 30 días de cerrar su análisis. Puedes pedir el retiro de tus datos escribiendo al equipo. El video y la ficha se usan solo para el curso. No se promete anonimato si el curso exige publicar datos identificables.
 
 Nombre y fecha:
+
+<div class="page"></div>
+
+## Anexo N. Videos de Exposiciones
+
+Cada entrega del proyecto se expuso en un video grabado por el equipo y publicado en Microsoft Stream.
+
+| Entrega | Título del video | Enlace en Microsoft Stream |
+|---|---|---|
+| AV1 | upc-pre-202620-1asi0732-9082-richstudent-expo-av1 | — |
+| TB1 | upc-pre-202620-1asi0732-9082-richstudent-expo-tb1 | — |
+| AV2 | upc-pre-202620-1asi0732-9082-richstudent-expo-av2 | — |
+| TB2 | upc-pre-202620-1asi0732-9082-richstudent-expo-tb2 | — |
