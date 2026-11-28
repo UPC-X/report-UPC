@@ -55,7 +55,7 @@
 
 # Registro de Versiones del Informe
 
-| Version | Fecha | Autor | Descripción de modificación |
+| Versión | Fecha | Autor | Descripción de modificación |
 |---------|-------|-------|-----------------------------|
 | 1.0 | 31/08/2026 | Eduardo Jose Cossar Sanchez | Creación del repositorio del informe y estructura inicial del documento: carátula, registro de versiones y tabla de contenidos. |
 | 1.1 | 31/08/2026 | Eduardo Jose Cossar Sanchez | Redacción inicial del Capítulo I: descripción de la startup RichStudent y primera versión del Solution Profile. |
@@ -112,7 +112,7 @@
 | 1.52 | 25/11/2026 | Luis Manuel Espinoza Navarrete | Capítulo VIII: PostHog descarta la IP de los eventos (8.2.8); prueba del trato completo en staging y dashboard de TS09 con M01–M04 (8.3.3.3 y 8.3.3.5). |
 | 1.53 | 27/11/2026 | Gilbert Alonso Huarcaya Matias | Cierre del TB2: Capítulo VIII integrado sobre `develop` (rediseño en 8.3.1 a 8.3.3, 8.3.3.6, 8.4.1, 8.4.2, 8.5.1 y matriz de evaluación ética y de impacto); Sprint 2 y Sprint 3 en 5.2.1 con su lista de Trello; ejemplos de solicitud y respuesta de las 64 operaciones en 5.2.7; estado de los 17 hallazgos de SANUVI en 6.4.2; resúmenes de E01 y E06; anexos E a L en lugar de enlaces a archivos del repositorio; Collaboration Insights, Student Outcome y conclusiones del TB2. |
 | 1.54 | 28/11/2026 | Manuel Alejandro Molina Vásquez | Historias To-Be y Product Backlog To-Be (8.3.1 y 8.3.2), y Student Outcome del TB2 con la revisión exploratoria en staging. |
-| 1.55 | 28/11/2026 | Gilbert Alonso Huarcaya Matias | Product Backlog To-Be con Story Points, orden por valor y captura de Trello (8.3.2); planificación y backlog con tareas de los Sprint 4 y 5 (8.3.3.1); listas de Trello actualizadas en 5.2.1 y 8.3.3.1; protocolo y consentimiento del piloto EX01 en el Anexo M. |
+| 1.55 | 28/11/2026 | Gilbert Alonso Huarcaya Matias | Product Backlog To-Be con Story Points, orden por valor y captura de Trello (8.3.2); planificación y backlog con tareas de los sprints 4 y 5 (8.3.3.1); listas de Trello actualizadas en 5.2.1 y 8.3.3.1; protocolo y consentimiento del piloto EX01 en el Anexo M. |
 
 
 <div class="page"></div>
@@ -755,7 +755,7 @@ Estos marcos tuvieron consecuencias concretas en el diseño de UPC-X:
   institucional `@upc.edu.pe` y un código de un solo uso, en lugar de solicitar documentos
   de identidad (DNI) por chat. Se recoge el dato mínimo necesario para acreditar la
   pertenencia a la comunidad UPC, en línea con el principio de respeto a la privacidad del
-  *ACM Code of Ethics* (1.6) y con la Ley N.° 29733 de Protección de Datos Personales.
+  *ACM Code of Ethics* (1.6) y con la Ley N.º 29733 de Protección de Datos Personales.
 - **Interés público sobre métrica de adopción.** El aviso permanente de coordinar la
   entrega dentro del campus y de no adelantar montos elevados prioriza la seguridad del
   estudiante por encima del volumen de transacciones, atendiendo al principio 1.03 del
@@ -785,7 +785,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <td rowspan="5"><strong>4.c.1 Reconoce responsabilidad ética y profesional en situaciones de ingeniería de software</strong></td>
       <td>
         <strong>Eduardo Jose Cossar Sanchez</strong><br>
-        <b>AV1:</b> Durante el AV1 elaboré la descripción de la startup RichStudent con su misión y visión, y redacté los perfiles del equipo en el Capítulo I. Al construir el Startup Profile apliqué el framework 5W+2H para enmarcar antecedentes y problemática de UPC-X, sustentando las afirmaciones con fuentes verificables (INDECOPI, La República, Gothelf y Seiden). Procuré no dramatizar el riesgo de estafa ni minimizarlo: documenté el caso documentado de suplantación de identidad en Marketplace como ilustración del vacío que la verificación <code>@upc.edu.pe</code> busca cerrar, sin pedir DNI en chat. Sobre esa base redacté los Lean UX Problem Statements para compradores y vendedores, formulé Assumptions, Hypothesis Statements con criterios de éxito medibles y consolidé el Lean UX Canvas. Finalmente definí los segmentos objetivo (estudiantes vendedores y compradores) con criterios demográficos, geográficos y psicográficos.
+        <b>AV1:</b> Durante el AV1 elaboré la descripción de la startup RichStudent con su misión y visión, y redacté los perfiles del equipo en el Capítulo I. Al construir el Startup Profile apliqué el framework 5W+2H para enmarcar antecedentes y problemática de UPC-X, sustentando las afirmaciones con fuentes verificables (INDECOPI, La República, Gothelf y Seiden). Procuré no dramatizar el riesgo de estafa ni minimizarlo: documenté el caso registrado de suplantación de identidad en Marketplace como ilustración del vacío que la verificación <code>@upc.edu.pe</code> busca cerrar, sin pedir DNI en chat. Sobre esa base redacté los Lean UX Problem Statements para compradores y vendedores, formulé Assumptions, Hypothesis Statements con criterios de éxito medibles y consolidé el Lean UX Canvas. Finalmente definí los segmentos objetivo (estudiantes vendedores y compradores) con criterios demográficos, geográficos y psicográficos.
         <br><br>
         <b>TB1:</b> En el TB1 trabajé en la aplicación web en Vue, sobre todo en el registro, el catálogo y las conversaciones. En el registro puse los términos de uso y la política de privacidad en una ventana dentro del mismo formulario, y el estudiante no puede crear su cuenta si no los acepta. Lo hice así porque la cuenta guarda su correo institucional y sus conversaciones, y me pareció que tenía que conocer las condiciones antes de dar esos datos, no encontrarlas después en el pie de página. También armé el keynote y ordené el video de exposición para que cada integrante presente la parte que trabajó.
         <br><br>
@@ -796,7 +796,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
       <td rowspan="5">
         <b>AV1:</b> En el AV1, el equipo reconoció su responsabilidad ética y profesional al fundamentar UPC-X con evidencia verificable y al distinguirla de los supuestos que aún requieren validación. El Startup Profile, el Solution Profile estructurado con 5W+2H y el Lean UX Process completo dejan trazabilidad entre problema, hipótesis y experimento. Se priorizó la verificación institucional <code>@upc.edu.pe</code> como filtro de confianza en lugar de intercambiar documentos de identidad por WhatsApp, alineado con el riesgo documentado de suplantación. La segmentación de estudiantes vendedores y compradores, la decisión de entrega en campus y la demo Figma constituyen una base de aprendizaje que será contrastada mediante entrevistas y experimentos posteriores.
         <br><br>
-        <b>TB1:</b> En el TB1 el equipo llevó al código las decisiones éticas del AV1. La cuenta solo se crea con un correo <code>@upc.edu.pe</code> verificado, las contraseñas se guardan con BCrypt, la evidencia de pago solo la ven los dos participantes del acuerdo y la reseña se habilita únicamente cuando ambos confirmaron la entrega. Los términos, la política de privacidad y las normas de la comunidad están publicados en la landing y se aceptan al registrarse en la web, con el tratamiento de datos alineado a la Ley N.° 29733. El informe describe el producto tal como está desplegado, y el Registro de Versiones y el Sprint Backlog dejan constancia de lo que hizo cada integrante.
+        <b>TB1:</b> En el TB1 el equipo llevó al código las decisiones éticas del AV1. La cuenta solo se crea con un correo <code>@upc.edu.pe</code> verificado, las contraseñas se guardan con BCrypt, la evidencia de pago solo la ven los dos participantes del acuerdo y la reseña se habilita únicamente cuando ambos confirmaron la entrega. Los términos, la política de privacidad y las normas de la comunidad están publicados en la landing y se aceptan al registrarse en la web, con el tratamiento de datos alineado a la Ley N.º 29733. El informe describe el producto tal como está desplegado, y el Registro de Versiones y el Sprint Backlog dejan constancia de lo que hizo cada integrante.
         <br><br>
         <b>AV2:</b> En el AV2 el equipo convirtió la ética en reglas que se pueden comprobar. El número de cobro es privado y solo se comparte mediante una acción explícita dentro de una conversación propia; la consulta de un visitante no se vincula a una cuenta por coincidencia de correo; y los comprobantes solo los ven los dos participantes del acuerdo. Las pruebas de privacidad, permisos y cuotas, junto con los escenarios BDD de soporte, sostienen estas reglas. El informe describe la versión 0.8.0 tal como está implementada y verificada.
         <br><br>
@@ -806,7 +806,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     <tr>
       <td>
         <strong>Gilbert Alonso Huarcaya Matias</strong><br>
-        <b>AV1:</b> Durante el AV1 participé en la redacción colaborativa del Capítulo I, revisando que la descripción de RichStudent y UPC-X fuera coherente con el dominio del marketplace universitario. Apoyé la elaboración de los segmentos objetivo, verificando que los aspectos demográficos, geográficos y psicográficos reflejaran a la comunidad UPC real (sedes Monterrico, San Miguel, San Isidro y Villa) y no a un mercado genérico. Revisé las Lean UX Assumptions y User Assumptions para asegurar que cada feature propuesta (login verificado, chat, voucher Yape, rating, puntos de encuentro) quedara enunciada como un supuesto sujeto a validación empírica, con su criterio de éxito medible, y no como una necesidad dada por confirmada. Esta distinción es una exigencia metodológica del Lean UX Process: sostenerla evita que el equipo construya sobre afirmaciones no verificadas. Incorporé el marco ético profesional de la ACM y la IEEE Computer Society en esta sección, derivando de él tres decisiones concretas de diseño (verificación por correo institucional en lugar de solicitar DNI por chat, prioridad de la seguridad del estudiante sobre la métrica de adopción, y formulación de hipótesis falsables en lugar de promesas de resultado). Colaboré en el Registro de Versiones, desglosándolo por autor, y en la sección Project Report Collaboration Insights.
+        <b>AV1:</b> Durante el AV1 participé en la redacción colaborativa del Capítulo I, revisando que la descripción de RichStudent y UPC-X fuera coherente con el dominio del marketplace universitario. Apoyé la elaboración de los segmentos objetivo, verificando que los aspectos demográficos, geográficos y psicográficos reflejaran a la comunidad UPC real (sedes Monterrico, San Miguel, San Isidro y Villa) y no a un mercado genérico. Revisé las Lean UX Assumptions y User Assumptions para asegurar que cada funcionalidad propuesta (login verificado, chat, voucher Yape, rating, puntos de encuentro) quedara enunciada como un supuesto sujeto a validación empírica, con su criterio de éxito medible, y no como una necesidad dada por confirmada. Esta distinción es una exigencia metodológica del Lean UX Process: sostenerla evita que el equipo construya sobre afirmaciones no verificadas. Incorporé el marco ético profesional de la ACM y la IEEE Computer Society en esta sección, derivando de él tres decisiones concretas de diseño (verificación por correo institucional en lugar de solicitar DNI por chat, prioridad de la seguridad del estudiante sobre la métrica de adopción, y formulación de hipótesis falsables en lugar de promesas de resultado). Colaboré en el Registro de Versiones, desglosándolo por autor, y en la sección Project Report Collaboration Insights.
         <br><br>
         <b>TB1:</b> En el TB1 revisé el informe sección por sección y me encargué de que el Capítulo V diga lo mismo que está desplegado: el stack de la web, las direcciones de la API y de la aplicación, los 33 endpoints con sus ejemplos y las pruebas que pasan. Que el informe describa lo mismo que cualquier persona encuentra al abrir la aplicación me parece parte de entregar un trabajo honesto. También armé el Sprint Backlog con las tareas de cada historia y el nombre de quien las hizo, así se ve qué hizo cada uno.
         <br><br>
@@ -830,7 +830,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
     <tr>
       <td>
         <strong>Manuel Alejandro Molina Vásquez</strong><br>
-        <b>AV1:</b> Durante el AV1 colaboré en la redacción del análisis 5W+2H del Solution Profile, profundizando en las dimensiones Who, Where y When para delimitar el alcance a estudiantes UPC en sedes de Lima y al ciclo académico. Apoyé la formulación de las Lean UX Hypothesis Statements con criterios de éxito cuantificables (60% de chats iniciados tras registro, bounce rate menor al 30%, 40% de chats con voucher Yape, 50% con punto de encuentro acordado), procurando que cada hipótesis fuera falsable y no una afirmación de marketing. Revisé que las User Benefits para vendedores y compradores reflejaran el valor real del campus cerrado (reputación portable, precios entre pares, coordinación en sede) con responsabilidad profesional frente al segmento objetivo.
+        <b>AV1:</b> Durante el AV1 colaboré en la redacción del análisis 5W+2H del Solution Profile, profundizando en las dimensiones Who, Where y When para delimitar el alcance a estudiantes UPC en sedes de Lima y al ciclo académico. Apoyé la formulación de las Lean UX Hypothesis Statements con criterios de éxito cuantificables (60 % de chats iniciados tras registro, bounce rate menor al 30 %, 40 % de chats con voucher Yape, 50 % con punto de encuentro acordado), procurando que cada hipótesis fuera falsable y no una afirmación de marketing. Revisé que las User Benefits para vendedores y compradores reflejaran el valor real del campus cerrado (reputación portable, precios entre pares, coordinación en sede) con responsabilidad profesional frente al segmento objetivo.
         <br><br>
         <b>TB1:</b> Hice los diagramas C4 de contexto, contenedores y componentes de UPC-X. En el diagrama de contexto dejé a Yape, Plin y al proveedor de correo como sistemas externos, porque UPC-X no procesa pagos ni administra esos servicios, así que no podían quedar dentro del sistema. En la landing lideré la sección de testimonios, donde las opiniones se muestran como ejemplos de cómo se usa el producto.
         <br><br>
@@ -870,7 +870,7 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <br><br>
         <b>AV2:</b> En el AV2 el equipo tomó decisiones de impacto con datos a la vista. Se mantuvieron servicios gratuitos o de bajo costo, y antes de borrar los reportes de GitHub Actions se diagnosticó su consumo (372 GiB-hora acumulados); se respaldaron y verificaron 43 archivos (18.508.064 bytes). La versión 0.8.0 reúne 52 operaciones en un solo contrato que usan la aplicación web y la aplicación móvil, lo que facilita comprobar la coherencia entre piezas. El corte 0.8.0 se verificó en local y en la integración continua de cada repositorio, con sus SHA registrados.
         <br><br>
-        <b>TB2:</b> En el TB2 el equipo juzgó el impacto de UPC-X con dos matrices: la GEES de 8.6.2 y la de evaluación ética y de impacto, que cubre siete dimensiones con su riesgo, a quién afecta y su mitigación. El piloto sigue en planes gratuitos y no cobra comisión, y la matriz anota su costo, el arranque en frío, y que no se ha calculado cuándo haría falta un plan pagado. En lo social, el rediseño del trato y la reputación en cada aviso responden a lo que dijeron los estudiantes entrevistados. Quedan abiertas la revisión con TalkBack, la medición de la huella ambiental y el resultado de EX02, que todavía no tiene participantes.
+        <b>TB2:</b> En el TB2 el equipo juzgó el impacto de UPC-X con dos matrices: la GEES de 8.6.2 y la de evaluación ética y de impacto, que cubre siete dimensiones con su riesgo, a quién afecta y su mitigación. El piloto sigue en planes gratuitos y no cobra comisión, y la matriz anota su costo, el arranque en frío, y calcula que con 200 usuarios el primer límite gratuito que se supera es el cómputo de Neon, con un costo de unos 13 USD al mes. En lo social, el rediseño del trato y la reputación en cada aviso responden a lo que dijeron los estudiantes entrevistados. Quedan abiertas la revisión con TalkBack, la medición de la huella ambiental y el resultado de EX02, que todavía no tiene participantes.
       </td>
     </tr>
     <tr>
@@ -906,13 +906,13 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
         <br><br>
         <b>AV2:</b> La versión 0.8.0 quedó disponible en español e inglés: la aplicación Android es bilingüe y la web tiene soporte y coordinación completos, para que estudiantes de intercambio y de otras sedes puedan usar el producto sin traductor. Con el contrato de 52 operaciones, la documentación describe lo que la API hace en esta versión. La distribución QA de la aplicación Android se hace con un build verificado y no con una versión arbitraria.
         <br><br>
-        <b>TB2:</b> En el TB2 evalué superficialmente el impacto de las funciones To-Be probadas en staging: consentimiento de medición, retirada, consulta de avisos, inicio de conversación y coordinación dentro de la plataforma. La revisión permitió comprobar la continuidad de las acciones entre web y Android y identificar problemas visibles antes de preparar las sesiones con participantes. Las pruebas no permiten atribuir mejoras sociales, económicas o de adopción a las variantes, pues todavía no existían resultados experimentales ni una cohorte evaluada.
+        <b>TB2:</b> En el TB2 evalué superficialmente el impacto de las funciones To-Be probadas en staging: consentimiento de medición, retirada, consulta de avisos, inicio de conversación y coordinación dentro de la plataforma. La revisión permitió comprobar la continuidad de las acciones entre web y Android e identificar problemas visibles antes de preparar las sesiones con participantes. Las pruebas no permiten atribuir mejoras sociales, económicas o de adopción a las variantes, pues todavía no existían resultados experimentales ni una cohorte evaluada.
       </td>
     </tr>
     <tr>
       <td>
         <strong>Mathias Javier Murillo</strong><br>
-        <b>AV1:</b> Al articular los Business Outcomes, evalué el impacto económico esperado de 50 transacciones completadas en el primer mes como indicador de activación real frente a registros vacíos. Consideré que la propuesta de economía circular en campus (textos, apuntes, tutorías, comida casera) tiene impacto social al fortalecer lazos entre upecinos y al democratizar acceso a materiales académicos a menor costo, alineado con la misión de RichStudent.
+        <b>AV1:</b> Al articular los Business Outcomes, evalué el impacto económico esperado de 50 transacciones completadas en el primer mes como indicador de activación real frente a registros vacíos. Consideré que la propuesta de economía circular en campus (textos, apuntes, tutorías, comida casera) tiene impacto social al fortalecer lazos entre upecinos y al democratizar el acceso a materiales académicos a menor costo, alineado con la misión de RichStudent.
         <br><br>
         <b>TB1:</b> Al publicar la aplicación web revisé que se pudiera usar desde el navegador del celular, porque muchos estudiantes entran desde el teléfono y no todos instalan una aplicación. En las entrevistas al segmento comprador apareció que compran sobre todo al inicio del ciclo, cuando más gastan en materiales, y eso refuerza el valor económico de comprar de segunda mano entre compañeros.
         <br><br>
@@ -980,7 +980,7 @@ Las cifras que siguen describen el universo aproximado del problema: Perú, Lima
 
 **¿Cuál es el problema?**
 
-Los estudiantes necesitan textos, calculadoras, apuntes, tutorías y bienes de segundo uso para sostener el ciclo, pero resuelven esa necesidad **ensamblando herramientas que no fueron diseñadas para el campus**: un grupo de Facebook, un estado de WhatsApp, un aviso en Marketplace y un Yape al final. Ninguna de esas superficies ofrece, a la vez, un catálogo filtrable por sede, un interlocutor de la misma universidad y un hilo de coordinación ligado al aviso. El resultado es fricción: tarda encontrar lo que ya existe entre compañeros, se duplican publicaciones y se pierde la oferta al cambiar de ciclo.
+Los estudiantes necesitan textos, calculadoras, apuntes, tutorías y bienes de segundo uso para sostener el ciclo, pero resuelven esa necesidad **ensamblando herramientas que no fueron diseñadas para el campus**: un grupo de Facebook, un estado de WhatsApp, un aviso en Marketplace y un Yape al final. Ninguna de esas superficies ofrece, a la vez, un catálogo filtrable por sede, un interlocutor de la misma universidad y un hilo de coordinación ligado al aviso. El resultado es fricción: se tarda en encontrar lo que ya existe entre compañeros, se duplican publicaciones y se pierde la oferta al cambiar de ciclo.
 
 El contexto de costo hace esa fricción relevante. Estudiar en una universidad privada en el Perú cuesta en promedio **S/ 19 942 al año**, frente a **S/ 7 699** en una pública (CAPPES, citado en El Comercio, 2026; Gestión, 2026). Ese monto es pensión y carga académica agregada; no incluye cada gasto en libros y materiales, pero sí explica por qué reutilizar materiales y contratar tutorías entre pares es una práctica racional, no un hobby.
 
@@ -996,7 +996,7 @@ Estudiantes de pregrado de universidades privadas en Lima que compran o venden e
 
 CAPPES, con base en ENAHO, estima que **881 200** estudiantes de educación superior enfrentan cada año riesgo de interrumpir estudios por motivos económicos: unos **540 000** en universidades y **341 000** en institutos (El Comercio, 2026; Gestión, 2026). Esa cifra es nacional y justifica segmentar el producto hacia quienes ya pagan una universidad privada y buscan **abaratar el resto de la canasta académica** (materiales, tutorías, segunda mano) sin salir a un retail genérico.
 
-**¿A quiénes le sucede el problema?**
+**¿A quiénes les sucede el problema?**
 
 Al comprador le sucede cuando necesita un texto o una tutoría y no tiene un catálogo de su propia universidad: recorre grupos, pregunta en el aula y compara avisos que no están indexados por sede. Al vendedor le sucede cuando ya tiene el bien o el cupo y no tiene un lugar único donde la demanda UPC lo encuentre; publica en tres canales y atiende el mismo anuncio varias veces. En ambos casos lo que falta es un conjunto completo de herramientas en un mismo lugar.
 
@@ -1165,10 +1165,10 @@ Para los estudiantes compradores:
 
 Los siguientes umbrales son los criterios de éxito de cada experimento.
 
-- Creemos que concentrar catálogo, chat y encuentro en una sola app para estudiantes UPC logrará que dejen de armar la transacción en tres canales. Sabremos que hemos tenido éxito cuando el 60% de usuarios que publiquen o busquen complete una conversación de chat dentro de UPC-X, sin pasar el hilo a WhatsApp.
-- Creemos que mostrar el rating y el número de ventas del vendedor para compradores nuevos logrará reducir el abandono en el detalle de producto. Sabremos que hemos tenido éxito cuando el bounce rate del detalle sea menor al 30%.
-- Creemos que integrar el voucher de Yape en el chat para compradores logrará aumentar las transacciones completadas. Sabremos que hemos tenido éxito cuando el 40% de chats termine con un voucher enviado.
-- Creemos que ofrecer puntos de encuentro en sede (en lugar de envío) para compradores y vendedores UPC logrará mayor cierre presencial. Sabremos que hemos tenido éxito cuando al menos el 50% de chats que superen el primer mensaje acuerden un punto de encuentro en campus.
+- Creemos que concentrar catálogo, chat y encuentro en una sola app para estudiantes UPC logrará que dejen de armar la transacción en tres canales. Sabremos que hemos tenido éxito cuando el 60 % de usuarios que publiquen o busquen complete una conversación de chat dentro de UPC-X, sin pasar el hilo a WhatsApp.
+- Creemos que mostrar el rating y el número de ventas del vendedor para compradores nuevos logrará reducir el abandono en el detalle de producto. Sabremos que hemos tenido éxito cuando el bounce rate del detalle sea menor al 30 %.
+- Creemos que integrar el voucher de Yape en el chat para compradores logrará aumentar las transacciones completadas. Sabremos que hemos tenido éxito cuando el 40 % de chats termine con un voucher enviado.
+- Creemos que ofrecer puntos de encuentro en sede (en lugar de envío) para compradores y vendedores UPC logrará mayor cierre presencial. Sabremos que hemos tenido éxito cuando al menos el 50 % de chats que superen el primer mensaje acuerden un punto de encuentro en campus.
 
 #### 1.2.2.4. Lean UX Canvas
 
@@ -4432,7 +4432,7 @@ Los mock-ups parten de la estructura de los wireframes. El conjunto contiene 51 
 
 #### Identidad, componentes y contenido
 
-El granate concentra las acciones principales; verde indica verificación o confirmación, ámbar señala espera y rose identifica errores o acciones sensibles. Las superficies cálidas dan continuidad entre catálogo, formularios y conversación. Plus Jakarta Sans define títulos y precios; Inter se utiliza en campos, navegación y lectura.
+El granate concentra las acciones principales; el verde indica verificación o confirmación, el ámbar señala espera y el rosa identifica errores o acciones sensibles. Las superficies cálidas dan continuidad entre catálogo, formularios y conversación. Plus Jakarta Sans define títulos y precios; Inter se utiliza en campos, navegación y lectura.
 
 La propuesta incluye ilustraciones vectoriales originales de calculadora, libro y audífonos, avatares con iniciales e iconografía lineal. La captura de pago no reproduce la interfaz de Yape o Plin, y las fotos de los usuarios ocupan los mismos contenedores de producto sin alterar la jerarquía.
 
@@ -4619,13 +4619,13 @@ El video (2 min 59 s) recorre el prototipo móvil de Figma: verificación del co
 
 ### 4.5.1. Android Mobile Applications Prototyping
 
-Android es la primera variante de referencia. Se diseña sobre un viewport equivalente a Pixel 8 (412 × 915), respetando barras del sistema, áreas seguras, navegación Atrás, teclado, objetivos de 48 dp y patrones de Material para sheets, diálogos y snackbars. El retorno cierra primero el teclado, después la hoja o detalle actual y finalmente cambia de destino.
+Android es la primera variante de referencia. Se diseña sobre un viewport equivalente a Pixel 8 (412 × 915), respetando barras del sistema, áreas seguras, navegación Atrás, teclado, objetivos de 48 dp y patrones de Material para hojas inferiores, diálogos y snackbars. El retorno cierra primero el teclado, después la hoja o detalle actual y finalmente cambia de destino.
 
 Recorridos mínimos navegables: verificación correcta e incorrecta; buscar con y sin resultados; guardar; publicar con validación; editar/retirar; conversar por un aviso específico; acordar un encuentro; adjuntar evidencia; confirmar o cancelar; calificar; cambiar idioma y cerrar sesión.
 
 ### 4.5.2. iOS Mobile Applications Prototyping
 
-La variante iOS conserva arquitectura de información, contenido y marca, pero adapta safe areas, barra de estado, navegación hacia atrás, teclado, selectores, hojas modales y feedback a las convenciones de iOS. Los objetivos táctiles mínimos son de 44 × 44 pt y ninguna tarea depende exclusivamente de un gesto.
+La variante iOS conserva arquitectura de información, contenido y marca, pero adapta áreas seguras, barra de estado, navegación hacia atrás, teclado, selectores, hojas modales y feedback a las convenciones de iOS. Los objetivos táctiles mínimos son de 44 × 44 pt y ninguna tarea depende exclusivamente de un gesto.
 
 No se mantiene una segunda lógica funcional: ambas variantes comparten los mismos Screen IDs, historias y datos de prueba. Una lista de adaptación controla las diferencias visuales para impedir que Android e iOS se conviertan en productos divergentes.
 
@@ -5470,20 +5470,20 @@ El equipo ha establecido el siguiente conjunto de herramientas para asegurar una
 
 ### 5.1.1. Software Development Environment Configuration
 #### Project Management
-* **Discord** - plataforma para la comunicación en tiempo real entre los miembros del equipo. A través de canales organizados por temas y funciones se realizan reuniones, coordinación diaria y soporte instantáneo durante todo el desarrollo. Ruta de referencia: https://discord.com
+* **Discord** — plataforma para la comunicación en tiempo real entre los miembros del equipo. A través de canales organizados por temas y funciones se realizan reuniones, coordinación diaria y soporte instantáneo durante todo el desarrollo. Ruta de referencia: https://discord.com
 #### Requirements Management
-* **GitHub Issues** - usado para registrar, etiquetar y dar trazabilidad a los requerimientos funcionales y no funcionales junto con los bugs y mejoras detectadas durante el desarrollo. Ruta de referencia: https://github.com
+* **GitHub Issues** — usado para registrar, etiquetar y dar trazabilidad a los requerimientos funcionales y no funcionales junto con los errores y mejoras detectados durante el desarrollo. Ruta de referencia: https://github.com
 #### Product UX/UI Design
-* **Figma** - herramienta principal para el diseño de interfaces gráficas (UI) y la experiencia de usuario (UX). Permite que varios miembros colaboren simultáneamente en prototipos interactivos, estructuras visuales y pruebas de diseño. Archivos del proyecto: [UPC-X · Diseño y prototipos](https://www.figma.com/design/QGamFXN1K46XmRBrmCYpq9/UPC-X-Diseno-y-prototipos) (aplicaciones móvil y web) y [UPC-X · Landing Page](https://www.figma.com/design/tBrjbqyscC9ipYJxQLYy12/UPC-X-Landing-Page). Ruta de referencia: https://www.figma.com
-* **UXPressia** - complementa el trabajo de UX al permitir la creación y documentación de User Personas, Customer Journey Maps y Empathy Maps, alineando las decisiones de diseño con las necesidades del usuario. Ruta de referencia: https://uxpressia.com
-* **Trello** - facilita la organización visual de tareas, ideas y flujos de trabajo mediante tableros, listas y tarjetas. Permite priorizar funcionalidades centradas en el usuario y dar seguimiento al progreso. Ruta de referencia: https://trello.com
+* **Figma** — herramienta principal para el diseño de interfaces gráficas (UI) y la experiencia de usuario (UX). Permite que varios miembros colaboren simultáneamente en prototipos interactivos, estructuras visuales y pruebas de diseño. Archivos del proyecto: [UPC-X · Diseño y prototipos](https://www.figma.com/design/QGamFXN1K46XmRBrmCYpq9/UPC-X-Diseno-y-prototipos) (aplicaciones móvil y web) y [UPC-X · Landing Page](https://www.figma.com/design/tBrjbqyscC9ipYJxQLYy12/UPC-X-Landing-Page). Ruta de referencia: https://www.figma.com
+* **UXPressia** — complementa el trabajo de UX al permitir la creación y documentación de User Personas, Customer Journey Maps y Empathy Maps, alineando las decisiones de diseño con las necesidades del usuario. Ruta de referencia: https://uxpressia.com
+* **Trello** — facilita la organización visual de tareas, ideas y flujos de trabajo mediante tableros, listas y tarjetas. Permite priorizar funcionalidades centradas en el usuario y dar seguimiento al progreso. Ruta de referencia: https://trello.com
 #### Software Development
 * **Landing Page:** <b>HTML5, CSS3 y JavaScript</b> sin frameworks, editada en WebStorm y desplegada en GitHub Pages. Es la vitrina comercial del producto y el primer entregable del Sprint #1. Ruta de referencia: https://www.jetbrains.com/webstorm
 * **Web Frontend (Aplicación Web):** <b>Vue 3.5 con TypeScript 5.9</b>, compilada con <b>Vite 7</b> sobre VS Code. Usa PrimeVue 4 como biblioteca de componentes, Vue Router para la navegación y vue-i18n para los textos en español e inglés, conforme a los wireframes y prototipos definidos en §4.6 y §4.7. Permite a estudiantes verificados explorar y publicar avisos, guardar favoritos, conversar, acordar encuentros en campus, registrar la evidencia de pago y confirmar entregas entre pares. Ruta de referencia: https://vuejs.org
 * **Mobile App:** <b>Flutter 3.47.4 (Dart 3.13.3)</b> sobre <b>Android Studio</b>. Implementa el acceso institucional, la publicación de avisos y la coordinación de compraventa del primer incremento, con la paleta y la tipografía definidas en §4.1. Los pagos se acuerdan fuera de UPC-X. Ruta de referencia: https://flutter.dev
 * **Backend / API** — <b>Spring Boot (Java 21)</b> sobre IntelliJ IDEA. La API aplica autenticación, permisos por participante y persistencia transaccional. Ruta de referencia: https://www.jetbrains.com/idea
 * **Servicios de desarrollo** — Docker Compose con PostgreSQL y Mailpit, que captura los correos de verificación sin enviarlos a destinatarios reales. La web y la aplicación móvil consumen la misma API Spring Boot. Ruta de referencia: https://www.docker.com
-* **Base de datos** — PostgreSQL 17 con migraciones versionadas mediante Flyway y acceso transaccional desde Spring. En producción la base de datos está en Neon, un servicio PostgreSQL cloud serverless, en la región de Ohio. Ruta de referencia: https://neon.tech
+* **Base de datos** — PostgreSQL 17 con migraciones versionadas mediante Flyway y acceso transaccional desde Spring. En producción la base de datos está en Neon, un servicio PostgreSQL sin servidor en la nube, en la región de Ohio. Ruta de referencia: https://neon.tech
 #### Software Testing
 * **JUnit y Spring Boot Test** — pruebas de la API, ejecutadas con `./mvnw verify`. Ruta de referencia: https://junit.org
 * **Vitest** — pruebas unitarias de componentes, servicios y validaciones de la aplicación web. Ruta de referencia: https://vitest.dev
@@ -5775,7 +5775,7 @@ El Sprint Backlog 3 reúne 11 User Stories, que suman 26 Story Points. Cada hist
 | US49 | Consulta de preguntas frecuentes | T79 | Preguntas frecuentes | Agregar la sección de preguntas frecuentes sobre pagos y entregas seguras a la landing. | 4 | Mathias Murillo | Done |
 | US50 | Formulario de contacto y soporte técnico | T80 | Formulario de contacto | Configurar el formulario de contacto de la landing y el registro de consultas sin sesión con acuse. | 6 | Manuel Molina | Done |
 
-Los Sprint 4 y 5, del ciclo To-Be, se presentan en [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs).
+Los sprints 4 y 5, del ciclo To-Be, se presentan en [8.3.3.1. To-Be Sprint Backlogs](#8331-to-be-sprint-backlogs).
 
 #### Aspect Leaders and Collaboration (LACX)
 Para mejorar la organización y la comunicación se elaboró la matriz Leadership and Collaboration Matrix (LACX), donde se define quién asume el rol de líder (L) y quiénes participan como colaboradores (C) en cada aspecto clave de la landing page.
@@ -7316,7 +7316,7 @@ Autenticación: requiere sesión.
 
 Request: sin cuerpo.
 
-Response `200` (audio/mp4): Audio privado en el contenedor detectado al subirlo; nunca se guarda en el bucket público.
+Response `200` (audio/mp4): audio privado en el contenedor detectado al subirlo; nunca se guarda en el bucket público.
 
 Errores: `401` sesión ausente, vencida o credenciales rechazadas; `403` sin permiso o encabezado `X-UPCX-Client` ausente; `404` recurso inexistente o no visible; `503` proveedor de correo o almacenamiento no disponible.
 
@@ -8303,7 +8303,7 @@ Como caso representativo, `DealTest.bothConfirmationsCompleteAnAgreedDeal` prepa
 
 Las pruebas de integración recorren Spring, la cadena de seguridad, PostgreSQL y Flyway. Comprueban propiedad de publicaciones/imágenes, privacidad entre participantes, sesiones cookie/bearer, atomicidad, carreras de reserva/reportes, comprobantes y conteos exactos. El incremento 0.8.0 añade soporte de visitantes (`POST /api/support/guest` → `201 {id,status}`), teléfono de cobro de nueve dígitos y el conteo de acuerdos completados independiente de reseñas.
 
-`scripts/smoke.py` y `scripts/smoke_mvp.py` crean estudiantes sintéticos a través de la API y reciben OTP en Mailpit. `tool/api_smoke.dart` del móvil usa su cliente HTTP real con un handoff temporal de esas cuentas; comprueba compatibilidad de modelos y operaciones. El 26/10/2026 ambos smokes de API pasaron contra PostgreSQL/Mailpit locales descartables; se comprobó también recepción 201, privacidad/campos del soporte visitante y metadatos en inglés. El smoke Dart sobre el mismo handoff también pasó: autenticó, interpretó conversaciones/comprobantes/perfiles, consultó contadores y notificaciones, comprobó polling incremental y reintento idempotente y revocó su sesión. Se ejecutan exclusivamente contra la base descartable de CI/local. El handoff contiene credenciales sintéticas y no se publica como artefacto.
+`scripts/smoke.py` y `scripts/smoke_mvp.py` crean estudiantes sintéticos a través de la API y reciben OTP en Mailpit. `tool/api_smoke.dart` del móvil usa su cliente HTTP real con un handoff temporal de esas cuentas; comprueba compatibilidad de modelos y operaciones. El 26/10/2026 ambos smokes de API pasaron contra PostgreSQL/Mailpit locales descartables; se comprobaron también la recepción 201, privacidad/campos del soporte visitante y metadatos en inglés. El smoke Dart sobre el mismo handoff también pasó: autenticó, interpretó conversaciones/comprobantes/perfiles, consultó contadores y notificaciones, comprobó polling incremental y reintento idempotente y revocó su sesión. Se ejecutan exclusivamente contra la base descartable de CI/local. El handoff contiene credenciales sintéticas y no se publica como artefacto.
 
 `GuestSupportIntegrationTests` combina Spring, seguridad y PostgreSQL a través de MockMvc. El flujo de US50 comprueba recepción y persistencia de la consulta, ausencia de vínculo automático con una cuenta, privacidad del historial y errores 400/403/429. La transacción del test revierte los datos de prueba; este recorrido no se presenta como una petición TCP desde navegador.
 
@@ -8346,6 +8346,25 @@ Feature: Confirming the delivery
 
 *Figura 6.4. Flujo BDD: escenario, runner, steps y aserciones observables.*
 
+**Pruebas de aceptación a partir de las historias (ATDD).** Los criterios Given/When/Then de las historias del Capítulo III se escribieron el 29/09/2026, antes de implementar los flujos de transacción y soporte. Cada criterio pasó a un escenario Gherkin con la etiqueta de su historia, y el runner `AcceptanceTests` ejecuta esos escenarios contra la API y PostgreSQL. La correspondencia es directa: los dos criterios de US38 son los dos escenarios de `delivery_confirmation.feature`, los dos de US39 son los de `no_show.feature`, y US28 suma a sus dos criterios dos casos borde, el reporte repetido (409) y el reporte sobre el aviso propio (403). En los incrementos de inasistencia, cancelación, comprobantes y oferta continua (commit `07635ff`, 21/10/2026) y de reportes y soporte (`9569b8c`, 21/10/2026), el escenario entró en el mismo commit que la funcionalidad, de modo que la historia no se cerró sin su criterio en verde. En la web, los recorridos Playwright siguen las mismas historias por pantalla: `access.spec.ts` cubre US01 y US02, `deals.spec.ts` cubre US33, US34, US35 y US39, `closeout.spec.ts` cubre US38 y US14, `reports.spec.ts` cubre US28 y `support.spec.ts` cubre US50.
+
+| Historia | Escenarios | Archivo |
+|---|---|---|
+| US01, US02 | 4 | `iam/institutional_access.feature` |
+| US07 | 2 | `marketplace/listing_publication.feature` |
+| US14 | 3 | `marketplace/continuous_offer.feature` |
+| US33, US34 | 4 | `transactions/meeting_coordination.feature` |
+| US35 | 4 | `transactions/deal_cancellation.feature` |
+| US36, US37 | 6 | `transactions/payment_evidence.feature` |
+| US38 | 2 | `transactions/delivery_confirmation.feature` |
+| US39 | 2 | `transactions/no_show.feature` |
+| US28, US50 | 8 | `support/reports_and_tickets.feature` |
+| US30, US35 | 4 | `communication/notification_inbox.feature` |
+
+*Tabla 6.x. Historias con escenarios de aceptación en `upcx-api/src/test/resources/features`.*
+
+**Prueba junto con cada cambio.** Ningún cambio de dominio se integró sin su prueba: la prueba y el código entran en el mismo commit y pasan por la CI antes del merge. Así ocurrió con `ExperimentAssignmentTest` y `ExperimentAssignment` en la asignación A/B (`d28bc5b`, 24/11/2026), con `SupportRequestsTest` y los agregados `Report` y `SupportTicket` (`9569b8c`), y en la web con `analyticsService.spec.ts` junto a `analyticsService.ts` (`db0886b`). Cada corrección trae la prueba que reproduce el defecto: `CorsOriginTests` llegó con el ajuste de orígenes locales (`a75cbe8`, 20/10/2026) y la fecha del trato sin encuentro se corrigió con su caso en `closeout.spec.ts` y en `dealService.spec.ts` (PR #42 de la web). El historial no conserva commits con la prueba en rojo antes del código, por lo que no se presenta como un ciclo rojo, verde y refactor registrado.
+
 ### 6.1.4. Core System Tests
 
 La figura compara dos recorridos con alcances distintos: W16 automatiza el navegador y la API real; la revisión Android verifica recuperación con un dispositivo físico y la API local por USB. Se conservan separados los resultados de ambos y las suites con respuestas simuladas.
@@ -8378,7 +8397,7 @@ Estas capturas corresponden a soporte contra **API local real y datos sintético
 
 <p align="center"><img src="img/verification-0.8.0/support-own-real-desktop.png" alt="Tickets propios persistidos y recuperados con API local real" width="85%"></p>
 
-La validación Android nativa requiere instalación, versión/build y resultado por tarea. El 26/10 no había dispositivo ADB; el 27/10 se completaron comprobaciones dirigidas por USB en Samsung SM-S938B con Android 16 y un package QA separado: acceso con código y teclado, sesión recuperada, catálogo, navegación, búsqueda y envío sin conexión con reintento único. Se corrigieron insets, limpieza de búsqueda, conservación del siguiente borrador y opciones recortadas al ampliar el texto al 200 %. El APK final instalado y su hash se verificaron en el dispositivo; aprobaron 139 pruebas y el CI del SHA integrado por PR #18. Las capturas y la sonda profile (Anexo F) identifican fuentes, resultados y límites. Ese corte del 27/10 no acredita aceptación remota. El seguimiento del 1/11 (Anexo H) confirmó OTP en el APK Firebase y recorridos controlados contra staging, incluido selector/carga de fotos; detectó y corrigió estados obsoletos de comprobante/cierre en una actualización QA local. Quedan pendientes TalkBack, permisos cancelados/denegados, más dispositivos, aceptación de una nueva entrega Firebase con las correcciones, participantes y el video App Validation.
+La validación Android nativa requiere instalación, versión/build y resultado por tarea. El 26/10 no había dispositivo ADB; el 27/10 se completaron comprobaciones dirigidas por USB en Samsung SM-S938B con Android 16 y un paquete QA separado: acceso con código y teclado, sesión recuperada, catálogo, navegación, búsqueda y envío sin conexión con reintento único. Se corrigieron insets, limpieza de búsqueda, conservación del siguiente borrador y opciones recortadas al ampliar el texto al 200 %. El APK final instalado y su hash se verificaron en el dispositivo; aprobaron 139 pruebas y el CI del SHA integrado por PR #18. Las capturas y la sonda profile (Anexo F) identifican fuentes, resultados y límites. Ese corte del 27/10 no acredita aceptación remota. El seguimiento del 1/11 (Anexo H) confirmó OTP en el APK Firebase y recorridos controlados contra staging, incluido selector/carga de fotos; detectó y corrigió estados obsoletos de comprobante/cierre en una actualización QA local. Quedan pendientes TalkBack, permisos cancelados/denegados, más dispositivos, aceptación de una nueva entrega Firebase con las correcciones, participantes y el video App Validation.
 
 Estas dos capturas pertenecen al ensayo Android local del 27/10: primero el error con borrador conservado y después el envío recuperado. El conteo de un único mensaje y la procedencia de cada imagen se describen en el registro por USB (Anexo F, F.6).
 
@@ -8418,7 +8437,7 @@ La revisión del incremento contrasta cada historia modificada con interfaz, API
 
 ## 6.3. Validation Interviews
 
-En esta sección se presenta el proceso de validación de UPC-X, desarrollado por la startup RichStudent, cuyo propósito es evaluar la experiencia de usuario mediante la interacción directa de representantes de los segmentos objetivo con el Landing Page y las aplicaciones web y móvil.
+En esta sección se presenta el proceso de validación de UPC-X, desarrollado por la startup RichStudent, cuyo propósito es evaluar la experiencia de usuario mediante la interacción directa de representantes de los segmentos objetivo con la landing page y las aplicaciones web y móvil.
 
 A diferencia de las entrevistas exploratorias realizadas en el Capítulo II, estas sesiones buscan identificar problemas de usabilidad, dificultades de navegación, comprensión de funcionalidades y oportunidades de mejora en los flujos principales de la plataforma.
 
@@ -8426,11 +8445,11 @@ Para ello, se han planificado seis entrevistas de validación, distribuidas entr
 
 ### 6.3.1. Diseño de Entrevistas
 
-El diseño de las entrevistas contempla la evaluación del Landing Page y las aplicaciones de UPC-X mediante tareas prácticas y preguntas abiertas. Se busca observar cómo los participantes utilizan las funcionalidades de la plataforma, identificando dificultades sin intervenir directamente en la ejecución de las tareas.
+El diseño de las entrevistas contempla la evaluación de la landing page y las aplicaciones de UPC-X mediante tareas prácticas y preguntas abiertas. Se busca observar cómo los participantes utilizan las funcionalidades de la plataforma, identificando dificultades sin intervenir directamente en la ejecución de las tareas.
 
 **Objetivos de la validación**
 
-- Evaluar la claridad de la información y facilidad de navegación del Landing Page.
+- Evaluar la claridad de la información y facilidad de navegación de la landing page.
 - Comprobar la usabilidad de los principales User Flows de las aplicaciones web y móvil.
 - Identificar dificultades durante la búsqueda, publicación y gestión de productos.
 - Evaluar la comprensión de los procesos de comunicación, coordinación y cierre de intercambios.
@@ -8445,13 +8464,13 @@ El diseño de las entrevistas contempla la evaluación del Landing Page y las ap
 
 Las sesiones tendrán una duración estimada de 25 a 35 minutos. Se utilizarán las versiones de prueba de las aplicaciones y datos de demostración, sin realizar transferencias monetarias reales. Se solicitará el consentimiento de cada participante para registrar la entrevista en video.
 
-#### Validación del Landing Page
+#### Validación de la landing page
 
-La validación del Landing Page será común para ambos segmentos. Se solicitará a los participantes explorar el sitio e identificar la propuesta de valor de UPC-X, sus funcionalidades principales y los medios disponibles para acceder a la plataforma.
+La validación de la landing page será común para ambos segmentos. Se solicitará a los participantes explorar el sitio e identificar la propuesta de valor de UPC-X, sus funcionalidades principales y los medios disponibles para acceder a la plataforma.
 
 **Tareas de validación:**
 
-1. Explorar el Landing Page e identificar el propósito de UPC-X.
+1. Explorar la landing page e identificar el propósito de UPC-X.
 2. Localizar información sobre las características y beneficios de la plataforma.
 3. Identificar cómo acceder a las aplicaciones.
 4. Cambiar el idioma y localizar los medios de ayuda o contacto.
@@ -8472,7 +8491,7 @@ Para las aplicaciones se evaluarán los User Flows establecidos en el Capítulo 
 
 | ID | Tarea de validación | User Flow relacionado |
 |---|---|---|
-| T01 | Comprender el servicio, cambiar de idioma y localizar ayuda desde el Landing Page. | UG-08 |
+| T01 | Comprender el servicio, cambiar de idioma y localizar ayuda desde la landing page. | UG-08 |
 | T02 | Enviar una consulta de soporte como visitante. | UG-08 |
 | T03 | Acceder mediante correo institucional y verificar la cuenta. | UG-01 |
 | T04 | Buscar un producto, aplicar filtros, revisar sus detalles y guardarlo. | UG-02, UG-05 |
@@ -8600,7 +8619,7 @@ La agenda de tres semanas (Anexo G, G.8) propone preparación en la primera sema
 
 | |
 | :--- |
-| **Resumen:** Fiorella Grisel Cordova Pinchi, estudiante de décimo ciclo de treinta años, participó en la entrevista de validación para evaluar el rol de vendedor en UPC-X. Entendió la propuesta del Landing Page en pocos segundos, cambió el idioma y envió una consulta de soporte sin ayuda. En la aplicación móvil publicó un perfume de catálogo como producto de prueba, lo editó, lo pausó y respondió a una compradora con facilidad, y valoró que su número de WhatsApp no se comparta y que quien compra sea un estudiante verificado. Tardó en ubicar la sugerencia de punto de encuentro porque confundió su ícono con el envío de ubicación, y dudó al interpretar la constancia de pago, que no le indicaba si el pago ya estaba confirmado. Pidió que la aplicación recuerde los pagos pendientes y que las reseñas del comprador se vean antes de aceptar un encuentro. Calificó la facilidad de uso con 4 sobre 5. |
+| **Resumen:** Fiorella Grisel Cordova Pinchi, estudiante de décimo ciclo de treinta años, participó en la entrevista de validación para evaluar el rol de vendedor en UPC-X. Entendió la propuesta de la landing page en pocos segundos, cambió el idioma y envió una consulta de soporte sin ayuda. En la aplicación móvil publicó un perfume de catálogo como producto de prueba, lo editó, lo pausó y respondió a una compradora con facilidad, y valoró que su número de WhatsApp no se comparta y que quien compra sea un estudiante verificado. Tardó en ubicar la sugerencia de punto de encuentro porque confundió su ícono con el envío de ubicación, y dudó al interpretar la constancia de pago, que no le indicaba si el pago ya estaba confirmado. Pidió que la aplicación recuerde los pagos pendientes y que las reseñas del comprador se vean antes de aceptar un encuentro. Calificó la facilidad de uso con 4 sobre 5. |
 
 ##### Entrevista de validación E06
 
@@ -8647,7 +8666,7 @@ La agenda de tres semanas (Anexo G, G.8) propone preparación en la primera sema
 
 | |
 | :--- |
-| **Resumen:** Daniela Paredes, estudiante compradora, recorrió UPC-X en la web mientras el entrevistador le mostraba las pantallas. En el Landing Page encontró la opción de registrarse o iniciar sesión y la información de cómo funciona, que le ayudó a entender el proceso. En la búsqueda de productos le pareció «bastante práctico» filtrar, aunque al principio tuvo que revisar cuáles filtros estaban activos y si debía confirmar la búsqueda. En el perfil encontró «la mayor parte» de lo que buscaba; para ella es importante que las fotografías sean reales y coincidan con la descripción, y si algo no está claro le preguntaría directamente al vendedor. Lo que más le gustó fue buscar con filtros y revisar la información del vendedor antes de contactarlo. Consideraría usar UPC-X para comprar si hay suficientes publicaciones y encuentra lo que necesita, y la ve como una buena alternativa, «especialmente para libros y materiales de estudio». La sesión no incluyó la compra completa, el pago ni la coordinación de entrega. |
+| **Resumen:** Daniela Paredes, estudiante compradora, recorrió UPC-X en la web mientras el entrevistador le mostraba las pantallas. En la landing page encontró la opción de registrarse o iniciar sesión y la información de cómo funciona, que le ayudó a entender el proceso. En la búsqueda de productos le pareció «bastante práctico» filtrar, aunque al principio tuvo que revisar cuáles filtros estaban activos y si debía confirmar la búsqueda. En el perfil encontró «la mayor parte» de lo que buscaba; para ella es importante que las fotografías sean reales y coincidan con la descripción, y si algo no está claro le preguntaría directamente al vendedor. Lo que más le gustó fue buscar con filtros y revisar la información del vendedor antes de contactarlo. Consideraría usar UPC-X para comprar si hay suficientes publicaciones y encuentra lo que necesita, y la ve como una buena alternativa, «especialmente para libros y materiales de estudio». La sesión no incluyó la compra completa, el pago ni la coordinación de entrega. |
 
 ##### Entrevista de validación E02
 
@@ -8714,7 +8733,7 @@ Esta evaluación sigue la estructura de una evaluación heurística (aplicación
 
 **Descripción de problemas.**
 
-- **Problema 1: filtros que desaparecen (severidad 2).** En E02, el comprador usó los filtros por sede y categoría para encontrar su producto, pero se perdió al volver a ellos después de bajar, porque dejan de estar visibles. *Recomendación:* mantener los filtros accesibles durante el desplazamiento o ofrecer un acceso fijo para volver a ellos.
+- **Problema 1: filtros que desaparecen (severidad 2).** En E02, el comprador usó los filtros por sede y categoría para encontrar su producto, pero se perdió al volver a ellos después de bajar, porque dejan de estar visibles. *Recomendación:* mantener los filtros accesibles durante el desplazamiento u ofrecer un acceso fijo para volver a ellos.
 - **Problema 2: chat pequeño (severidad 2).** En E02, el participante describió el chat como pequeño y con mensajes poco distinguibles. *Recomendación:* aumentar el tamaño del texto y diferenciar con claridad los mensajes propios de los ajenos, con contraste suficiente.
 - **Problema 3: selectores de fecha y hora (severidad 2).** En E02, fueron lo más difícil de la experiencia al coordinar el encuentro. *Recomendación:* ofrecer opciones rápidas de horario junto al selector.
 - **Problema 4: ícono del punto de encuentro (severidad 2).** En E05, la vendedora tardó en ubicar la sugerencia porque confundió su ícono con el envío de ubicación. *Recomendación:* usar un ícono y una etiqueta distintos para el punto sugerido.
@@ -8744,7 +8763,7 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 
 1. Registro de una cuenta nueva ciudadana y concesión de permisos de sistema (Ubicación, Bluetooth, Notificaciones).
 2. Exploración del mapa interactivo, consulta de zonas de riesgo y filtrado de reportes comunitarios.
-3. Configuración y trazado de rutas seguras asistidas por Inteligencia Artificial (origen, destino y modo de transporte).
+3. Configuración y trazado de rutas seguras asistidas por inteligencia artificial (origen, destino y modo de transporte).
 4. Activación de Alerta SOS manual desde la interfaz web o móvil, y mediante botón de pánico físico IoT.
 5. Simulación de detección de anomalías por sensores y cancelación preventiva con temporizador.
 6. Gestión de la red de confianza (registro, búsqueda y asignación de contactos prioritarios).
@@ -8787,7 +8806,7 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 | # | Problema | Escala de severidad | Heurística / Principio violado | Recomendación |
 |---:|---|:---:|---|---|
 | 1 | Al registrar una cuenta nueva en la interfaz web, el sistema muestra un estado de carga prolongado («CREANDO CUENTA...») sin barras de progreso o mensajes explicativos. | 3 | Visibilidad del estado del sistema (H1). | Optimizar la respuesta asíncrona del *backend* e implementar una barra de progreso o un indicador textual que detalle los pasos iniciales de configuración. |
-| 2 | Inexistencia de un selector, menú o botón de cambio de idioma en el panel web de la plataforma. | 2 | Flexibilidad y eficiencia de uso (H7). | Añadir un control multilingüe (Español/Inglés) en la barra superior o en la sección de configuración para adaptar la interfaz a usuarios extranjeros. |
+| 2 | Inexistencia de un selector, menú o botón de cambio de idioma en el panel web de la plataforma. | 2 | Flexibilidad y eficiencia de uso (H7). | Añadir un control multilingüe (español/inglés) en la barra superior o en la sección de configuración para adaptar la interfaz a usuarios extranjeros. |
 | 3 | Durante la simulación de alerta SOS, el número central del temporizador rota solidariamente junto con la barra de progreso circular, generando molestia visual. | 2 | Diseño estético y minimalista (H8). | Ajustar el componente gráfico para que la barra rote de forma independiente, manteniendo el dígito numérico estático, orientado y centrado en todo momento. |
 | 4 | Al ingresar manualmente un punto de origen (A) y destino (B) en el módulo de rutas seguras, el mapa interactivo no se actualiza ni redibuja el trayecto. | 4 | Coherencia entre el sistema y el mundo real (H2). | Corregir la sincronización de eventos en el *frontend* para que cualquier modificación en los campos de texto dispare el recálculo y renderizado de la polilínea en Leaflet. |
 | 5 | El botón «Ver en mapa» en las tarjetas de reportes comunitarios no redirige al visor cartográfico, limitándose a emitir una notificación flotante (*toast*). | 3 | Reconocimiento antes que recuerdo (H6). | Programar la redirección automática del botón hacia el módulo cartográfico, centrando y resaltando el marcador georreferenciado del incidente seleccionado. |
@@ -8811,7 +8830,7 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 
 **Problema:** La plataforma web carece de un selector de idioma, lo que limita la usabilidad para transeúntes extranjeros o estudiantes de intercambio en Lima Metropolitana.
 
-**Recomendación:** Integrar un conmutador de idioma (Español/Inglés) en el menú de navegación superior o en las configuraciones generales del perfil.
+**Recomendación:** Integrar un conmutador de idioma (español/inglés) en el menú de navegación superior o en las configuraciones generales del perfil.
 
 
 ##### Problema n°3: Rotación solidaria del dígito numérico en el temporizador de alerta
@@ -8829,7 +8848,7 @@ El alcance de esta evaluación incluye la revisión de la usabilidad de las sigu
 
 **Problema:** Al ingresar coordenadas o nombres en los campos de origen (A) y destino (B), el mapa de rutas seguras no se actualiza de manera reactiva, estancándose en trayectos por defecto.
 
-**Recomendación:** Asegurar la reactividad en el *framework* cliente (Vue 3) conectando los eventos de cambio de input con la API de ruteo para redibujar el trayecto cartográfico de manera inmediata.
+**Recomendación:** Asegurar la reactividad en el *framework* cliente (Vue 3) conectando los eventos de cambio de los campos de entrada con la API de ruteo para redibujar el trayecto cartográfico de manera inmediata.
 
 
 ##### Problema n°5: Comportamiento inadecuado del botón «Ver en mapa» en reportes comunitarios
@@ -9211,7 +9230,7 @@ Dos intentos se detuvieron en sus controles y se corrigieron por PR sin relajar 
 
 ## 7.1. Continuous Integration
 
-El corte del 26/10 obtuvo checks remotos aprobados en [API](https://github.com/UPC-X/upcx-api/actions/runs/40447376831), [web](https://github.com/UPC-X/upcx-web/actions/runs/40414073004) y [Android](https://github.com/UPC-X/upcx-mobile/actions/runs/40415572906). En esas ejecuciones, la web rápida de CI aprobó 212 escenarios y omitió los 18 live de forma explícita; la corrida local con API real aprobó los 230 sin omisiones. API aprobó verify, catorce pruebas Python, contrato de 52 operaciones y smokes. El avance del 27/10 registra por separado 216 pruebas Java, 18 Python y, tras la revisión del catálogo, 333 unitarias web y 220 E2E empaquetadas sin reintentos en el registro de activación (Anexo F). Hasta el reinicio de la cuota de Actions del 1/11 (UTC), las cargas auxiliares se rechazaban, con avisos visibles. Después del reinicio, el integrador publicó `candidate.json` y los recibos se cargaron sin rechazo. Esos artefactos descargables, y no los checks individuales, son los que habilitan una promoción.
+El corte del 26/10 obtuvo checks remotos aprobados en [API](https://github.com/UPC-X/upcx-api/actions/runs/40447376831), [web](https://github.com/UPC-X/upcx-web/actions/runs/40414073004) y [Android](https://github.com/UPC-X/upcx-mobile/actions/runs/40415572906). En esas ejecuciones, la web rápida de CI aprobó 212 escenarios y omitió los 18 live de forma explícita; la corrida local con API real aprobó los 230 sin omisiones. La API aprobó `verify`, catorce pruebas Python, contrato de 52 operaciones y smokes. El avance del 27/10 registra por separado 216 pruebas Java, 18 Python y, tras la revisión del catálogo, 333 unitarias web y 220 E2E empaquetadas sin reintentos en el registro de activación (Anexo F). Hasta el reinicio de la cuota de Actions del 1/11 (UTC), las cargas auxiliares se rechazaban, con avisos visibles. Después del reinicio, el integrador publicó `candidate.json` y los recibos se cargaron sin rechazo. Esos artefactos descargables, y no los checks individuales, son los que habilitan una promoción.
 
 ### 7.1.1. Tools and Practices
 
@@ -9258,7 +9277,7 @@ Los tests de `test_release_control.py` simulan respuestas de proveedores y compr
 
 ### 7.2.1. Tools and Practices
 
-El titular creó Firebase `upc-x-4aaaa`, aportó su App ID y ejecutó el alta de identidad federada en Cloud Shell. Provider y cuenta de servicio están registrados como variables de Actions, y la distribución del 31/10 comprobó la autenticación efectiva por Workload Identity Federation, sin claves de cuenta de servicio. Los secretos de firma QA están en Actions y la clave estable se custodia con acceso local restringido. El APK release firmado del 26/10 se conserva como evidencia histórica y no es distribuible: apunta al hostname staging retirado. El workflow reconstruyó el SHA móvil del candidato con el origen HTTPS del servicio staging después de verificar su recibo, según la guía `upcx-api/docs/staging-bootstrap.md` y el runbook de entrega de la API. La revisión física anterior por USB usó una compilación profile y API local; no equivale a la distribución Firebase.
+El titular creó Firebase `upc-x-4aaaa`, aportó su App ID y ejecutó el alta de identidad federada en Cloud Shell. El proveedor y la cuenta de servicio están registrados como variables de Actions, y la distribución del 31/10 comprobó la autenticación efectiva por Workload Identity Federation, sin claves de cuenta de servicio. Los secretos de firma QA están en Actions y la clave estable se custodia con acceso local restringido. El APK release firmado del 26/10 se conserva como evidencia histórica y no es distribuible: apunta al hostname staging retirado. El workflow reconstruyó el SHA móvil del candidato con el origen HTTPS del servicio staging después de verificar su recibo, según la guía `upcx-api/docs/staging-bootstrap.md` y el runbook de entrega de la API. La revisión física anterior por USB usó una compilación profile y API local; no equivale a la distribución Firebase.
 
 Los secretos `STAGING_RENDER_API_KEY`, `PRODUCTION_RENDER_API_KEY` y `REPOS_READ_TOKEN` están guardados en GitHub, y `upcx-qa-testers` está registrado en `QA_FIREBASE_TESTER_GROUP`. El [preflight desde main del 27/10](https://github.com/UPC-X/upcx-api/actions/runs/40521137770) aprobó acceso a contenidos de web/móvil y consulta de los dos servicios Render de producción, sin crear recursos ni desplegar; ambos tenían autodeploy Off. Ese día el panel Firebase mostraba la aplicación QA y el grupo con un verificador, sin versiones distribuidas. El registro inicial de accesos (Anexo E, E.6) se conserva con su fecha. El registro de activación (Anexo F) documenta la preparación, y el registro de entrega (Anexo F), los runs del 31/10.
 
@@ -9277,7 +9296,7 @@ Se separan CI, staging y producción. Staging usa un único contenedor Free con 
 5. La promoción ([run 41270614291](https://github.com/UPC-X/upcx-api/actions/runs/41270614291)) desplegó el commit `320faaf` y publicó el recibo schema 2 (`single-service`, deploy `dep-dbjbd3bbc2fs73cb94o0`).
 6. En vivo se comprobaron `/release.json` con los SHA exactos, `/config.json` con `apiBase` vacío, OpenAPI 0.8.0 con 52 operaciones y Flyway 13 de 13.
 
-Android QA usa package separado `.qa`, nombre distinguible, origen HTTPS y firma estable custodiada por el titular. `distribute-android.yml` exige candidato exitoso y recibo staging del mismo corte, compila ese SHA móvil y distribuye APK firmado a un grupo Firebase consentido, mediante ADC/Workload Identity Federation. El 31/10, el [run 41272672709](https://github.com/UPC-X/upcx-api/actions/runs/41272672709) compiló el SHA móvil `3872885` contra `https://upcx-staging.onrender.com` y firmó el APK (59,1 MB). Luego distribuyó la versión 1.0.0-qa (2) al grupo `upcx-qa-testers`, cuyo único verificador es el titular; Firebase le envió la invitación en el mismo minuto. Un intento previo ([run 41271394372](https://github.com/UPC-X/upcx-api/actions/runs/41271394372)) se detuvo al leer el recibo: el paso compila dentro de `mobile/` y buscaba el archivo con una ruta relativa a la raíz. La corrección pasó por los [PR #36](https://github.com/UPC-X/upcx-api/pull/36) y [#37](https://github.com/UPC-X/upcx-api/pull/37) y no cambió candidato ni recibo. El 1/11 el verificador confirmó que descargó la versión desde Firebase, la instaló y pudo abrir UPC-X QA. Confirmó que lo hizo en Samsung SM-S938B con Android 16. La confirmación inicial fue reportada por el titular. Más tarde el mismo día se inspeccionaron por USB paquete y versión; el titular completó el OTP directamente y se observó el catálogo con sesión. Se probaron recorridos con datos ficticios contra staging y se corrigieron comprobante/cierre en una actualización QA local 1.0.0-qa (3), que no sustituye la entrega Firebase. La auditoría del 1/11 (Anexo H) identifica el alcance y los artefactos. Para declarar terminada App Validation faltan aceptación con participantes, nueva entrega con las correcciones y video. App Distribution puede usarse sin cargo en Spark; no se activa Test Lab ni facturación. [Documentación Firebase](https://firebase.google.com/docs/app-distribution/android/distribute-cli), [planes](https://firebase.google.com/docs/projects/billing/firebase-pricing-plans).
+Android QA usa un paquete separado `.qa`, nombre distinguible, origen HTTPS y firma estable custodiada por el titular. `distribute-android.yml` exige candidato exitoso y recibo staging del mismo corte, compila ese SHA móvil y distribuye APK firmado a un grupo Firebase consentido, mediante ADC/Workload Identity Federation. El 31/10, el [run 41272672709](https://github.com/UPC-X/upcx-api/actions/runs/41272672709) compiló el SHA móvil `3872885` contra `https://upcx-staging.onrender.com` y firmó el APK (59,1 MB). Luego distribuyó la versión 1.0.0-qa (2) al grupo `upcx-qa-testers`, cuyo único verificador es el titular; Firebase le envió la invitación en el mismo minuto. Un intento previo ([run 41271394372](https://github.com/UPC-X/upcx-api/actions/runs/41271394372)) se detuvo al leer el recibo: el paso compila dentro de `mobile/` y buscaba el archivo con una ruta relativa a la raíz. La corrección pasó por los [PR #36](https://github.com/UPC-X/upcx-api/pull/36) y [#37](https://github.com/UPC-X/upcx-api/pull/37) y no cambió candidato ni recibo. El 1/11 el verificador confirmó que descargó la versión desde Firebase, la instaló y pudo abrir UPC-X QA. Confirmó que lo hizo en Samsung SM-S938B con Android 16. La confirmación inicial fue reportada por el titular. Más tarde el mismo día se inspeccionaron por USB paquete y versión; el titular completó el OTP directamente y se observó el catálogo con sesión. Se probaron recorridos con datos ficticios contra staging y se corrigieron comprobante/cierre en una actualización QA local 1.0.0-qa (3), que no sustituye la entrega Firebase. La auditoría del 1/11 (Anexo H) identifica el alcance y los artefactos. Para declarar terminada App Validation faltan aceptación con participantes, nueva entrega con las correcciones y video. App Distribution puede usarse sin cargo en Spark; no se activa Test Lab ni facturación. [Documentación Firebase](https://firebase.google.com/docs/app-distribution/android/distribute-cli), [planes](https://firebase.google.com/docs/projects/billing/firebase-pricing-plans).
 
 ## 7.3. Continuous deployment
 
@@ -9338,7 +9357,7 @@ Las alertas nativas de Render cubren fallos de build/deploy y servicio unhealthy
 | Verificación | `/release.json` devolvió los SHA del candidato y readiness respondió `UP`; la promoción a staging partió de ese servicio sano. |
 | Responsable | Titular del repositorio, con revisión asistida. |
 
-El incidente afectó solo a staging, sin usuarios, y se recuperó en dos minutos; por eso no se repitió con un fallo provocado. No hay reglas custom automáticas de SLO, latencia o errores de aplicación en este corte. Si se amplía ese alcance, incorporar telemetría push y verificar sus reglas; no mantener el servicio despierto con sondas externas.
+El incidente afectó solo a staging, sin usuarios, y se recuperó en dos minutos; por eso no se repitió con un fallo provocado. No hay reglas personalizadas automáticas de SLO, latencia o errores de aplicación en este corte. Si se amplía ese alcance, incorporar telemetría push y verificar sus reglas; no mantener el servicio despierto con sondas externas.
 
 ### 7.4.4. Notification Pipeline Components
 
@@ -9500,13 +9519,13 @@ Con una pérdida hipotética del 20 %:
 reclutamiento por grupo = techo(170 / 0,80) = 213; 426 en total.
 ```
 
-Estos valores son supuestos de diseño, no una línea base medida, reclutamiento disponible ni compromiso del equipo. α controla el error Tipo I del contraste previsto; la potencia limita el error Tipo II bajo el efecto supuesto. El MDE expresa una diferencia absoluta valiosa, no un aumento relativo del 15 %. La unidad de cálculo es una persona independiente con un caso, no sesiones, clics ni los dos lados de un acuerdo.
+Estos valores son supuestos de diseño, no una línea base medida, reclutamiento disponible ni compromiso del equipo. α controla el error tipo I del contraste previsto; la potencia limita el error tipo II bajo el efecto supuesto. El MDE expresa una diferencia absoluta valiosa, no un aumento relativo del 15 %. La unidad de cálculo es una persona independiente con un caso, no sesiones, clics ni los dos lados de un acuerdo.
 
 La decisión propuesta es comenzar con el piloto y la verificación de datos. Antes de un A/B, medir una línea base comparable, acordar MDE y pérdidas, recalcular n y comprobar que el reclutamiento sea viable. Fijar métrica principal, regla de parada y análisis antes de recoger resultados, sin detener por un p-valor favorable. Si se contrastan varias hipótesis como una familia, predefinir el ajuste por multiplicidad y recalcular la escala; el ejemplo de α=0,05 no autoriza cuatro contrastes confirmatorios sin ajuste. Si la muestra no es viable, mantener el estudio como exploratorio y reportar esa limitación.
 
 ### 8.2.6. Methods Selection
 
-La cosa más simple y útil para Q01 es la observación moderada y la explicación de la persona, no una prueba A/B. Para Q02–Q05 el piloto examinará comprensión y viabilidad de las tareas; después, una comparación aleatorizada solo se justifica si existen variantes verificadas, consentimiento, instrumentación y escala suficiente. Las entrevistas pueden explicar dudas; los eventos describen acciones; ninguna de ambas fuentes aislada demuestra causalidad.
+La cosa más simple y útil para Q01 es la observación moderada y la explicación de la persona, no una prueba A/B. Para Q02–Q05 el piloto examinará comprensión y viabilidad de las tareas; después, una comparación aleatorizada solo se justifica si existen variantes verificadas, consentimiento, instrumentación y escala suficiente. Las entrevistas pueden explicar dudas; los eventos describen acciones; ninguna de las dos fuentes por sí sola demuestra causalidad.
 
 Se conservarán resultados por condición y cliente, los numeradores/denominadores, las pérdidas y la incertidumbre apropiada al método finalmente elegido. No se mezclarán resultados sintéticos, sesiones del equipo, pruebas automatizadas y comportamiento de participantes. Un aprendizaje negativo puede llevar a mantener 0.8.0; implementar una variante no es el resultado obligatorio de una tarjeta.
 
@@ -9548,9 +9567,9 @@ Dónde se emite cada evento en el corte 0.13.0:
 
 La asignación de EX02 toma el primer byte de SHA-256(experimento + clave seudónima): si es par, la condición es A; si es impar, B. La calcula la API y la entrega en `GET /api/me/analytics`, así que es la misma en web y Android y no cambia entre sesiones. Al retirarse se borra la clave; un consentimiento posterior crea otra, sin enlace con la anterior. Al cerrar la cuenta se borra el consentimiento.
 
-M05 y G01 se recogen en fichas restringidas, no como grabación automática del contenido del usuario. El export analítico permitirá códigos de tarea/caso sintéticos y categorías de error, sin correo, nombre, teléfono, OTP, cookie, token, IP, URL completa, texto de búsqueda/chat ni imagen. Las referencias internas necesarias para deduplicar no se publicarán y se mantendrán separadas del export. Los reintentos conservarán el identificador del evento y una restricción de unicidad por transición impedirá duplicar un hecho de negocio.
+M05 y G01 se recogen en fichas restringidas, no como grabación automática del contenido del usuario. La exportación analítica permitirá códigos de tarea/caso sintéticos y categorías de error, sin correo, nombre, teléfono, OTP, cookie, token, IP, URL completa, texto de búsqueda/chat ni imagen. Las referencias internas necesarias para deduplicar no se publicarán y se mantendrán separadas de la exportación. Los reintentos conservarán el identificador del evento y una restricción de unicidad por transición impedirá duplicar un hecho de negocio.
 
-Antes de usar estos datos se comprobarán ausencia de eventos previos al consentimiento, asignación única, marcas temporales ordenadas, cobertura de ambos clientes y ausencia de campos privados. Mensajes, aceptación y cierre se reconciliarán con los estados sintéticos canónicos, sin sumar los eventos de frontend y backend como dos resultados. Un evento perdido se marca como cobertura incompleta; no como abandono ni resultado cero. Se propone acceso solo al equipo encargado y borrado de datos analíticos del piloto a los 30 días de cerrar su análisis; plazo, custodio y retirada deberán acordarse con los participantes antes de recoger datos. Los videos del curso conservan su consentimiento y acceso por separado.
+Antes de usar estos datos se comprobarán ausencia de eventos previos al consentimiento, asignación única, marcas temporales ordenadas, cobertura de ambos clientes y ausencia de campos privados. Mensajes, aceptación y cierre se reconciliarán con los estados sintéticos canónicos, sin sumar los eventos de frontend y backend como dos resultados. Un evento perdido se marca como cobertura incompleta, no como abandono ni resultado cero. Se propone acceso solo al equipo encargado y borrado de datos analíticos del piloto a los 30 días de cerrar su análisis; plazo, custodio y retirada deberán acordarse con los participantes antes de recoger datos. Los videos del curso conservan su consentimiento y acceso por separado.
 
 ## 8.3. Experimentation
 
@@ -9563,7 +9582,7 @@ Las historias continúan la numeración anterior (US50 y TS06) y no reemplazan l
 | ID | Tipo y tarjeta | Historia propuesta | Criterios de aceptación verificables | Evidencia actual |
 |---|---|---|---|---|
 | US51 | Consentimiento — transversal | Como estudiante invitado a una prueba, quiero conocer qué acciones se medirán y decidir participar, para conservar control sobre mis datos. | Sin consentimiento no se emiten eventos analíticos; rechazar conserva las funciones del producto; la explicación indica propósito, campos, plazo acordado y limitación seudónima. | Implementada en la versión 0.13.0 de staging. |
-| US52 | Retirada — transversal | Como participante, quiero retirar mi participación, para detener la medición sin perder mi cuenta. | Retirar impide eventos nuevos y inicia el procedimiento acordado de borrado; el alcance, las conversaciones ajenas y los datos ya retenidos se informan sin ambigüedad. | Implementada en la versión 0.13.0 de staging. |
+| US52 | Retirada — transversal | Como participante, quiero retirar mi participación, para detener la medición sin perder mi cuenta. | Retirar impide eventos nuevos e inicia el procedimiento acordado de borrado; el alcance, las conversaciones ajenas y los datos ya retenidos se informan sin ambigüedad. | Implementada en la versión 0.13.0 de staging. |
 | US53 | Experimento — Q02/EX02 | Como comprador que explora un aviso, quiero reconocer cómo iniciar la coordinación en UPC-X, para entender dónde continúa la conversación. | Control y variante tienen el mismo destino y permisos; la variante solo modifica el texto o ubicación señalada y no abre canales externos. La comparación se limita a EX02. | Condición B integrada en staging; el piloto todavía no ha producido resultados. |
 | TS07 | Instrumentación — transversal | Como equipo, queremos validar un esquema mínimo de eventos, para medir sin registrar contenido privado. | Solo se aceptan eventos y campos versionados; el servidor rechaza campos prohibidos y bloquea eventos antes del consentimiento. Los reintentos usan el mismo identificador y se verifican con datos sintéticos. | Esquema implementado y probado en staging. |
 | TS08 | Asignación — EX02–EX05 | Como equipo, queremos una asignación estable por participante y experimento, para evitar cruces entre condiciones. | La asignación persiste en web y Android sin depender del resultado; una retirada termina la exposición y permite volver a medir solo con consentimiento nuevo. | Implementada para EX02; la exclusión global se habilitará al incorporar otro experimento. |
@@ -9619,6 +9638,28 @@ El backlog se gestiona en el tablero público del equipo: [https://trello.com/b/
 <p align="center">
   <img src="img/img-evidence/cap8-trello-product-backlog-to-be.png" alt="Listas Product Backlog, In Progress, Sprint 4 y Sprint 5 del tablero UPC-X en Trello" width="100%">
 </p>
+
+El To-Be Impact Map parte del mismo objetivo de negocio de [3.4](#34-impact-mapping), 200 estudiantes activos y 50 intercambios en el primer mes, y lo baja a lo que cada actor tiene que hacer distinto para que las hipótesis H01 a H04 se cumplan. Cada impacto sale de una pregunta y una tarjeta de 8.1, y cada historia del backlog anterior cuelga de un solo impacto, así se ve qué métrica de 8.2.2 debería moverse cuando esa historia se valide con participantes.
+
+<p align="center">
+  <b>To-Be Impact Map de UPC-X</b>
+</p>
+
+<p align="center">
+  <img src="img/impact/impact-map-to-be.png" alt="To-Be Impact Map de UPC-X: objetivo, actores, impactos, entregables e historias US51 a US57 y TS07 a TS09" width="100%">
+</p>
+
+| Objetivo | Actor | Impacto | Entregable | Historia | Métrica |
+|---|---|---|---|---|---|
+| 200 estudiantes activos y 50 intercambios en el primer mes | Estudiante comprador | Inicia la coordinación en UPC-X desde el aviso en lugar de pasar a WhatsApp (Q02, EX02, H01) | Variante B del contacto interno | US53 | M01 |
+| 200 estudiantes activos y 50 intercambios en el primer mes | Estudiante comprador | Contacta al vendedor en lugar de abandonar el primer detalle que visita (Q03, EX03, H02) | Calificación, reseñas y ventas del vendedor en cada aviso | US54 | M04 |
+| 200 estudiantes activos y 50 intercambios en el primer mes | Estudiante comprador | Acredita el pago y confirma la entrega en el chat sin confundir la constancia con un pago certificado (Q01, Q04, EX01, EX04, H03) | Fotos, notas de voz y pago acreditado conectado al cierre del trato | US56 | M03, M05 y M06 |
+| 200 estudiantes activos y 50 intercambios en el primer mes | Estudiante vendedor | Mantiene la conversación en UPC-X en vez de compartir su celular (Q02, EX02, H01) | Aviso no bloqueante al escribir un número de celular | US57 | M01 |
+| 200 estudiantes activos y 50 intercambios en el primer mes | Estudiante vendedor | Acuerda el trato con el precio y fija lugar y hora solo si los necesita (Q05, EX05, H04) | Trato con lugar y hora opcionales y vigencia de siete días | US55 | M02 |
+| 200 estudiantes activos y 50 intercambios en el primer mes | Equipo de producto | Mide el comportamiento solo con consentimiento y sin contenido privado (todas las tarjetas) | Consentimiento y retirada en web y Android | US51 y US52 | G01 |
+| 200 estudiantes activos y 50 intercambios en el primer mes | Equipo de producto | Mide el comportamiento solo con consentimiento y sin contenido privado (todas las tarjetas) | Esquema mínimo de eventos validado en la API | TS07 | G01 |
+| 200 estudiantes activos y 50 intercambios en el primer mes | Equipo de producto | Compara las condiciones A y B con denominadores auditables (H01 a H04) | Asignación estable por participante en web y Android | TS08 | M01 a M06 |
+| 200 estudiantes activos y 50 intercambios en el primer mes | Equipo de producto | Compara las condiciones A y B con denominadores auditables (H01 a H04) | Dashboard de cohortes | TS09 | M01 a M06, G01 y G02 |
 
 ### 8.3.3. Pipeline-supported, Experiment-Driven To-Be Software Platform Lifecycle
 
@@ -9684,7 +9725,7 @@ El pull request [#36](https://github.com/UPC-X/upcx-mobile/pull/36) completó el
 | **Prepared By** | — |
 | **Attendees** | — |
 | **Sprint N°5 Review Summary** | El Sprint 4 integró en `develop` la reputación en cada aviso, el trato con solo el precio, las fotos y notas de voz del chat y el aviso ante un celular (US54 a US57). |
-| **Sprint N°5 Retrospective Summary** | El trato sin lugar ni hora obligó a ajustar las pruebas end to end de la web y la fecha del historial en Android. |
+| **Sprint N°5 Retrospective Summary** | El trato sin lugar ni hora obligó a ajustar las pruebas end-to-end de la web y la fecha del historial en Android. |
 | **Sprint Goal** | **Our focus is on running EX02 with consent in staging. We believe it lets the team measure the contact variant without recording private content. This will be confirmed when events from consenting participants arrive with their assigned condition.** |
 | **Sprint N°5 Velocity** | 15 |
 | **Sum of Story Points** | 15 |
@@ -9717,9 +9758,9 @@ El Sprint 5 implementa los ítems 5 a 9 del backlog de 8.3.2 y avanza el 10, del
 | US51 | Participar en la medición con consentimiento | T101 | Promoción a main | Publicar 0.13.0 y corregir los textos de la medición en el build de producción (upcx-api #59, upcx-web #45 a #49, upcx-mobile #43). | 6 | Luis Espinoza | Done |
 | TS09 | Cohortes y métricas | T102 | Dashboard de métricas | Armar el tablero de M01 a M04, M06 y G02 en PostHog; el cálculo por cohorte queda abierto. | 4 | Luis Espinoza | In-Process |
 
-Cada cambio siguió el flujo feature → `develop` por PR con CI en verde, y luego `develop` → `main`. La candidata integró los tres SHA de `main` y el despliegue a staging se hizo con `deploy.yml`.
+Cada cambio siguió el flujo feature → `develop` por PR con CI en verde, y luego `develop` → `main`. El candidato integró los tres SHA de `main` y el despliegue a staging se hizo con `deploy.yml`.
 
-El tablero del equipo registra ambos sprints como listas propias, a continuación de los Sprint 1 a 3: [https://trello.com/b/BRl5BkKh](https://trello.com/b/BRl5BkKh).
+El tablero del equipo registra ambos sprints como listas propias, a continuación de los sprints 1 a 3: [https://trello.com/b/BRl5BkKh](https://trello.com/b/BRl5BkKh).
 
 <p align="center">
   <b>Sprint 4 y Sprint 5 en el tablero del equipo</b>
@@ -9776,7 +9817,7 @@ Las capturas siguientes son de la web de `develop` contra la API 0.13.0 en un en
   <img src="img/img-evidence/cap8-web-trato-precio.png" alt="Detalle del trato con precio y campus, sin lugar ni hora" width="100%">
 </p>
 
-La aplicación web incorpora la medición en [PR #44](https://github.com/UPC-X/upcx-web/pull/44). La prueba en staging encontró que la sección del perfil no se mostraba con el build de producción: sus textos no pasaban por la precompilación de vue-i18n. Se corrigió en [PR #48](https://github.com/UPC-X/upcx-web/pull/48), con una E2E que falla sin el arreglo. [PR #46](https://github.com/UPC-X/upcx-web/pull/46) ajustó las E2E con sesión simulada para la candidata integrada.
+La aplicación web incorpora la medición en [PR #44](https://github.com/UPC-X/upcx-web/pull/44). La prueba en staging encontró que la sección del perfil no se mostraba con el build de producción: sus textos no pasaban por la precompilación de vue-i18n. Se corrigió en [PR #48](https://github.com/UPC-X/upcx-web/pull/48), con una E2E que falla sin el arreglo. [PR #46](https://github.com/UPC-X/upcx-web/pull/46) ajustó las E2E con sesión simulada para el candidato integrado.
 
 - **US51 y US52:** el perfil tiene en Preferencias la sección «Mejorar UPC-X con tu uso». Explica qué se registra y qué no, y permite participar o dejar de participar. Rechazar o retirarse no cambia nada más de la cuenta.
 - **TS07:** `analyticsService` solo encola eventos si hay consentimiento. Los envía a la API en lotes de hasta 20 cada 5 s y, al ocultar la página, con `keepalive`. Un lote que falla se reintenta con los mismos identificadores. El catálogo informa `search_completed` sin el texto buscado; el detalle de un aviso ajeno informa la visita, el tiempo activo (pausado cuando la pestaña se oculta), el guardado y si terminó en contacto.
@@ -9994,7 +10035,7 @@ En la minirretrospectiva quedó un aprendizaje: las fichas de tareas debían lle
 
 #### Conclusión y decisión
 
-Q01 queda respondida en parte: un comprador entendió la constancia como una declaración y cerró el trato con ambas confirmaciones, y una vendedora no supo si el pago estaba confirmado. Como la pregunta es exploratoria, no se calcula nivel de significación ni p-value.
+Q01 queda respondida en parte: un comprador entendió la constancia como una declaración y cerró el trato con ambas confirmaciones, y una vendedora no supo si el pago estaba confirmado. Como la pregunta es exploratoria, no se calcula nivel de significación ni p-valor.
 
 El rediseño integrado en `develop` el 16 y 17 de noviembre cambió las tres zonas donde aparecieron dudas: el pago se acredita con una foto en el chat, el lugar y la hora son opcionales y la reputación del vendedor se ve en cada aviso de la app móvil. Las sesiones no prueban que esos cambios resuelvan las dudas. Por eso se decide repetir EX01 sobre la versión rediseñada, ahora con la ficha y las cuatro preguntas de comprensión, antes de medir cualquier variante. Además, EX03, EX04 y EX05 pierden su condición de control, porque la reputación ya está en cada aviso, la pantalla de comprobantes ya no existe y el selector de encuentro es opcional. Sus preguntas se reformulan en 8.4.2.
 
@@ -10061,29 +10102,68 @@ La revisión de los datos ocurre en dos puntos: poco después de empezar, para c
 
 ### 8.6.2. Resumen usando Gees FrameWork
 
-La matriz mira el sistema desde cuatro lentes, global, económica, ambiental y social, y describe UPC-X tal como está desplegado en el corte 0.13.0; lo que todavía no se cumple figura como brecha y no como logro.
+La matriz mira el sistema desde cuatro lentes (global, económica, ambiental y social) y describe UPC-X tal como está desplegado en el corte 0.13.0; lo que todavía no se cumple figura como brecha y no como logro.
 
 | Lente GEES | Indicador o criterio clave | Hallazgo y estado del sistema | Estándar de referencia |
 |---|---|---|---|
 | Global | Soberanía de los datos, interoperabilidad y dependencia de proveedores. | Los datos se alojan en Estados Unidos: PostgreSQL en Neon y la API en Render, ambos en Ohio, y PostHog en su región US. Las imágenes están en Cloudflare R2 y el correo sale por Resend. Para la API, la cookie web y el token móvil usan HTTPS. El contrato OpenAPI 0.13.0 y la colección Bruno documentan las 64 operaciones. La interfaz está en español e inglés. **Brecha:** la transferencia de datos fuera del Perú todavía no se informa en los términos con el detalle que exige la ley. | Ley N.º 29733 de Protección de Datos Personales (Perú); ISO/IEC 27001 e ISO/IEC 27701; OpenAPI 3. |
-| Economic | Costo de operación, eficiencia y sostenibilidad del piloto. | Todo el piloto funciona en planes gratuitos: Render Free, Neon, R2, Resend, Firebase App Distribution y PostHog. No hay pagos ni costo mensual fijo. El precio es el arranque en frío de Render Free; la app avisa mientras despierta el servidor y reintenta las lecturas. UPC-X no cobra comisión ni intermedia el pago entre estudiantes. **Brecha:** con más tráfico se necesitará un plan pagado, y no se ha calculado ese umbral. | ISO/IEC 25010 (eficiencia de desempeño); costo total de propiedad (TCO). |
-| Environmental | Consumo de cómputo, transferencia de datos y huella digital. | Los servicios gratuitos se suspenden sin tráfico, así que no queda un servidor encendido sin uso. Las fotos se reducen y comprimen en el dispositivo antes de subirse. La ruta de acceso web tiene un presupuesto de 90 KiB comprimidos que el CI comprueba (hoy 60,4 KiB). La entrega en las sedes evita envíos a domicilio y la reutilización entre estudiantes alarga la vida útil de los objetos. **Brecha:** no se mide la energía ni las emisiones de los proveedores. | ISO 14001; GHG Protocol (alcance 3, servicios en la nube); Sustainable Web Design. |
-| Social | Accesibilidad, protección de quien usa la plataforma y equidad. | Solo entran estudiantes con correo institucional. El chat no expone el número de teléfono, hay bloqueo y reporte, y el comprobante de pago es privado y solo lo ven las dos partes. La medición necesita consentimiento explícito (US51), se puede retirar sin perder la cuenta (US52) y no registra texto, fotos, correo, nombre ni teléfono. El color principal sobre blanco alcanza un contraste de 7,5:1. **Brecha:** faltan la revisión con TalkBack y corregir en la web los hallazgos de la auditoría de SANUVI (6.4.2). | WCAG 2.2; ISO 26000; ODS 4 y 12 de la ONU. |
+| Economic | Costo de operación, eficiencia y sostenibilidad del piloto. | Todo el piloto funciona en planes gratuitos: Render Free, Neon, R2, Resend, Firebase App Distribution y PostHog. No hay pagos ni costo mensual fijo. El precio es el arranque en frío de Render Free; la app avisa mientras despierta el servidor y reintenta las lecturas. UPC-X no cobra comisión ni intermedia el pago entre estudiantes. Con 200 usuarios activos y 20 visitas al mes por usuario, el primer límite que se supera es el cómputo de Neon (100 CU-hora al mes): si la base pasa despierta de 7:00 a 23:00 consume unas 120 CU-hora, y el plan Launch costaría unos 13 USD al mes. Quitar el arranque en frío de Render suma 7 USD al mes. Resend, R2, PostHog y la salida de Render aguantan varias veces ese volumen (tabla de Mediciones de impacto). **Brecha:** el piloto todavía no tiene presupuesto para ese paso. | ISO/IEC 25010 (eficiencia de desempeño); costo total de propiedad (TCO). |
+| Environmental | Consumo de cómputo, transferencia de datos y huella digital. | Los servicios gratuitos se suspenden sin tráfico, así que no queda un servidor encendido sin uso. Las fotos se reducen y comprimen en el dispositivo antes de subirse. La ruta de acceso web tiene un presupuesto de 90 KiB comprimidos que el CI comprueba (hoy 60,4 KiB). La entrega en las sedes evita envíos a domicilio y la reutilización entre estudiantes alarga la vida útil de los objetos. Con Lighthouse y el modelo Sustainable Web Design v4, la página de inicio de sesión transfiere 155 KiB y emite unos 0,024 g de CO2e por visita; una sesión con fotos de avisos, unos 0,18 g. Para 200 usuarios con 20 visitas al mes son entre 1,1 y 8,6 kg de CO2e al año. **Brecha:** es una estimación por bytes transferidos con la intensidad eléctrica global, no la energía que reportan Render, Neon o Cloudflare. | ISO 14001; GHG Protocol (alcance 3, servicios en la nube); Sustainable Web Design. |
+| Social | Accesibilidad, protección de quien usa la plataforma y equidad. | Solo entran estudiantes con correo institucional. El chat no expone el número de teléfono, hay bloqueo y reporte, y el comprobante de pago es privado y solo lo ven las dos partes. La medición necesita consentimiento explícito (US51), se puede retirar sin perder la cuenta (US52) y no registra texto, fotos, correo, nombre ni teléfono. El color principal sobre blanco alcanza un contraste de 7,5:1 (AAA) y Lighthouse da 100 en accesibilidad a la web y 98 a la landing. **Brecha:** faltan la revisión con TalkBack, corregir en la web los hallazgos de la auditoría de SANUVI (6.4.2), el nombre accesible del enlace de marca y del botón de idioma, que no coincide con su texto visible, y el orden de encabezados del pie de la landing. | WCAG 2.2; ISO 26000; ODS 4 y 12 de la ONU. |
 
+
+#### Mediciones de impacto
+
+Las cifras de la matriz salen de mediciones hechas el 28 de noviembre de 2026 sobre la landing (https://upc-x.github.io/Landing-Page/) y la web de staging (https://upcx-staging.onrender.com/, página de inicio de sesión), con Lighthouse 12.8.2 en modo escritorio y móvil.
+
+| Sitio | Modo | Performance | Accessibility | Best Practices | SEO |
+|---|---|---|---|---|---|
+| Landing | Escritorio | 100 | 98 | 100 | 100 |
+| Landing | Móvil | 95 | 98 | 100 | 100 |
+| Web | Escritorio | 100 | 100 | 96 | 60 |
+| Web | Móvil | 99 | 100 | 96 | 60 |
+
+<p align="center"><img src="img/img-evidence/cap8-lighthouse-web-mobile.png" alt="Resultado de Lighthouse en móvil para la web de staging" width="700"></p>
+
+El SEO de 60 en la web se debe a que staging tiene `noindex` a propósito, y el 96 de Best Practices al 401 de `/api/auth/me` cuando no hay sesión. En accesibilidad, la landing pierde puntos por el orden de encabezados del pie, y en la web el enlace de marca y el botón de idioma tienen un nombre accesible distinto de su texto visible (WCAG 2.5.3). El color principal `#a6192e` tiene un contraste de 7,5:1 sobre blanco (AAA) y de 6,9:1 sobre el fondo de la página (AA).
+
+La huella se calculó con el modelo Sustainable Web Design v4 (CO2.js 0.16.9), con la intensidad eléctrica global de 494 g de CO2e por kWh, sin hosting verde y contando cada visita como primera visita.
+
+| Página | Bytes transferidos | CO2e por visita |
+|---|---|---|
+| Landing, escritorio | 369,6 KiB | 0,056 g |
+| Landing, móvil | 236,6 KiB | 0,036 g |
+| Web, inicio de sesión (móvil) | 155,2 KiB | 0,024 g |
+| Sesión con fotos de avisos (estimada) | 1 185 KiB | 0,180 g |
+
+Para el objetivo de 200 usuarios activos se supone 20 visitas al mes por usuario, es decir 4 000 visitas al mes. Eso da entre 94 g y 719 g de CO2e al mes, de 1,1 a 8,6 kg al año. La sesión estimada suma 12 miniaturas de 40 KiB y 2 fotos completas de 250 KiB a la carga medida.
+
+Con ese mismo volumen se revisaron los límites gratuitos de cada proveedor en sus páginas de precios.
+
+| Servicio | Límite gratuito | Uso con 200 usuarios | Se supera con | Primer costo |
+|---|---|---|---|---|
+| Render | 750 h de instancia y 5 GB de salida al mes; se duerme tras 15 min | Hasta 744 h y 1 GB | Unos 1 000 usuarios (salida) o un segundo servicio siempre despierto | 7 USD/mes por servicio |
+| Neon | 100 CU-hora, 1 GB y 5 GB de salida al mes | Unas 120 CU-hora si está despierta de 7:00 a 23:00 | Más de 13 h diarias despierta | Unos 13 USD/mes (0,106 USD por CU-hora) |
+| Cloudflare R2 | 10 GB, 1 millón de escrituras y 10 millones de lecturas al mes | 0,18 GB nuevos y 56 000 lecturas al mes | Unos 11 000 avisos guardados | 0,015 USD por GB-mes |
+| Resend | 3 000 correos al mes y 100 al día | Unos 300 en el arranque | Más de 65 altas en un día | 20 USD/mes |
+| PostHog | 1 millón de eventos al mes | Hasta 40 000 eventos | Unos 5 000 usuarios | 0,00005 USD por evento |
+| Firebase App Distribution | Sin costo; 500 testers por proyecto y 200 por grupo | 200 testers | Más de 500 testers | Publicar en Google Play |
+
+Con 200 usuarios el primer límite que se rompe es el cómputo de Neon, y el piloto pasaría de 0 a unos 13 USD al mes. Si además se quita el arranque en frío de Render, el costo sube a unos 20 USD al mes. Los tamaños de foto y los eventos por visita son supuestos del equipo, y las emisiones son una estimación por bytes, no la energía que reportan los proveedores.
 
 <div class="page"></div>
 
 # Matriz de Evaluación Ética y de Impacto
 
-La matriz recorre las dimensiones en que UPC-X puede afectar a las personas y deja las acciones de diseño que ya están en el producto o que el equipo adopta. Las magnitudes son estimaciones cualitativas del equipo a partir de las entrevistas y las auditorías de los capítulos II y VI; no son mediciones.
+La matriz recorre las dimensiones en que UPC-X puede afectar a las personas y deja las acciones de diseño que ya están en el producto o que el equipo adopta. Las magnitudes son estimaciones cualitativas del equipo a partir de las entrevistas y las auditorías de los capítulos II y VI, salvo en accesibilidad, economía y ambiente, donde se apoyan en las mediciones de 8.6.2.
 
 | Dimensión | Riesgos e impactos | A quién afecta y con qué magnitud | Mitigación y acciones de diseño |
 |---|---|---|---|
 | 1. Salud pública y seguridad | Negativo: el encuentro presencial entre desconocidos puede terminar en robo, acoso o una cita incumplida. Positivo: encontrarse en el campus es más seguro que en un punto lejano. | Estudiantes compradores y vendedores. Magnitud alta si ocurre, con probabilidad baja por el filtro institucional. | Solo entra quien verifica su correo `@upc.edu.pe`. Los puntos sugeridos son del campus del aviso y se aclara que no son puntos oficiales de la universidad. Hay reporte de avisos y soporte para estudiantes con sesión. |
-| 2. Inclusión y accesibilidad | Negativo: usuarios con baja visión o con teléfonos modestos pueden quedar fuera. Positivo: la interfaz existe en español y en inglés. | Estudiantes con discapacidad visual o con equipos de gama baja. Magnitud media. | Se probó la ampliación del texto al 200 % en Android y se corrigieron las opciones recortadas. La revisión con TalkBack sigue abierta como brecha del producto. |
+| 2. Inclusión y accesibilidad | Negativo: usuarios con baja visión o con teléfonos modestos pueden quedar fuera. Positivo: la interfaz existe en español y en inglés. | Estudiantes con discapacidad visual o con equipos de gama baja. Magnitud media. | Se probó la ampliación del texto al 200 % en Android y se corrigieron las opciones recortadas. Lighthouse da 100 en accesibilidad a la web y 98 a la landing, y el color principal tiene un contraste de 7,5:1 sobre blanco. La revisión con TalkBack sigue abierta como brecha del producto. |
 | 3. Impacto social y cultural | Positivo: reduce el costo de conseguir material de estudio y fortalece la confianza dentro de la comunidad. Negativo: la reputación visible puede castigar a quien empieza. | Comunidad estudiantil de la UPC. Magnitud media. | La reputación solo muestra datos reales, sin ratings inventados. La reseña se habilita únicamente tras el cierre bilateral, de modo que no se califica a quien no completó un intercambio. |
-| 4. Impacto económico | Positivo: el estudiante compra y vende sin intermediarios. Negativo: un fraude con la constancia causa una pérdida directa y la plataforma no certifica el pago. | Estudiantes con poco presupuesto. Magnitud media por operación. | La interfaz declara que una constancia no es un pago certificado y separa recepción de dinero. Q04b evaluará que esa explicación se entienda sin inducir a subir más imágenes. |
-| 5. Impacto ambiental (antrópico) | Positivo: reutilizar objetos alarga su vida útil. Negativo: la infraestructura en la nube y las fotos consumen energía. | Medio ambiente, de forma indirecta. Magnitud baja y no medida. | Las fotos se reducen y comprimen en el dispositivo antes de subirse y se guardan en almacenamiento de objetos. El equipo no ha medido la huella de la reutilización ni la de la infraestructura. |
+| 4. Impacto económico | Positivo: el estudiante compra y vende sin intermediarios. Negativo: un fraude con la constancia causa una pérdida directa y la plataforma no certifica el pago. | Estudiantes con poco presupuesto. Magnitud media por operación. | La interfaz declara que una constancia no es un pago certificado y separa recepción de dinero. Q04b evaluará que esa explicación se entienda sin inducir a subir más imágenes. Para el equipo, el piloto cuesta 0 USD al mes y pasaría a unos 13 USD al mes con 200 usuarios activos, cuando se supera el cómputo gratuito de Neon. |
+| 5. Impacto ambiental (antrópico) | Positivo: reutilizar objetos alarga su vida útil. Negativo: la infraestructura en la nube y las fotos consumen energía. | Medio ambiente, de forma indirecta. Magnitud baja: entre 1,1 y 8,6 kg de CO2e al año para 200 usuarios activos. | Las fotos se reducen y comprimen en el dispositivo antes de subirse y se guardan en almacenamiento de objetos. La huella de la transferencia de datos se estimó con el modelo Sustainable Web Design v4 (8.6.2). La huella de la reutilización de objetos no se ha estimado. |
 | 6. Enfoque global | Negativo: el producto debe cumplir la normativa peruana de datos personales y depende de los correos institucionales de la universidad. | Equipo y usuarios. Magnitud media. | Términos, política de privacidad y normas de la comunidad se publican y se aceptan al registrarse. La verificación institucional no se debilita para facilitar el acceso. Los datos de la medición y de la infraestructura se alojan en Estados Unidos, y la transferencia fuera del Perú todavía no se informa en los términos con el detalle que exige la ley. |
 | 7. Revelación de peligros y responsabilidad | Negativo: la constancia de pago puede mostrar datos bancarios, y un número de cobro escrito en el chat queda a la vista de la otra parte. La analítica de los experimentos podría guardar datos privados o medir a alguien sin que lo sepa. | Quien sube la constancia o cobra, y quienes participan en los experimentos. Magnitud alta para la persona afectada. | La constancia solo la ven las dos partes del acuerdo. El chat avisa cuando alguien escribe un número de celular y ya no tiene botón para compartir el número de cobro. La medición exige consentimiento previo, se puede retirar sin perder la cuenta y no registra imágenes, textos del chat ni búsquedas. Antes de exponer a alguien, cada cambio se prueba en staging con datos sintéticos, y una sola infracción de G01 detiene el experimento. Los datos del piloto se borran a los 30 días de cerrar su análisis (8.2.8). Las brechas abiertas, como la transferencia de datos fuera del Perú sin detalle en los términos y la revisión con TalkBack, se declaran en este informe y en el GEES de 8.6.2. Se siguen la Ley N.° 29733 y los códigos de ética de ACM e IEEE Computer Society. |
 
@@ -10096,9 +10176,9 @@ La matriz recorre las dimensiones en que UPC-X puede afectar a las personas y de
 
 El análisis competitivo del Capítulo II mostró que existen plataformas orientadas a comunidades universitarias (UniPedidos, Appetite y E-UPSJB), pero ninguna de ellas atiende de forma específica a la comunidad UPC ni junta en un mismo flujo la verificación institucional, la coordinación dentro del campus y la reputación acumulada del vendedor. UPC-X apunta justamente a ese espacio.
 
-El trabajo de Needfinding permitió construir dos arquetipos con recorridos y motivaciones distintas: la estudiante vendedora, cuya reputación no persiste entre ciclos y que asume el costo de los encuentros incumplidos, y el estudiante comprador, cuya decisión se detiene ante la imposibilidad de verificar con quién está tratando. Al comparar los dos Empathy Maps se ve que a ambos les falta lo mismo, saber con quién están tratando. Por eso la identidad verificada y la reputación visible sirven al vendedor y al comprador a la vez, y tiene sentido un marketplace de dos lados.
+El trabajo de Needfinding permitió construir dos arquetipos con recorridos y motivaciones distintos: la estudiante vendedora, cuya reputación no persiste entre ciclos y que asume el costo de los encuentros incumplidos, y el estudiante comprador, cuya decisión se detiene ante la imposibilidad de verificar con quién está tratando. Al comparar los dos Empathy Maps se ve que a ambos les falta lo mismo: saber con quién están tratando. Por eso la identidad verificada y la reputación visible sirven al vendedor y al comprador a la vez, y tiene sentido un marketplace de dos lados.
 
-La comparación entre los Scenario Maps del estado actual y del estado propuesto concentra el valor de la solución en tres puntos: la verificación institucional como condición de entrada, la coordinación dentro de un único hilo ligado al aviso, y el registro de la evidencia de pago en el momento de la entrega. Las fases en las que hoy les va peor son la espera de un contacto, en el caso del vendedor, y la evaluación del vendedor, en el caso del comprador, y ahí es donde entra el producto.
+La comparación entre los Scenario Maps del estado actual y del estado propuesto concentra el valor de la solución en tres puntos: la verificación institucional como condición de entrada, la coordinación dentro de un único hilo ligado al aviso y el registro de la evidencia de pago en el momento de la entrega. Las fases en las que hoy les va peor son la espera de un contacto, en el caso del vendedor, y la evaluación del vendedor, en el caso del comprador, y ahí es donde entra el producto.
 
 El Impact Map estableció la trazabilidad entre el objetivo de negocio y el alcance funcional: cada entregable se vincula con historias de usuario concretas del Product Backlog, y así cada parte del alcance tiene un resultado de negocio detrás.
 
@@ -10124,13 +10204,13 @@ Las entrevistas de validación del 11 al 13 de noviembre cambiaron el producto a
 
 La versión 0.13.0 deja lista la medición de EX02 con consentimiento: la persona decide si participa, puede retirarse sin perder la cuenta, la variante se asigna de forma estable y la API solo acepta los eventos del esquema permitido. Está en `main` y en staging, y PostHog recibe los eventos sin la IP. Ningún participante ha pasado todavía por EX02, así que H01 a H04 siguen sin aceptarse ni rechazarse.
 
-La matriz GEES y la matriz de evaluación ética y de impacto dejaron escritas las brechas que siguen abiertas: la transferencia de datos fuera del Perú todavía no se detalla en los términos, falta la revisión con TalkBack, no se ha medido la huella ambiental y no se ha calculado cuándo haría falta salir de los planes gratuitos.
+La matriz GEES y la matriz de evaluación ética y de impacto dejaron escritas las brechas que siguen abiertas: la transferencia de datos fuera del Perú todavía no se detalla en los términos y falta la revisión con TalkBack. La huella estimada es de 1,1 a 8,6 kg de CO2e al año para 200 usuarios, y el primer plan pagado haría falta en Neon, por unos 13 USD al mes.
 
 ### Recomendaciones
 
 Mantener la verificación con el correo institucional @upc.edu.pe como condición de entrada al producto, porque es la base de la confianza entre compradores y vendedores que las entrevistas identificaron como el principal obstáculo para comprar entre pares.
 
-Seguir con una sola API para la aplicación web y la móvil, así cada regla de negocio se programa y se prueba una sola vez.
+Seguir con una sola API para la aplicación web y la móvil; así, cada regla de negocio se programa y se prueba una sola vez.
 
 Integrar a la rama principal solo mediante Pull Requests que hayan pasado el workflow de integración continua, en todos los repositorios del producto.
 
@@ -10152,6 +10232,8 @@ Informar en los términos y en la política de privacidad dónde se alojan los d
 
 ACM/IEEE-CS Joint Task Force on Software Engineering Ethics and Professional Practices. (1999). *Software engineering code of ethics and professional practice* (versión 5.2). Association for Computing Machinery e IEEE Computer Society. https://www.acm.org/code-of-ethics/software-engineering-code
 
+Adzic, G. (2012). *Impact mapping: Making a big impact with software products and projects*. Provoking Thoughts.
+
 Airbnb. (s. f.). *Rebook a canceled home reservation*. Airbnb Help Center. Recuperado el 20 de octubre de 2026, de https://www.airbnb.com/help/article/2988
 
 Android Developers. (s. f.). *Make apps more accessible*. https://developer.android.com/guide/topics/ui/accessibility/apps
@@ -10162,19 +10244,39 @@ Appetite. (s. f.). *Appetite: Tu marketplace universitario*. Recuperado el 13 de
 
 Association for Computing Machinery. (2018). *ACM code of ethics and professional conduct*. https://www.acm.org/code-of-ethics
 
+Atlassian. (s. f.). *Trello*. Recuperado el 28 de noviembre de 2026, de https://trello.com/
+
+Broadcom. (s. f.). *Spring Boot* [Documentación]. Spring. Recuperado el 28 de noviembre de 2026, de https://docs.spring.io/spring-boot/index.html
+
+Brown, S. (s. f.). *C4 model*. Recuperado el 28 de noviembre de 2026, de https://c4model.com/
+
 Centro para el Análisis de Políticas Públicas en Educación Superior. (s. f.). *Invertir en el talento*. https://www.cappes.org/invertireneltalento
+
+Cloudflare. (s. f.). *Cloudflare R2*. Cloudflare Docs. Recuperado el 28 de noviembre de 2026, de https://developers.cloudflare.com/r2/
 
 ComexPerú. (2025, 22 de agosto). *Avances en la estrategia de interoperabilidad del BCRP en los pagos digitales*. https://www.comexperu.org.pe/articulo/avances-en-la-estrategia-de-interoperabilidad-del-bcrp-en-los-pagos-digitales
 
-El Comercio. (2026). *Estudiar, pero no poder continuar: la brecha económica que amenaza a 881 mil alumnos de educación superior cada año*. https://elcomercio.pe/lima/estudiar-pero-no-poder-continuar-la-brecha-economica-que-amenaza-a-881-mil-alumnos-de-educacion-superior-cada-ano-noticia/
+Congreso de la República del Perú. (2011, 3 de julio). *Ley N.° 29733, Ley de Protección de Datos Personales*. Diario Oficial El Peruano. https://www.gob.pe/institucion/anpd/normas-legales/2018346-29733-2011
 
-Gestión. (2026). *Educación: más de 881,000 estudiantes de nivel superior en riesgo de continuar formación por falta de dinero*. https://gestion.pe/peru/educacion-mas-de-881000-estudiantes-de-nivel-superior-en-riesgo-de-continuar-formacion-por-falta-de-dinero-noticia/
+*Conventional Commits 1.0.0*. (s. f.). Recuperado el 28 de noviembre de 2026, de https://www.conventionalcommits.org/en/v1.0.0/
 
-E-UPSJB. (s. f.). *E-UPSJB: Marketplace universitario sin comisiones*. Recuperado el 13 de septiembre de 2026, de https://www.emprendesanjuanino.com/
+Cucumber. (s. f.). *Reference* [Referencia de la sintaxis Gherkin]. Recuperado el 28 de noviembre de 2026, de https://cucumber.io/docs/gherkin/reference/
+
+Driessen, V. (2010, 5 de enero). *A successful Git branching model*. nvie.com. https://nvie.com/posts/a-successful-git-branching-model/
 
 eBay. (s. f.). *Adding Best Offer to your listing and sending offers to buyers*. eBay Help. Recuperado el 20 de octubre de 2026, de https://www.ebay.com.au/help/selling/listings/buy-now-format/add-best-offer?id=4144
 
+El Comercio. (2026). *Estudiar, pero no poder continuar: la brecha económica que amenaza a 881 mil alumnos de educación superior cada año*. https://elcomercio.pe/lima/estudiar-pero-no-poder-continuar-la-brecha-economica-que-amenaza-a-881-mil-alumnos-de-educacion-superior-cada-ano-noticia/
+
+E-UPSJB. (s. f.). *E-UPSJB: Marketplace universitario sin comisiones*. Recuperado el 13 de septiembre de 2026, de https://www.emprendesanjuanino.com/
+
 Evans, E. (2003). *Domain-driven design: Tackling complexity in the heart of software*. Addison-Wesley.
+
+Firebase. (s. f.). *Firebase App Distribution*. Google. Recuperado el 28 de noviembre de 2026, de https://firebase.google.com/docs/app-distribution
+
+Flutter. (s. f.). *Flutter documentation*. Google. Recuperado el 28 de noviembre de 2026, de https://docs.flutter.dev/
+
+Gestión. (2026). *Educación: más de 881,000 estudiantes de nivel superior en riesgo de continuar formación por falta de dinero*. https://gestion.pe/peru/educacion-mas-de-881000-estudiantes-de-nivel-superior-en-riesgo-de-continuar-formacion-por-falta-de-dinero-noticia/
 
 Google. (s. f.). *Tell Google about localized versions of your page*. Google Search Central. https://developers.google.com/search/docs/advanced/crawling/localized-versions
 
@@ -10182,28 +10284,71 @@ Gothelf, J., y Seiden, J. (2021). *Lean UX: Designing great products with agile 
 
 Instituto Nacional de Defensa de la Competencia y de la Protección de la Propiedad Intelectual. (s. f.). *Reclama Virtual*. https://enlinea.indecopi.gob.pe/reclamavirtual/
 
+International Organization for Standardization. (2010). *Guidance on social responsibility* (ISO 26000:2010). https://www.iso.org/standard/42546.html
+
+International Organization for Standardization. (2015). *Environmental management systems — Requirements with guidance for use* (ISO 14001:2015). https://www.iso.org/standard/60857.html
+
+International Organization for Standardization e International Electrotechnical Commission. (2022). *Information security, cybersecurity and privacy protection — Information security management systems — Requirements* (ISO/IEC 27001:2022). https://www.iso.org/standard/27001
+
+International Organization for Standardization e International Electrotechnical Commission. (2023). *Systems and software engineering — Systems and software Quality Requirements and Evaluation (SQuaRE) — Product quality model* (ISO/IEC 25010:2023). https://www.iso.org/standard/78176.html
+
+International Organization for Standardization e International Electrotechnical Commission. (2025). *Information security, cybersecurity and privacy protection — Privacy information management systems — Requirements and guidance* (ISO/IEC 27701:2025). https://www.iso.org/standard/85819.html
+
+JUnit Team. (s. f.). *JUnit user guide*. Recuperado el 28 de noviembre de 2026, de https://docs.junit.org/current/user-guide/
+
 La República. (2025a, 9 de marzo). *Reclama Virtual: conoce la plataforma de Indecopi para realizar reclamos en caso de tener problemas con una compra por internet*. https://larepublica.pe/economia/2025/03/09/reclama-virtual-conoce-la-plataforma-de-indecopi-para-realizar-reclamos-en-caso-de-tener-problemas-con-una-compra-por-internet-atmp-476010
 
 La República. (2025b, 3 de agosto). *Suplantan identidad de estudiante peruano para estafar en Marketplace y roban más de S/20.000*. https://larepublica.pe/sociedad/2025/08/03/suplantan-identidad-de-estudiante-peruano-para-estafar-en-marketplace-y-roban-mas-de-s20000-me-han-demandado-evat-ntpe-104940
 
 La República. (2025c, 9 de enero). *Sunedu: la universidad con más demanda en Lima Metropolitana es privada y supera los 96.000 matriculados*. https://larepublica.pe/sociedad/2025/01/09/sunedu-la-universidad-con-mas-demanda-en-lima-metropolitana-es-privada-y-supera-los-96000-matriculados-135198
 
+Material Design. (s. f.). *Material Design 3*. Google. Recuperado el 28 de noviembre de 2026, de https://m3.material.io/
+
+Microsoft. (s. f.). *Installation* [Documentación de Playwright]. Recuperado el 28 de noviembre de 2026, de https://playwright.dev/docs/intro
+
+Mightybytes y Wholegrain Digital. (s. f.). *Sustainable Web Design*. Recuperado el 28 de noviembre de 2026, de https://sustainablewebdesign.org/
+
+Neon. (s. f.). *Neon Postgres* [Documentación]. Recuperado el 28 de noviembre de 2026, de https://neon.com/docs/introduction
+
+Nielsen, J. (2024, 30 de enero). *10 usability heuristics for user interface design*. Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
+
+OpenAPI Initiative. (2020, 20 de febrero). *OpenAPI Specification v3.0.3*. https://spec.openapis.org/oas/v3.0.3.html
+
+PostHog. (s. f.). *PostHog docs*. Recuperado el 28 de noviembre de 2026, de https://posthog.com/docs
+
+Preston-Werner, T. (s. f.). *Semantic Versioning 2.0.0*. Recuperado el 28 de noviembre de 2026, de https://semver.org/spec/v2.0.0.html
+
 Progressa Lean. (s. f.). *5W+2H: Técnica de análisis de problemas*. https://www.progressalean.com/5w2h-tecnica-de-analisis-de-problemas/
 
+Render. (s. f.). *Render docs*. Recuperado el 28 de noviembre de 2026, de https://render.com/docs
+
+Resend. (s. f.). *Introduction* [Documentación]. Recuperado el 28 de noviembre de 2026, de https://resend.com/docs/introduction
+
 RichStudent. (2026). *UPC-X* [Prototipo Figma]. https://modem-palm-13537798.figma.site/
+
+Rissen, P. (2019). *Experiment-driven product development: How to use a data-informed approach to learn, iterate, and succeed faster*. Apress. https://doi.org/10.1007/978-1-4842-5528-5
 
 Superintendencia Nacional de Educación Superior Universitaria. (2017, 6 de octubre). *Sunedu otorga licenciamiento a la Universidad Peruana de Ciencias Aplicadas*. https://www.sunedu.gob.pe/sunedu-otorga-licenciamiento-universidad-peruana-de-ciencias-aplicadas-upc/
 
 UniPedidos. (s. f.). *UniPedidos: Tu marketplace universitario PUCP*. Recuperado el 13 de septiembre de 2026, de https://www.unipedidos.app/
 
+United Nations Department of Economic and Social Affairs. (s. f.). *The 17 goals*. Recuperado el 28 de noviembre de 2026, de https://sdgs.un.org/goals
+
 Universidad Peruana de Ciencias Aplicadas. (2026). *1ASI0732 Diseño de Experimentos de Ingeniería de Software: Final project statement* (Periodo 202620, NRC 9082) [Documento de enunciado del curso].
 
 Universidad Peruana de Ciencias Aplicadas. (s. f.). *Campus*. Recuperado el 13 de septiembre de 2026, de https://www.upc.edu.pe/nosotros/campus/
 
+Vitest. (s. f.). *Getting started*. VoidZero. Recuperado el 28 de noviembre de 2026, de https://vitest.dev/guide/
+
+Vue.js. (s. f.). *Introduction*. Recuperado el 28 de noviembre de 2026, de https://vuejs.org/guide/introduction.html
+
 W3C. (2023). *Understanding success criterion 1.4.3: Contrast (minimum)*. Web Content Accessibility Guidelines 2.2. https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum
 
+W3C. (2024, 12 de diciembre). *Web Content Accessibility Guidelines (WCAG) 2.2*. https://www.w3.org/TR/WCAG22/
 
-<div class="page"></div>
+World Resources Institute y World Business Council for Sustainable Development. (2011). *Greenhouse Gas Protocol: Corporate value chain (Scope 3) accounting and reporting standard*. https://ghgprotocol.org/corporate-value-chain-scope-3-standard
+
+---
 
 <div class="page"></div>
 
