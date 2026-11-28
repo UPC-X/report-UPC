@@ -823,8 +823,6 @@ El video presenta la problemática asociada al uso de múltiples canales para re
 
 Asimismo, incorpora opiniones de los segmentos objetivo y destaca los beneficios de contar con una plataforma especializada en la comunidad universitaria.
 
-Para esta etapa se reutiliza el material audiovisual presentado en la sección [5.3](#53-video-about-the-product), debido a que comunica la propuesta de valor central de UPC-X.
-
 **Duración:** 1 minuto y 25 segundos.
 
 **Video About-the-Product:**
