@@ -10454,7 +10454,6 @@ El video recorre la aplicación Android de UPC-X en su variante QA, versión 0.1
 | Duración | 2:58 |
 | Archivo | upc-pre-202620-1asi0732-9082-richstudent-app-validation-tb2.mp4 |
 | Microsoft Stream | [Video App Validation](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202322187_upc_edu_pe/IQDFri-kGrU9S6L-oKB79lN6ASdhHCvkHzdzXNIZ0_ZRSQA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=PWF0L2) |
-| YouTube | — |
 
 <p align="center">
   <img src="img/img-evidence/video-app-validation-tb2.png" alt="Inicio del video App Validation y paso de la aplicación Android" width="70%">
