@@ -276,14 +276,14 @@ En el TB2 el informe se trabajó sobre el capítulo VIII y sobre las entrevistas
 
 ### GitHub Collaboration Insights
 
-Las capturas muestran los Pull Requests integrados en el informe durante el TB2 y los commits de `develop` desde el 13 de noviembre. Los Pull Requests del producto están en 8.3.3.6.
+Las capturas muestran los Pull Requests integrados en el informe durante el TB2 y los commits de la rama `feature/chapter-8` desde el 13 de noviembre, donde trabajaron el Capítulo VIII Luis (meLuis), Manuel (AleDusty), Eduardo (coleeeee-dev) y Gilbert. Los Pull Requests del producto están en 8.3.3.6.
 
 <p align="center">
   <img src="img/img-evidence/insights-report-pulls-tb2.png" alt="Pull Requests integrados en el repositorio report-UPC durante el TB2" width="100%">
 </p>
 
 <p align="center">
-  <img src="img/img-evidence/insights-report-commits-tb2.png" alt="Commits del repositorio report-UPC en develop desde el 13 de noviembre" width="100%">
+  <img src="img/img-evidence/insights-report-commits-tb2.png" alt="Commits de la rama feature/chapter-8 del repositorio report-UPC desde el 13 de noviembre" width="100%">
 </p>
 
 <div class="page"></div>
