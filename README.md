@@ -5902,6 +5902,8 @@ Para el entorno de producción la aplicación se compila con `--dart-define=API_
   <a href="https://github.com/UPC-X/upcx-mobile">Repositorio de la aplicación móvil</a>
 </p>
 
+**Video de la aplicación móvil:** [Ver Aplicación Movil](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201821684_upc_edu_pe/IQBmnOQ7phmCSIAzLxFXb5SJAbrjCE-08DYBcoOObQsPuS8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BhSkBE)
+
 ### 5.2.6. Implemented RESTful API and/or Serverless Backend Evidence
 
 La API RESTful de UPC-X está implementada con Spring Boot y Java 21. Usa PostgreSQL 17 con migraciones Flyway y accede a los datos mediante Spring JDBC, con bloqueos explícitos dentro de transacciones. Atiende a los dos clientes: la aplicación web se autentica con una cookie HttpOnly y la aplicación móvil, con un token bearer. Está desplegada en Render y publicada en `https://api.upcx.tech`; su contrato OpenAPI se sirve en [https://api.upcx.tech/api/openapi.json](https://api.upcx.tech/api/openapi.json).
@@ -10461,6 +10463,13 @@ El video recorre la aplicación Android de UPC-X en su variante QA, versión 0.1
 
 ## Video About-the-Team
 
+El video presenta al equipo RichStudent y describe los principales aportes de sus integrantes al desarrollo de UPC-X.
+
+![about-the-product.png](img/about-the-product.png)
+
+**Enlace:** [Ver About-the-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQB3j04RWi3pRIxLVy8vR290AaklNRwd3jUbMlpXG3k6xZw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EHUG2R)
+
+
 <div class="page"></div>
 
 # Bibliografía
@@ -11136,3 +11145,5 @@ Cada entrega del proyecto se expuso en un video grabado por el equipo y publicad
 | TB1 | upc-pre-202620-1asi0732-9082-richstudent-expo-tb1 | — |
 | AV2 | upc-pre-202620-1asi0732-9082-richstudent-expo-av2 | — |
 | TB2 | upc-pre-202620-1asi0732-9082-richstudent-expo-tb2 | — |
+| TB2 | Aplicación móvil | [Ver Aplicación Movil](https://upcedupe-my.sharepoint.com/:v:/g/personal/u201821684_upc_edu_pe/IQBmnOQ7phmCSIAzLxFXb5SJAbrjCE-08DYBcoOObQsPuS8?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=BhSkBE) |
+| TB2 | About-the-Team | [Ver About-the-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQB3j04RWi3pRIxLVy8vR290AaklNRwd3jUbMlpXG3k6xZw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=EHUG2R) |
